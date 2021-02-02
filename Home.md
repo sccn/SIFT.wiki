@@ -3,13 +3,7 @@
 
 
 
-==
-
-
-Welcome to the repository for the Source Information Flow Toolbox (SIFT)
-
-
-==
+# Welcome to the repository for the Source Information Flow Toolbox (SIFT)
 
 <table>
 <tbody>
