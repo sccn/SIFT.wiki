@@ -45,7 +45,7 @@ Methods currently implemented include:
 
 SIFT releases can be downloaded below. **For installation and startup
 instructions please refer to [Chapter 6.1 of the SIFT
-Manual](http://sccn.ucsd.edu/wiki/Chapter_6.1._System_Requirements).**
+Manual](Chapter 6.1. System Requirements).**
 
 |                                                                                                                        |
 |------------------------------------------------------------------------------------------------------------------------|
