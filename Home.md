@@ -68,24 +68,24 @@ will be deleted in this conversion.</span>
 <table>
 <tbody>
 <tr class="odd">
-<td><p><a href="Dl_ico.png" title=>link=</a></p></td>
+<td><p><a href="images/Dl_ico.png" title=>link=</a></p></td>
 <td><p><a href="https://www.nitrc.org/frs/downloadlink.php/9395">SIFT Latest Build (unstable)</a></p>
 <p><a href="https://www.nitrc.org/frs/downloadlink.php/9394">SIFT 1.4.1</a> <span style="color:red">*NEW*</span></p>
 <p><a href="https://www.nitrc.org/frs/downloadlink.php/6003">SIFT 1.3 Beta</a></p>
 <p><a href="https://www.nitrc.org/frs/downloadlink.php/4235">SIFT 0.9.8-alpha</a></p></td>
 </tr>
 <tr class="even">
-<td><p><a href="Dl_ico.png" title=>link=</a></p></td>
+<td><p><a href="images/Dl_ico.png" title=>link=</a></p></td>
 <td><p><a href="https://sccn.ucsd.edu/eeglab/download/SIFT_SampleData.zip">Sample data for the tutorial</a> (143 Mb)</p></td>
 </tr>
 <tr class="odd">
-<td><p><a href="Dlpdf.jpeg" title=>50px|link=</a></p></td>
+<td><p><a href="images/Dlpdf.jpeg" title=>50px|link=</a></p></td>
 <td><p>70-page <a href="https://sccn.ucsd.edu/githubwiki/files/sift_manual_0.1a.pdf" title="wikilink">SIFT manual</a>. It gives both SIFT methods theory and a practical guide to using SIFT using downloadable sample data. <strong>An updated web version is also available <a href="http://sccn.ucsd.edu/wiki/SIFT#SIFT_Online_Handbook_and_User_Manual">below</a>.</strong> <span style="color:red">NOTE: </span> The practical guide applies to alpha releases of SIFT. <strong>A tutorial for version 1.0-beta or later is available <a href="https://sccn.ucsd.edu/githubwiki/files/_eeglab2013_sift_practicum.pdf" title="wikilink">here</a></strong></p></td>
 </tr>
 <tr class="even">
-<td><p><a href="Dlpdf.jpeg" title=>50px|link=</a></p></td>
-<td><p>Sample slides from the 15th International EEGLAB Workshop in Beijing, China (June 16, 2012): <a href="https://sccn.ucsd.edu/githubwiki/files/sift_lecture.pdf‎" title="wikilink">SIFT Lecture: Theory and Applications</a></p>
-<p><a href="https://sccn.ucsd.edu/githubwiki/files/sift_practicum.pdf‎" title="wikilink">SIFT Lecture: Practicum</a>'''</p></td>
+<td><p><a href="images/Dlpdf.jpeg" title=>50px|link=</a></p></td>
+<td><p>Sample slides from the 15th International EEGLAB Workshop in Beijing, China (June 16, 2012): <a href="https://sccn.ucsd.edu/githubwiki/files/sift_lecture.pdf" title="wikilink">SIFT Lecture: Theory and Applications</a></p>
+<p><a href="https://sccn.ucsd.edu/githubwiki/files/sift_practicum.pdf" title="wikilink">SIFT Lecture: Practicum</a></p></td>
 </tr>
 </tbody>
 </table>
