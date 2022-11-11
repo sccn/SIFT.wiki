@@ -1,7 +1,3 @@
-![700px\|link=](images/SIFT_splashslide.jpg )
-
-
-
 
 # Welcome to the repository for the Source Information Flow Toolbox (SIFT)
 
@@ -151,13 +147,13 @@ modeling distributed brain dynamics in EEG is available
 <a href="https://github.com/sccn/SIFT/wiki/Chapter_4.4._Time-Frequency_GC" title="wikilink"><strong>4.4. Time-Frequency GC</strong></a><br />
 <a href="https://github.com/sccn/SIFT/wiki/Chapter_4.5._(Cross-)_correlation_does_not_imply_(Granger-)_causation" title="wikilink"><strong>4.5. (Cross-) correlation does not imply (Granger-) causation</strong></a><br />
 <br />
-<a href="https://github.com/sccn/SIFT/wiki/Chapter_5._Statistics" title="wikilink"><big><u> '''5. Statistics </u></big> '''</a><br />
+<a href="https://github.com/sccn/SIFT/wiki/Chapter_5._Statistics" title="wikilink"><big><u>5. Statistics </u></big></a><br />
 <a href="https://github.com/sccn/SIFT/wiki/Chapter_5.1._Asymptotic_analytic_statistics" title="wikilink"><em>' 5.1. Asymptotic analytic statistics</em>'</a><br />
 <a href="https://github.com/sccn/SIFT/wiki/Chapter_5.2._Nonparametric_surrogate_statistics" title="wikilink"><strong>5.2. Nonparametric surrogate statistics</strong></a><br />
 <a href="https://github.com/sccn/SIFT/wiki/Chapter_5.2._Nonparametric_surrogate_statistics#5.2.1._Bootstrap_resampling" title="wikilink">5.2.1. Bootstrap resampling</a><br />
 <a href="https://github.com/sccn/SIFT/wiki/Chapter_5.2._Nonparametric_surrogate_statistics#5.2.2._Phase_Randomization" title="wikilink">5.2.2. Phase Randomization</a><br />
 <br />
-<a href="https://github.com/sccn/SIFT/wiki/Chapter_6._Using_SIFT_to_analyze_neural_information_flow_dynamics" title="wikilink"><big><u> '''6. Using SIFT to analyze neural information flow dynamics </u></big> '''</a><br />
+<a href="https://github.com/sccn/SIFT/wiki/Chapter_6._Using_SIFT_to_analyze_neural_information_flow_dynamics" title="wikilink"><big><u>6. Using SIFT to analyze neural information flow dynamics </u></big></a><br />
 <a href="https://github.com/sccn/SIFT/wiki/Chapter_6.1._System_Requirements" title="wikilink"><strong>6.1. System Requirements</strong></a><br />
 <a href="https://github.com/sccn/SIFT/wiki/Chapter_6.2._Configuring_EEGLAB" title="wikilink"><strong>6.2. Configuring EEGLAB</strong></a><br />
 <a href="https://github.com/sccn/SIFT/wiki/Chapter_6.3._Loading_the_data" title="wikilink"><strong>6.3. Loading the data</strong></a><br />
