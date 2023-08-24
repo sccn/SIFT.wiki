@@ -14,7 +14,7 @@ Manual).
 </tr>
 <tr class="odd">
 <td><p><img src="images/Dlpdf.jpeg"></p></td>
-<td><p>70-page <a href="https://sccn.ucsd.edu/githubwiki/files/sift_manual_0.1a.pdf" title="wikilink">SIFT manual</a>. It gives both SIFT methods theory and a practical guide to using SIFT using downloadable sample data. <strong>An updated web version is also available <a href="http://sccn.ucsd.edu/wiki/SIFT#SIFT_Online_Handbook_and_User_Manual">below</a>.</strong> <span style="color:red">NOTE: </span> The practical guide applies to alpha releases of SIFT. <strong>A tutorial for version 1.0-beta or later is available <a href="https://sccn.ucsd.edu/githubwiki/files/_eeglab2013_sift_practicum.pdf" title="wikilink">here</a></strong></p></td>
+<td><p>70-page <a href="https://sccn.ucsd.edu/githubwiki/files/sift_manual_0.1a.pdf" title="wikilink">SIFT manual</a>. It gives both SIFT methods theory and a practical guide to using SIFT using downloadable sample data (some of the content in the PDF document is outdated, and this wiki is more up-to-date with respect to the other chapters).
 </tr>
 <tr class="even">
 <td><p><img src="images/Dlpdf.jpeg"></p></td>
