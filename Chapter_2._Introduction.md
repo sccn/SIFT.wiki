@@ -133,7 +133,7 @@ connectivity analysis in neural data.
 
 
 |                                                                  |                  |         |                                                             |         |
-|------------------------------------------------------------------|------------------|---------|-------------------------------------------------------------|
+|------------------------------------------------------------------|------------------|---------|-------------------------------------------------------------|---------|
 | Toolbox Name                                                     | Primary Author   | Website                                                     | License |
 | Granger Causality Connectivity Analysis (GCCA) Toolbox           | Anil Seth        | <https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/resources/connectivity> | GPL 3   |
 | Time-Series Analysis (TSA) Toolbox                               | Alois Schloegl   | <https://sourceforge.net/p/octave/tsa/ci/default/tree/>                 | GPL 2   |
