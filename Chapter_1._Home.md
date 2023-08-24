@@ -57,8 +57,9 @@ Manual).
 </tr>
 <tr class="even">
 <td><p><img src="images/Dlpdf.jpeg"></p></td>
-<td><p>Sample slides from the 15th International EEGLAB Workshop in Beijing, China (June 16, 2012): <a href="https://sccn.ucsd.edu/githubwiki/files/sift_lecture.pdf" title="wikilink">SIFT Lecture: Theory and Applications</a></p>
-<p><a href="https://sccn.ucsd.edu/githubwiki/files/sift_practicum.pdf" title="wikilink">SIFT Lecture: Practicum</a></p></td>
+<td><p>Sample slides from the 15th International EEGLAB Workshop in Beijing, China (June 16, 2012): <a href="https://sccn.ucsd.edu/githubwiki/files/sift_lecture.pdf" title="wikilink">SIFT Lecture: Theory and Applications</a> and <a href="https://sccn.ucsd.edu/githubwiki/files/sift_practicum.pdf" title="wikilink">SIFT Lecture: Practicum</a></p></td>
+<td><p>A short video lecture on the (very) basic theory and application of SIFT to modeling distributed brain dynamics in EEG is available
+[here](https://www.youtube.com/watch?v=6_WW6EMHmWo&list=PLXc9qfVbMMN2xFa3w5ceJB52Dx-3Sgg2Z&index=12l). A longer video is available [here](https://youtu.be/NO3hbYlqNF0). </td>
 </tr>
 </tbody>
 </table>
@@ -76,9 +77,6 @@ We are very happy to hear of any papers you have published using this toolbox, e
 
 SIFT Online Handbook and User Manual
 ====================================
-
-A short video lecture on the (very) basic theory and application of SIFT to modeling distributed brain dynamics in EEG is available
-[here](https://www.youtube.com/watch?v=6_WW6EMHmWo&list=PLXc9qfVbMMN2xFa3w5ceJB52Dx-3Sgg2Z&index=12l). A longer video is available [here](https://youtu.be/NO3hbYlqNF0). 
 
 <table>
 <thead>
