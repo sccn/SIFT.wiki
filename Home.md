@@ -41,7 +41,6 @@ SIFT releases can be downloaded below. **For installation and startup
 instructions please refer to [Chapter 6.1 of the SIFT
 Manual](Chapter 6.1. System Requirements).**
 
-|------------------------------------------------------------------------------------------------------------------------|
 | You can install SIFT using the [EEGLAB Extension Manager](https://eeglab.org/others/EEGLAB_Extensions.html). |                                                                                                                                                                                                                                                                                           
 |------------------------------------------------------------------------------------------------------------------------|
 
