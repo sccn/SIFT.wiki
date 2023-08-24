@@ -1,15 +1,11 @@
-The first step in our pipeline is to pre-process the data. Select **SIFT
-<img src="https://latex.codecogs.com/svg.latex?\to "> Pre-processing** to bring up the Preprocessing GUI. Thiscan also be opened from the command-line using
-
-
+The first step in our pipeline is to pre-process the data. Select **SIFT > Pre-processing** to bring up the Preprocessing GUI. This can also be opened from the command-line using
 
 ``` matlab
 EEG = pop_pre_prepData(EEG)
 ```
 
-
 The first thing you will see is the splash screen (Figure 8). This lists
-acknowledgements, disclaimers, and, most importantly, the reference
+acknowledgments, disclaimers, and, most importantly, the reference
 (Mullen et al, 2010) to cite in your presentations/publications if you
 use SIFT. This is very important for continuing maintenance/development
 of SIFT so **please don’t forget to cite!**
