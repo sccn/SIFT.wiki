@@ -1,5 +1,4 @@
 
-![700px\|link=](images/SIFT_splashslide.jpg )
 
 
 
