@@ -5,24 +5,19 @@ Processing Toolbox, Statistics Toolbox,
 
 To **get started**, follow these steps:
 
-1\) Download the SIFT package and extract as a subfolder within the
-`/plugins` subfolder of your EEGLAB repository.
+1\) Start MATLAB
 
-2\) Start Matlab (2008a or later)
-
-3\) Add EEGLAB root folder to the path (**File -\> Set Path; Add
+2\) Add EEGLAB root folder to the path (**File -\> Set Path; Add
 Folder**)
 
-4\) Type `eeglab` at command prompt
+3\) Type `eeglab` at command prompt
 
-5\) You will receive a prompt asking if you'd like to download and
-install the ARfit toolbox (optional, if you want to use the ARfit
-model-fitting algorithm). If you consent, enter 'y' and check
-command-line output for successful install.
+4\) Use EEGLAB menu item "Manage extension," select SIFT and install it
 
-\[NOTE: If ARfit installation is unsuccessful, you must manually install
+5\) Optional, if you want to use the ARfit
+model-fitting algorithm. \[NOTE: You must manually install
 as follows: Download the free ARfit package from
-<http://www.gps.caltech.edu/~tapio/arfit/>. After downloading and
+<https://climate-dynamics.org/software/#arfit>. After downloading and
 unzipping the ARfit package, place the **`/arfit/`** folder in
 **<SIFT-path>`/external/`** where **<SIFT-path>** is the full path to
 the SIFT root directory\]
