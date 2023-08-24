@@ -4,7 +4,7 @@ is *weakly stationary* (or *wide-sense stationary* (WSS)) if its first
 and second moments (mean and covariance) do not change with time. In
 other words <img src="https://latex.codecogs.com/svg.latex?E({ {x}_{t} })=\mu"> for all *t* and 
 
-<img src="https://latex.codecogs.com/svg.latex?E\[({{x}_{t} }-\\mu )({ {x}_{t-h} }-\\mu {)}'\]=\\Gamma (h)=\\Gamma(-h{)}"> 
+<img src="https://latex.codecogs.com/svg.latex?E\[({{x}_{t} }-\mu )({ {x}_{t-h} }-\mu {)}'\]=\Gamma (h)=\Gamma(-h{)}"> 
 
 for all *t* and *h*=0,1,2, … where *E* denotes expected
 value. A VAR\[p\] process is considered *stable* if its reverse
