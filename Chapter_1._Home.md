@@ -78,7 +78,7 @@ SIFT Online Handbook and User Manual
 ====================================
 
 A short video lecture on the (very) basic theory and application of SIFT to modeling distributed brain dynamics in EEG is available
-[here](https://www.youtube.com/watch?v=6_WW6EMHmWo&list=PLXc9qfVbMMN2xFa3w5ceJB52Dx-3Sgg2Z&index=12l). [Here](https://youtu.be/NO3hbYlqNF0) is a longer video. 
+[here](https://www.youtube.com/watch?v=6_WW6EMHmWo&list=PLXc9qfVbMMN2xFa3w5ceJB52Dx-3Sgg2Z&index=12l). A longer video is available [here](https://youtu.be/NO3hbYlqNF0). 
 
 <table>
 <thead>
