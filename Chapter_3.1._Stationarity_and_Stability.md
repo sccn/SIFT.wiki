@@ -1,8 +1,3 @@
-{ {BFSIFT\|Chapter 3. Multivariate Autoregressive Modeling\|Chapter 3.
-Multivariate Autoregressive Modeling\|Chapter 3.2. The Multivariate
-Least-Squares Estimator\|Chapter 3.2. The Multivariate Least-Squares
-Estimator} }
-
 We assume two basic conditions regarding the data X and its associated
 VAR\[p\] model: *stationarity* and *stability*. A stochastic process X
 is *weakly stationary* (or *wide-sense stationary* (WSS)) if its first
@@ -24,9 +19,3 @@ stability implies stationarity – thus it is sufficient to test for
 stability to ensure that a VAR\[p\] process is both stable and
 stationary. SIFT performs a stability test by analyzing the eigenvalues
 of **A**.
-
-{ {BFSIFT\|Chapter 3. Multivariate Autoregressive Modeling\|Chapter 3.
-Multivariate Autoregressive Modeling\|Chapter 3.2. The Multivariate
-Least-Squares Estimator\|Chapter 3.2. The Multivariate Least-Squares
-Estimator} } [Category:SIFT.Ch3](/Category:SIFT.Ch3 "wikilink")
-[Category:SIFT](/Category:SIFT "wikilink")
