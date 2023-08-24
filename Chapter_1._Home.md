@@ -6,7 +6,7 @@
 <table>
 <tbody>
 <tr class="odd">
-<td><p>Developed and Maintained by: Tim Mullen (SCCN, INC, UCSD) 2010-2020<br />
+<td><p>Developed and Maintained by: Tim Mullen and Arnaud Delorme (SCCN, INC, UCSD) 2009-
 </tr>
 </tbody>
 </table>
