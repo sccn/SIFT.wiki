@@ -134,7 +134,7 @@ connectivity analysis in neural data.
 
 |                                                                  |                  |         |                                                             |
 |------------------------------------------------------------------|------------------|---------|-------------------------------------------------------------|
-| Toolbox Name                                                     | Primary Author   | Website                                                     | License |
+| <b>Toolbox Name</b>                                                     | <b>Primary Author</b>   | <b>Website</b>                                                     | <b>License</b> |
 | Granger Causality Connectivity Analysis (GCCA) Toolbox           | Anil Seth        | <https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/resources/connectivity> | GPL 3   |
 | Time-Series Analysis (TSA) Toolbox                               | Alois Schloegl   | <https://sourceforge.net/p/octave/tsa/ci/default/tree/>                 | GPL 2   |
 | E-Connectome                                                     | Bin He           | <https://www.nitrc.org/projects/econnectome>                               | GPL 3   |
