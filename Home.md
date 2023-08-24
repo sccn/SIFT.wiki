@@ -43,7 +43,7 @@ Manual](Chapter 6.1. System Requirements).**
 
 |                                                                                                                        |
 |------------------------------------------------------------------------------------------------------------------------|
-| **TIP:** You can also install SIFT using the [EEGLAB Extension Manager](https://sccn.ucsd.edu/wiki/EEGLAB_Extensions). |
+| You can install SIFT using the [EEGLAB Extension Manager](https://eeglab.org/others/EEGLAB_Extensions.html). |
 
 |                                                                                                                                                                                                                                                                                              |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
