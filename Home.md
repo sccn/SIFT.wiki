@@ -4,14 +4,12 @@
 <table>
 <tbody>
 <tr class="odd">
-<td><p>Developed and Maintained by: Tim Mullen (SCCN, INC, UCSD)<br />
-Web: <a href="http://www.antillipsi.net">http://www.antillipsi.net</a><br />
-Email: &lt;Tim's first name&gt; (at) sccn (dot) ucsd (dot) edu</p></td>
+<td><p>Developed and Maintained by: Tim Mullen (SCCN, INC, UCSD) 2010-2020<br />
 </tr>
 </tbody>
 </table>
 
-SIFT is an EEGLAB-compatible toolbox for analysis and visualization of
+SIFT is an EEGLAB-compatible toolbox for the analysis and visualization of
 multivariate causality and information flow between sources of
 electrophysiological (EEG/ECoG/MEG) activity. It consists of a suite of
 command-line functions with an integrated Graphical User Interface for
