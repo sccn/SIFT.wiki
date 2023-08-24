@@ -75,9 +75,8 @@ We are very happy to hear of any papers you have published using this toolbox, e
 SIFT Online Handbook and User Manual
 ====================================
 
-A video-lecture on the (very) basic theory and application of SIFT to
-modeling distributed brain dynamics in EEG is available
-[here](http://sccn.ucsd.edu/eeglab/Online_EEGLAB_Workshop/EEGLAB12_info_flow.html)
+A short video lecture on the (very) basic theory and application of SIFT to modeling distributed brain dynamics in EEG is available
+[here](https://www.youtube.com/watch?v=6_WW6EMHmWo&list=PLXc9qfVbMMN2xFa3w5ceJB52Dx-3Sgg2Z&index=12l).
 
 
 
