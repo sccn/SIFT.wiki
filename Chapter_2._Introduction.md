@@ -160,7 +160,7 @@ statistics, and a suite of tools for interactive visualization of
 information flow dynamics across time, frequency, and (standard or
 personal MRI co-registered) anatomical source locations.
 
-In this paper, I will outline the theory underlying multivariate
+In this tutorial, I will outline the theory underlying multivariate
 autoregressive modeling and granger-causal analysis. Practical
 considerations, such as data length, parameter selection, and
 non-stationarities are addressed throughout the text, and useful tests
