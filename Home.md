@@ -1,5 +1,7 @@
 
-# Welcome to the repository for the Source Information Flow Toolbox (SIFT)
+![700px\|link=](images/SIFT_splashslide.jpg )
+
+# Welcome to the Source Information Flow Toolbox (SIFT)
 
 <table>
 <tbody>
