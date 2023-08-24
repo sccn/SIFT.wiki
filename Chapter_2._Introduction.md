@@ -134,12 +134,12 @@ connectivity analysis in neural data.
 
 |                                                                  |                  |         |                                                             |         |
 |------------------------------------------------------------------|------------------|---------|-------------------------------------------------------------|---------|
-| Toolbox Name                                                     | Primary Author   | Release | Website                                                     | License |
-| Granger Causality Connectivity Analysis (GCCA) Toolbox           | Anil Seth        | 2.6.1   | <https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/resources/connectivity> | GPL 3   |
-| Time-Series Analysis (TSA) Toolbox                               | Alois Schloegl   | 3.00    | <https://sourceforge.net/p/octave/tsa/ci/default/tree/>                 | GPL 2   |
-| E-Connectome                                                     | Bin He           | 1.0     | <http://econnectome.umn.edu/>                               | GPL 3   |
-| Fieldtrip                                                        | Robert Oosteveld |         | <http://fieldtrip.fcdonders.nl/>                            | GPL 2   |
-| Brain-System for Multivariate AutoRegressive Timeseries (BSMART) | Jie Cui          | beta    | <http://www.brain-smart.org/>                               | --      |
+| Toolbox Name                                                     | Primary Author   | Website                                                     | License |
+| Granger Causality Connectivity Analysis (GCCA) Toolbox           | Anil Seth        | <https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/resources/connectivity> | GPL 3   |
+| Time-Series Analysis (TSA) Toolbox                               | Alois Schloegl   | <https://sourceforge.net/p/octave/tsa/ci/default/tree/>                 | GPL 2   |
+| E-Connectome                                                     | Bin He           | <https://www.nitrc.org/projects/econnectome>                               | GPL 3   |
+| Fieldtrip                                                        | Robert Oosteveld |  <http://fieldtrip.fcdonders.nl/>                            | GPL 2   |
+| Brain-System for Multivariate AutoRegressive Timeseries (BSMART) | Jie Cui          |  <http://www.brain-smart.org/>                               | --      |
 
 
 SIFT is an open-source Matlab (The Mathworks, Inc.) toolbox for analysis
