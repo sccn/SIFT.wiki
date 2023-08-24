@@ -62,7 +62,7 @@ Manual).
 <tr class="even">
 <td><p><img src="images/Dlpdf.jpeg"></p></td>
 <td><p>A short video lecture on the (very) basic theory and application of SIFT to modeling distributed brain dynamics in EEG is available
-[here](https://www.youtube.com/watch?v=6_WW6EMHmWo&list=PLXc9qfVbMMN2xFa3w5ceJB52Dx-3Sgg2Z&index=12l). A longer video is available [here](https://youtu.be/NO3hbYlqNF0). </td>
+<a href="https://www.youtube.com/watch?v=6_WW6EMHmWo&list=PLXc9qfVbMMN2xFa3w5ceJB52Dx-3Sgg2Z&index=12l">here</a>. A longer video is available <a href="https://youtu.be/NO3hbYlqNF0">here</a>. </td>
 </tr>
 </tbody>
 </table>
