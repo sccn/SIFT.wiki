@@ -47,27 +47,9 @@ Manual](Chapter 6.1. System Requirements).**
 
 |                                                                                                                                                                                                                                                                                              |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Compatibility Warning:** If you are using Matlab R2013a or later, please use SIFT 0.9.8-alpha or a later version. Please note that SIFT has only been tested with Matlab R2009a through R2013b. Some features of the software may not be compatible with earlier/later versions of Matlab. |
-
-Please note that the SIFT datastructures created using alpha versions of
-SIFT (release 0.9.8-alpha or earlier) are not fully compatible with
-release 1.0-beta (or later) versions of SIFT.
-
-You may use the function
-[hlp_upgradeAlphaToBeta()](http://bit.ly/1823hWx) (included with SIFT
-beta release 1.33) to upgrade datasets created in SIFT 0.9.8-alpha or
-earlier to beta-compatible versions. <span style="color:red">No data
-will be deleted in this conversion.</span>
 
 <table>
 <tbody>
-<tr class="odd">
-<td><p><img src="images/Dl_ico.png"></p></td>
-<td><p><a href="https://www.nitrc.org/frs/downloadlink.php/9395">SIFT Latest Build (unstable)</a></p>
-<p><a href="https://www.nitrc.org/frs/downloadlink.php/9394">SIFT 1.4.1</a> <span style="color:red">*NEW*</span></p>
-<p><a href="https://www.nitrc.org/frs/downloadlink.php/6003">SIFT 1.3 Beta</a></p>
-<p><a href="https://www.nitrc.org/frs/downloadlink.php/4235">SIFT 0.9.8-alpha</a></p></td>
-</tr>
 <tr class="even">
 <td><p><img src="images/Dl_ico.png"></p></td>
 <td><p><a href="https://sccn.ucsd.edu/eeglab/download/SIFT_SampleData.zip">Sample data for the tutorial</a> (143 Mb)</p></td>
