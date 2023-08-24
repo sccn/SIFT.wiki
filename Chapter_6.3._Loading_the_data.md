@@ -10,7 +10,7 @@ Now let’s load our sample datasets in EEGLAB. We will first load the
 </font>
 
 
-Now select both datasets from the **Datasets <img src="https://latex.codecogs.com/svg.latex?\to "> Selectmultiple datasets** menu. This will enable SIFT to process these
+Now select both datasets from the **Datasets <img src="https://latex.codecogs.com/svg.latex?\to "> Select multiple datasets** menu. This will enable SIFT to process these
 datasets in sequence, and visualize differences in connectivity between
 conditions.
 
