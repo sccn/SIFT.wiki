@@ -11,7 +11,7 @@ To derive the multivariate least-squares estimator, let us begin with
 some definitions:
 
 
-<img src="https://latex.codecogs.com/svg.latex?  \begin{align} & X:=({ {x}_{1} },\ldots ,{ {x}_{T}})\text{ (}M\text{ }\times \text{ }T\text{),} \\ & B:=(v,{{A}_{1} },\ldots ,{ {A}_{p} })\text{ (}M\text{ }\times \text{}(Mp+1)\text{),} \\ & { {Z}_{t} }:=\left\[ \begin{matrix} 1 \\ {{x}_{t} } \\ \vdots \\ { {x}_{t-p+1} } \\ \end{matrix}\right\]\text{ (}(Mp+1)\text{ }\times \text{ }1\text{),} \\ &Z:=({ {Z}_{0} },\ldots ,{ {Z}_{T-1} })\text{ ((}Mp+1)\text{}\times \text{ }T\text{),} \\ & U:=({ {u}_{1} },\ldots ,{{u}_{T} })\text{ (}M\text{ }\times \text{ }T\text{)} \\\end{align} ">
+<img src="https://latex.codecogs.com/svg.latex?  \begin{align} & X:=({ {x}_{1} },\ldots ,{ {x}_{T}})\text{ (}M\text{ }\times \text{ }T\text{),} \\ & B:=(v,{{A}_{1} },\ldots ,{ {A}_{p} })\text{ (}M\text{ }\times \text{}(Mp+1)\text{),} \\ & { {Z}_{t} }:=\left\[ \begin{matrix} 1 \\ {{x}_{t} } \\ \vdots \\ { {x}_{t-p+1} } \\ \end{matrix}\right\]\text{ (}(Mp+1)\text{ }\times \text{ }1\text{),} \\ &Z:=({ {Z}_{0} },\ldots ,{ {Z}_{T-1} })\text{ ((}Mp+1)\text{}\times \text{ }T\text{),} \\ & U:=({ {u}_{1} },\ldots ,{{u}_{T} })\text{ (}M\text{ }\times \text{ }T\text{)}\end{align} ">
 
 
 Our VAR\[p\] model (Eq 3.1) can now be written in compact form:
