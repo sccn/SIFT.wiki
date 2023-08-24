@@ -9,7 +9,7 @@ Formally, <img src="https://latex.codecogs.com/svg.latex?{ {x}_{t} }"> is stable
 
 
 
-<img src="https://latex.codecogs.com/svg.latex? \begin{align}& \det ({ {I}_{Mp} }-Az)\ne 0\text{ for }\left\| z \right\|\le 1\text{ where} \mathbf{A}:=\underset{(Mp\text{ }\times \text{ }Mp)}{\mathop{\left\[ \begin{matrix}{ {A}_{1} } & { {A}_{2} } & \cdots  & { {A}_{p} }  \\{ {I}_{M} } & 0 & \cdots  & 0  \\\vdots  & \ddots  & {} & \vdots   \\0 & \cdots  & { {I}_{M} } & 0  \end{matrix} \right\]} }">
+<img src="https://latex.codecogs.com/svg.latex? \begin{align}& \det ({ {I}_{Mp} }-Az)\ne 0\text{ for }\left\| z \right\|\le 1\text{ where} \mathbf{A}:=\underset{(Mp\text{ }\times \text{ }Mp)}{\mathop{\left\[ \begin{matrix}{ {A}_{1} } & { {A}_{2} } & \cdots  & { {A}_{p} }  \\{ {I}_{M} } & 0 & \cdots  & 0  \\\vdots  & \ddots  & {} & \vdots   \\0 & \cdots  & { {I}_{M} } & 0   \end{matrix} \right\]} }">
 
 
 Equivalently, <img src="https://latex.codecogs.com/svg.latex?{ {x}_{t} }"> is stable if all eigenvalues of **A**have modulus less than 1 (Lütkepohl, 2006). A stable process is one that
