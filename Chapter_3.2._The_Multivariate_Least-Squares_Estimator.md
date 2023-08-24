@@ -31,8 +31,7 @@ where <img src="https://latex.codecogs.com/svg.latex?S(B)=\text{tr}\[(X-BZ{)}'\S
 It can be shown (Lütkepohl, 2006) that the LS estimator can be obtained
 by
 
-
-<img src="https://latex.codecogs.com/svg.latex?\hat{B}= *X**Z*′(*Z**Z*′)<sup> − 1</sup>">
+<img src="https://latex.codecogs.com/svg.latex?\hat{B}= XZ′(ZZ′)<sup>−1</sup>">
 
 This result can be derived in several ways, however a simple approach
 follows from post-multiplying
