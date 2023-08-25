@@ -34,11 +34,6 @@ normalization). For our example, we will use the options shown in Figure
 <td><p><strong>Verbosity Level</strong></p></td>
 <td><p><strong>2</strong></p></td>
 </tr>
-<tr class="odd">
-<td><p><strong>ComponentsToKeep</strong></p></td>
-<td><p><strong>8; 11; 13; 19; 20; 23; 38; 39;</strong><br />
-(if typing component numbers manually, make sure to use semicolons to delimit numbers)</p></td>
-</tr>
 <tr class="even">
 <td><p><strong>EpochTimeRange</strong></p></td>
 <td><p><strong>[-1 1.25]</strong><br />
