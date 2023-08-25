@@ -135,7 +135,7 @@ Command-window shows the results of a sanity check performed on the
 specified model parameters (this is always performed prior to model
 fitting).*
 
-A progress bar should now popup indicating our progress for each
+A progress bar should now indicate our progress for each
 condition (*RespCorr*, *RespWrong*). When this is complete, you should
 see the resulting figures shown in the figure below. On the left is the result of
 the model order selection for *RespWrong*, and on the right is the result for
@@ -149,21 +149,18 @@ AIC and FPE criteria do not appear to exhibit a clear minimum across the
 specified model range. In contrast, SBC shows a clear minimum peaking
 around *p*=5 (which is likely too low given that we will only be able to
 estimate 2.5 spectral peaks for each pair of variables), while HQ shows a
-clear minimum around *p*=11 and *p*=13 for *RespWrong* and *RespCorr*,
-respectively. Note, however, that in both *RespWrong* and *RespCorr*, the
+clear minimum around *p*=10 for *RespWrong* and *RespCorr*. Note, however, that in both *RespWrong* and *RespCorr*, the
 upper limit on the model order selection criteria is approximately
 *p*=15. If we click on the top panel of *RespCorr*, we get an expanded
-view of the panel (Figure 15a). Likewise, clicking on the histogram for
-HQ pops up an expanded view of the histogram (Figure 15b). Note that
+view of the panel. Likewise, clicking on the histogram for
+HQ pops up an expanded view of the histogram. The shaded region indicate the range where 90% of the optional model order lie and text such as 20+-6 indicate the mean and standard deviation for each model order selection criteria. Note that
 although the minimum for the HQ criterion (turquoise) is at *p*=13, the
 upper limit of the “elbow” for the HQ criterion is around *p*=15 or
-*p*=16. It also appears that AIC/FPE begins to “flatten out” after p=15.
+*p*=16. It also appears that AIC/FPE indicates larger values of about 20 compared to SBC and HQ.
 From this, we might conclude that a suitable, safe model order for all
 windows and conditions is *p*=15.
 
 ![Screen Shot 2023-08-24 at 11 38 39 PM](https://github.com/sccn/SIFT/assets/1872705/a5f08d2a-8366-4cc2-b9af-1af5078415af)
-
-![Image:images/SIFTfig14.jpg](images/SIFTfig14.jpg )
 
 *Figure caption. Results of model order selection for
 **RespWrong** (left) and **RespCorr** (right). The top panel plots the
