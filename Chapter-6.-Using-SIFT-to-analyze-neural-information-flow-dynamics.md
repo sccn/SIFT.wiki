@@ -15,7 +15,7 @@ localized in 3D space e.g. using dipole fitting (**`pop_dipfit()`**).
 Detailed information on performing an ICA decomposition and source
 localization can be found in the EEGLAB wiki. In this example we will be
 using two datasets from a single subject performing a two-back with
-feedback continuous performance task depicted in Figure 3 (Onton and
+feedback continuous performance task depicted in the figure below (Onton and
 Makeig, 2007). Here the subject is presented with a continuous stream of
 letters, separated by \~1500 ms, and instructed to press a button with
 the right thumb if the current letter matches the one presented twice
