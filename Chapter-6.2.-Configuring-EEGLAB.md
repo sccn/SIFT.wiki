@@ -8,8 +8,7 @@ First start up EEGLAB from the MATLAB® command-prompt:
 
 
 Before we load any data, we need to make sure we have the right memory
-options set. From the EEGLAB menu select **File <img src="https://latex.codecogs.com/svg.latex?\to "> Memory and other options**. Make sure your memory options are set as in Figure
-4 below.
+options set. From the EEGLAB menu select **File <img src="https://latex.codecogs.com/svg.latex?\to "> Memory and other options**. Make sure your memory options are set as in the figure below.
 
 
 
