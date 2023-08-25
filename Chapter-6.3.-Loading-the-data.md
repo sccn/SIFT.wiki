@@ -8,7 +8,7 @@ Now let’s load our sample datasets in EEGLAB. We will first load the
 
 We must now select the length of data epoch to process. The original data epochs are from -2 to 2 seconds, but we will only process the data from -1 to 1.25 seconds (mostly to speed up computation). To do so, use EEGLAB menu item **Edit > Select data** and enter "-1 1.25" in the time range edit box. Press OK and overwrite the current dataset. You must repeat this procedure for both datasets individually.
  
-![Screen Shot 2023-08-24 at 10 45 40 PM](https://github.com/sccn/SIFT/assets/1872705/21245191-b97b-45c2-8f4b-46778b6a0640)
+![Screen Shot 2023-08-24 at 10 48 04 PM](https://github.com/sccn/SIFT/assets/1872705/b6c48212-3c6a-4838-be6e-eb47bfff871d)
 
 *Figure caption. Selecting shorter epochs*
 
