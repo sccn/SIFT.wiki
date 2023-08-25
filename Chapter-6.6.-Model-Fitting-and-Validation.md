@@ -29,8 +29,28 @@ size** of 0.1 sec (10 ms). This is approximately 1 cycle of a 2.5 Hz
 oscillation and should allow us to adequately model information flow
 from the lowest frequency band of interest (delta) up to our Nyquist
 frequency of 128 Hz. Consult the theory section (6.6.1. ) below for more
-details on selecting an appropriate window length. Your GUI should
-appear as shown in Figure 10 with options set as in the table below:
+details on selecting an appropriate window length. 
+
+Here we can choose
+to calculate one or more of the information criteria listed in the section
+3.5. over a range of model orders (*p<sub>min</sub>* to
+*p<sub>max</sub>*). If more than one window is available, the
+information criteria are calculated for each window, and histograms will
+be generated showing the distribution of optimal model orders for all
+windows. If we have a large number of windows and are pressed for time,
+we can specify a random percentage of windows for which to calculate the
+criteria (**% windows to sample**). Bear in mind, however, that
+increasing the number of windows used will result in a better estimate
+of the empirical distribution of the information criteria across
+windows. Additionally, for a fast, approximate estimate of the
+information criteria, we can choose to **downdate** the model
+(Neumaier and Schneider, 2001). Rather than fitting p<sub>max</sub> –
+p<sub>min</sub> VAR models of increasing order, this fits a single
+VAR\[*p<sub>max</sub>*\] model, and downdates the noise covariance
+matrix to obtain approximate estimates of the information criteria for
+<img src="https://latex.codecogs.com/svg.latex?p\~\epsilon \~\{ {{p}_{min} },\ldots ,{{p}_{max} }\}">
+
+Your GUI should appear as shown in the figure below with options set as in the table below:
 
 |                           |                 |
 |---------------------------|-----------------|
@@ -39,6 +59,9 @@ appear as shown in Figure 10 with options set as in the table below:
 | **Window length (sec)**   | **0.4**         |
 | **Step Size (sec)**       | **0.01**        |
 | **Model Order**           | **\[1 30\]**    |
+| **Downdate**              | **True**        |
+| **Model Order**           | **\[1 30\]**    |
+| **Windows to sample**     | **100**         |
 
 ![Screen Shot 2023-08-24 at 11 00 35 PM](https://github.com/sccn/SIFT/assets/1872705/fdffcad0-2fe5-457e-aff3-cc5ca0247f26)
 
@@ -108,65 +131,11 @@ final model). Our window size (0.4 seconds) is a little short, but we will run t
 
 ![Screen Shot 2023-08-24 at 11 01 40 PM](https://github.com/sccn/SIFT/assets/1872705/0970316e-6302-48db-9106-becacdd37d92)
 
-
-
-![Image:images/SIFTfig12.jpg](images/SIFTfig12.jpg )
-
-<font color=royalblue>Figure 12. Sanity check on the model parameters.
+*Figure caption. Sanity check on the model parameters.
 Command-window shows the results of a sanity check performed on the
 specified model parameters (this is always performed prior to model
-fitting).</font>
+fitting).*
 
-
-The model order selection GUI is shown in Figure 13. Here we can choose
-to calculate one or more of the information criteria listed in section
-3.5. over a range of model orders (*p<sub>min</sub>* to
-*p<sub>max</sub>*). If more than one window is available, the
-information criteria are calculated for each window, and histograms will
-be generated showing the distribution of optimal model orders for all
-windows. If we have a large number of windows and are pressed for time,
-we can specify a random percentage of windows for which to calculate the
-criteria (**% windows to sample**). Bear in mind, however, that
-increasing the number of windows used will result in a better estimate
-of the empirical distribution of the information criteria across
-windows. Additionally, for a fast, approximate estimate of the
-information criteria, we can choose to ***downdate*** the model
-(Neumaier and Schneider, 2001). Rather than fitting p<sub>max</sub> –
-p<sub>min</sub> VAR models of increasing order, this fits a single
-VAR\[*p<sub>max</sub>*\] model, and downdates the noise covariance
-matrix to obtain approximate estimates of the information criteria for
-<img src="https://latex.codecogs.com/svg.latex?p\~\epsilon \~\{ {{p}_{min} },\ldots ,{{p}_{max} }\}">
-
-For this example, set the parameters as shown in Figure 13 and in the
-table below:
-
-
-
-<table>
-<tbody>
-<tr class="odd">
-<td><p>Option</p></td>
-<td><p>Value</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Order criteria</strong></p></td>
-<td><p><strong>select all</strong><br />
-(hold down Ctrl (Win/Linux) or Command (Mac) and click to select multiple criteria)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Downdate model</strong></p></td>
-<td><p><strong>checked</strong></p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Model order range</strong></p></td>
-<td><p><strong>1 - 30</strong></p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>% windows to sample</strong></p></td>
-<td><p><strong>100</strong></p></td>
-</tr>
-</tbody>
-</table>
 
 
 Click **OK** to continue.
