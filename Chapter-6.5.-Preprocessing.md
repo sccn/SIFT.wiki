@@ -34,11 +34,6 @@ normalization). For our example, we will use the options shown in Figure
 <td><p><strong>Verbosity Level</strong></p></td>
 <td><p><strong>2</strong></p></td>
 </tr>
-<tr class="even">
-<td><p><strong>EpochTimeRange</strong></p></td>
-<td><p><strong>[-1 1.25]</strong><br />
-(1 second before button press event to 1.25 seconds after event)</p></td>
-</tr>
 <tr class="odd">
 <td><p><strong>NormalizeData</strong></p></td>
 <td><p><strong>checked</strong></p></td>
@@ -53,16 +48,14 @@ normalization). For our example, we will use the options shown in Figure
 
 
 Once these options have been input, click **OK**. Both datasets will be
-pre-processed using these settings and you will be prompted to create a
+pre-processed using these settings, and you will be prompted to create a
 new dataset(s) or overwrite the current datasets. Check “Overwrite” and
 click OK.
 
 
+![Screen Shot 2023-08-24 at 10 38 56 PM](https://github.com/sccn/SIFT/assets/1872705/b9cdc357-b413-419c-982c-f1b8b81a0765)
 
-![Image:images/SIFTfig9.jpg](images/SIFTfig9.jpg )
-
-<font color=royalblue> Figure 9 Preprocessing GUI. Accessible through
-pop_pre_prepData().</font>
+*Figure 9 Preprocessing GUI. Accessible through pop_pre_prepData().*
 
 <p><br />
 <br />
