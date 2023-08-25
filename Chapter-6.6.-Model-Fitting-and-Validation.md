@@ -46,9 +46,8 @@ appear as shown in Figure 10 with options set as in the table below:
 
 Before we move forward, let's see how to select the optional window length.
 
-<p><br />
-<th><p><span id="6.6.1. Theory: selecting a window length"> 6.6.1. Theory: selecting a window length </span></p></th>
-<p><br />
+6.6.1. Theory: selecting a window length
+------------------------------
 
 There are several important considerations that can aid us in choosing an appropriate window length. An appropriate window length often requires a compromise between one or more of the following considerations:
 1. Local Stationarity
@@ -92,6 +91,7 @@ Furthermore, if we are interested in frequency-domain quantities, we should cons
 
 
 6.6.2. Selecting the model order
+------------------------------
 
 Now that we have chosen our VAR algorithm, window length, and step size,
 we can proceed to model order selection. Click **Start Model Order
