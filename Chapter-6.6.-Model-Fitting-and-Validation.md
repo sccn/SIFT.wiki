@@ -161,8 +161,7 @@ upper limit of the “elbow” for the HQ criterion is around *p*=15 or
 From this, we might conclude that a suitable, safe model order for all
 windows and conditions is *p*=15.
 
-
-![Screen Shot 2023-08-24 at 11 05 56 PM](https://github.com/sccn/SIFT/assets/1872705/7b00b075-f2fe-4d4a-b08d-5fb74d284416)
+![Screen Shot 2023-08-24 at 11 38 39 PM](https://github.com/sccn/SIFT/assets/1872705/a5f08d2a-8366-4cc2-b9af-1af5078415af)
 
 ![Image:images/SIFTfig14.jpg](images/SIFTfig14.jpg )
 
