@@ -1,19 +1,15 @@
 Now that our model has been fit, we’d like to calculate some
 frequency-domain measures, such as the spectrum, coherence, and
-granger-causality. Bring up the Connectivity Estimation GUI by selecting
-**SIFT <img src="https://latex.codecogs.com/svg.latex?\to "> Connectivity**. You can start this from thecommand-line for a single dataset EEG using:
-
-
+granger-causality. Bring up the Connectivity Estimation GUI by selecting the menu item 
+**Tools > SIFT > Connectivity**. You can start this from the command line for a single dataset EEG using:
 
 ``` matlab
  EEG.CAT.Conn = pop_est_mvarConnectivity(EEG);
 ```
 
-
-You should now see the GUI shown in Figure 19 (left). Here we can
+You should now see the GUI shown in the figure below. Here, we can
 compute all the measures (and more) listed in Table 4 in section 4.3. We
-can specify a list of frequencies at which to compute the measure(s) and
-we can do some simple conversions of complex measures and spectral
+can specify a list of frequencies at which to compute the measure(s), and we can do some simple conversions of complex measures and spectral
 densities.
 
 
