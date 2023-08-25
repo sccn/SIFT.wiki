@@ -182,20 +182,16 @@ around 14.*
 6.6.3. Fitting the final model
 ------------------------------
 
+The following GUI then pops up.
 
-------------------------------
-------------------------------
-------------------------------
-------------------------------
-------------------------------
-------------------------------
-------------------------------
+![Screen Shot 2023-08-24 at 11 06 07 PM](https://github.com/sccn/SIFT/assets/1872705/7709ec02-78fd-4b66-bae0-e251ac394f05)
 
-Returning to our model order selection GUI, we now set the model order
+*Figure caption. GUI that pops up at the end of model order estimation.*
+
+You may press OK. You can also call this menu direction using **Tools > SIFT > Model Fitting and Validation > Fit AMVAR Model**. 
+The model-fitting GUI will then pop up. Returning to our model order selection GUI, we now set the model order
 option to **15** as per the previous discussion. The final set of
-parameters should appear as in Figure 16 and the table below:
-
-
+parameters the table below:
 
 |                           |                  |
 |---------------------------|------------------|
@@ -205,42 +201,39 @@ parameters should appear as in Figure 16 and the table below:
 | **Step size (sec)**       | **0.01** (10 ms) |
 | **Model order**           | **15**           |
 
+![Screen Shot 2023-08-25 at 1 19 50 PM](https://github.com/sccn/SIFT/assets/1872705/8168708b-bac2-4079-b22a-fb274f43a95f)
 
-
-![Image:images/SIFTfig16.jpg](images/SIFTfig16.jpg )
-
-<font color=royalblue>**Figure 16. Our final set of selected parameters
-for model fitting**. Note that we have selected the Vieira-Morf
+*Figure caption. This GUI allows entering parameters for model order estimation. Our final set of selected parameters
+for model fitting. Note that we have selected the Vieira-Morf
 algorithm, a window length of 0.4 seconds with a step size of 0.01 sec,
 and a model order of 15. Upon clicking OK, a progress bar will show us
-the status of the model-fitting algorithm. </font>
+the status of the model-fitting algorithm.*
 
+Click **OK** to continue. SIFT sanity check should proceed and generate
+no warnings or errors indicating we chose a valid set of model
+parameters, as shown below.
 
-Click **OK** to continue. Our sanity check should proceed and generate
-no warnings or errors indicating we chosen a valid set of model
-parameters. For each condition, the VAR\[15\] model will now be fit for
+![Screen Shot 2023-08-25 at 1 20 24 PM](https://github.com/sccn/SIFT/assets/1872705/0b89221c-1b2a-4e0c-9246-0a9721a01da4)
+
+*Figure caption. SIFT sanity check.*
+
+For each condition, the VAR\[15\] model will now be fit for
 each of the 186 windows. We should now see a progress bar indicating the
 model fitting progress for each condition. Depending on the speed of
-your computer, this may take a while, so you might want to get a coffee
-or do a little yoga or something. If you have little computer memory or
+your computer, this may take a while, so you might want to take a break or do a little yoga. If you have little computer memory or
 processor speed issues, you can *increase the step size to 0.03 sec*.
 This will reduce the computation time demands while still producing
-similar results as in the remainder of this exercise.
-
-
-
+similar results as in the remainder of this tutorial.
 
 6.6.4. Validating the fitted model
 ----------------------------------
 
 After you are refreshed from that Yoga session and the model has been
 fit for each condition, we will need to validate our fitted model.
-Select **SIFT <img src="https://latex.codecogs.com/svg.latex?\to "> Model Fitting and Validation <img src="https://latex.codecogs.com/svg.latex?\to ">Validate Model** from the EEGLAG menu. This can also be achieved from
-the command-line using:
+Select menu item **Tools > SIFT > Model Fitting and Validation > Validate Model**. This can also be achieved from
+the command line using:
 
-
-
-``` matlab
+```matlab
  pop_est_validateMVAR(EEG);
 ```
 
