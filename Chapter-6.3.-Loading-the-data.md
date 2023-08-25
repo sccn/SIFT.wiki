@@ -2,8 +2,6 @@ Now let’s load our sample datasets in EEGLAB. We will first load the
 *RespWrong.set* file and then *RespCorr.set* located in the
 **<SIFT-path>`/Data/`** folder.
 
-
-
 ![Image:images/SIFTfig5.jpg](images/SIFTfig5.jpg )
 
 *Figure caption. Load RespWrong.set then RespCorr.set*
@@ -11,7 +9,8 @@ Now let’s load our sample datasets in EEGLAB. We will first load the
 It is now necessary to select which components to process. To do so, use 
 EEGLAB  **Tools > Remove components from data** and enter the following list of components to keep "8 11 13 19 20 23 38 39." These components have been preselected. If you are processing your dataset, you must select components to study. Note that SIFT can usually only analyze up to 9 components. This is a limitation of using Partial coherence and Granger causality measures that factor out the contribution of indirect interactions. If you are not using Partial coherence and Granger causality measures, you can use as many components as you want. Note also that SIFT does allow selecting these components if you are processing the data from the command line -- since we are using a GUI approach, we will be selecting components at this stage.
 
-![Screen Shot 2023-08-24 at 10 15 20 PM](https://github.com/sccn/SIFT/assets/1872705/c42f6049-85b6-4674-b19e-172ea5cc238b)
+![Screen Shot 2023-08-24 at 10 17 38 PM](https://github.com/sccn/SIFT/assets/1872705/06ae2db5-4742-4d68-b53f-60763e3a963a)
+*Figure caption. Selecting components of interest*
 
 Once the components have been selected, you may overwrite the parent dataset. You must repeat this procedure for each of the two datasets (the components' indices are the same since the two datasets have the same ICA decomposition).
 
