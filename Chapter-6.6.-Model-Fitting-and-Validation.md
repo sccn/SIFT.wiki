@@ -171,8 +171,6 @@ across the selected data windows.*
 
 ![Screen Shot 2023-08-24 at 11 48 05 PM](https://github.com/sccn/SIFT/assets/1872705/d5abe97f-b9d5-4723-b189-b025ad6892e5)
 
-![Image:images/SIFTfig15.jpg](images/SIFTfig15.jpg )
-
 *Figure caption. Left: Close-up view of SBC (red), HQ
 (turquoise), FPE (green), AIC (blue) information criteria plotted versus
 model order. Note that FPE and AIC plots are almost identical. Right:
@@ -181,10 +179,16 @@ information criterion. Vertical markers denote distribution mean. Note
 the distribution is somewhat bimodal with one peak around 9 and another
 around 14.*
 
-
-
-
 6.6.3. Fitting the final model
+------------------------------
+
+
+------------------------------
+------------------------------
+------------------------------
+------------------------------
+------------------------------
+------------------------------
 ------------------------------
 
 Returning to our model order selection GUI, we now set the model order
