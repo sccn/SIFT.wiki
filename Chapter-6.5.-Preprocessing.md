@@ -76,7 +76,7 @@ pop_pre_prepData().</font>
 <tbody>
 <tr class="odd">
 <td><p>SIFT currently allows the user access to the following pre-processing options:<br />
-:1. Component selection</p>
+<dd>1. Component selection (command line call only)</p>
 <dl>
 <dt></dt>
 <dd>2. Epoching
