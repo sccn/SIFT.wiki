@@ -36,8 +36,8 @@ from the EEGLAB dipfit plug-in.
 
 ![Image:images/SIFTfig3.jpg](images/SIFTfig3.jpg )
 
-<font color=royalblue>Figure caption. Two-back with feedback CPT (Onton and
-Makeig, 2007). </font>
+*Figure caption. Two-back with feedback CPT (Onton and
+Makeig, 2007).*
 
 
 
