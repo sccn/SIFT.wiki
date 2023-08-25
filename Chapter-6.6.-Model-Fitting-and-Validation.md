@@ -47,8 +47,7 @@ information criteria, we can choose to **downdate** the model
 (Neumaier and Schneider, 2001). Rather than fitting p<sub>max</sub> –
 p<sub>min</sub> VAR models of increasing order, this fits a single
 VAR\[*p<sub>max</sub>*\] model, and downdates the noise covariance
-matrix to obtain approximate estimates of the information criteria for
-<img src="https://latex.codecogs.com/svg.latex?p\~\epsilon \~\{ {{p}_{min} },\ldots ,{{p}_{max} }\}">
+matrix to obtain approximate estimates of the information criteria.
 
 Your GUI should appear as shown in the figure below with options set as in the table below:
 
