@@ -15,4 +15,4 @@ options set. From the EEGLAB menu select **File <img src="https://latex.codecogs
 
 ![Image:images/SIFTfig4.png](images/SIFTfig4.png )
 
-<font color=royalblue> Figure 4. Memory options for EEGLAB. </font>
+<font color=royalblue> Figure caption. Memory options for EEGLAB. </font>
