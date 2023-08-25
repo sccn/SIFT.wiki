@@ -6,7 +6,7 @@ Now let’s load our sample datasets in EEGLAB. We will first load the
 
 ![Image:images/SIFTfig5.jpg](images/SIFTfig5.jpg )
 
-<font color=royalblue> Figure 5. Load RespWrong.set then RespCorr.set
+<font color=royalblue> Figure caption. Load RespWrong.set then RespCorr.set
 </font>
 
 
@@ -18,7 +18,7 @@ conditions.
 
 ![Image:images/SIFTfig6.jpg](images/SIFTfig6.jpg )
 
-<font color=royalblue> Figure 6. Select both datasets in EEGLAB </font>
+<font color=royalblue> Figure caption. Select both datasets in EEGLAB </font>
 
 
 Note that the “ICA weights” field in the dataset description is set to
