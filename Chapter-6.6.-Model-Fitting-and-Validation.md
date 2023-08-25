@@ -218,7 +218,7 @@ parameters, as shown below.
 *Figure caption. SIFT sanity check.*
 
 For each condition, the VAR\[15\] model will now be fit for
-each of the 186 windows. We should now see a progress bar indicating the
+each of the 238 windows. We should now see a progress bar indicating the
 model fitting progress for each condition. Depending on the speed of
 your computer, this may take a while, so you might want to take a break or do a little yoga. If you have little computer memory or
 processor speed issues, you can *increase the step size to 0.03 sec*.
@@ -274,14 +274,14 @@ Click **OK** to continue. You should now see a sequence of progress bars
 for each condition. This may take a while.
 
 Once the model validation routines have been completed, you should see
-the results shown for each condition, as in the figure below. The top panel of
+the results shown for each of the two conditions, as in the figure below. The top panel of
 each figure shows the results of the whiteness tests as a function of
 the window index (sorted in order of temporal precedence). For the
 Portmanteau tests, we have plotted the p-value for acceptance of the
 null hypothesis of correlated residuals (namely 1-*p* where *p* is the
 p-value for rejection of the null hypothesis). Values greater than 0.05
 (blue dashed line) indicates the residuals are white at the p\<0.05
-level. For the ACF test (green) we have plotted the probability of an
+level. For the ACF test (red) we have plotted the probability of an
 observed ACF coefficient to be within the expected interval for white
 residuals. Values greater than 0.95 indicate the residuals are white at
 the p\<0.05 level. The fraction of windows that pass the whiteness test
@@ -293,11 +293,9 @@ the portmanteau tests may indicate that we may want to use a slightly
 larger model order (e.g., *p*=16) or perhaps a smaller window size (to
 improve local stationarity).
 
-
 The middle panel shows the percent consistency plotted versus the increasing
 window index. Note that the PC is reliably high (µ≈87%), suggesting a
 reasonable model fit.
-
 
 The lower panel shows the stability index for each window. Values above
 or near 0 indicate an unstable (and possibly nonstationary) model. In
@@ -306,25 +304,18 @@ window length to improve the local stationarity of the data. In our example,
 the stability index is reliably low, indicating a stable/stationary
 model.
 
-
 The validation checks all indicate a reasonably fit model (although
 there may be room for improvement of the fit). Assuming we are
 comfortable with this we can now proceed to spectral/connectivity
 estimation and visualization.
 
+![Screen Shot 2023-08-25 at 1 46 27 PM](https://github.com/sccn/SIFT/assets/1872705/738fb14a-c872-489a-a9b0-6e62ef3ebdb1)
 
-
-![Image:images/SIFTfig18a.jpg](images/SIFTfig18a.jpg )
-
-
-![Image:images/SIFTfig18b.jpg](images/SIFTfig18b.jpg )
-
-<font color=royalblue>**Figure 18. Results of model validation for
-RespWrong (top) and RespCorr (bottom) conditions**. For each condition a
-validation statistic is plotted versus window number (sorted in order of
+*Figure caption. Results of model validation for
+RespWrong (top) and RespCorr (bottom) conditions**. For each condition, a
+validation statistic is plotted versus the window index (sorted in order of
 temporal precedence). If only one window is available, bar plots are
 generated instead. The top panel shows the significance level for
-rejection of the hypothesis of correlated residuals. For Portmanteau
-tests (LMP, Box-Pierce, Ljung-Box), a value greater than 0.05 (dashed
-<img src="https://latex.codecogs.com/svg.latex?\le">line), a value greater than 0.95 indicates white residuals at the p
-<img src="https://latex.codecogs.com/svg.latex?\le "> 0.05 level. The middle panel shows the percentconsistency. The bottom panel shows the stability index.</font>
+rejecting the hypothesis of correlated residuals. For Portmanteau
+tests (LMP, Box-Pierce, Ljung-Box), a value greater than 0.05 (dashed line), a value greater than 0.95 indicates white residuals at the p
+> 0.05 level. The middle panel shows the percent consistency. The bottom panel shows the stability index.*
