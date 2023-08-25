@@ -64,8 +64,8 @@ click OK.
 
 SIFT currently allows the user access to the following pre-processing options:
 1. Component selection (command line call only)</p>
-2. Epoching
-3. Filtering
+2. Epoching (command line call only)
+3. Filtering (command line call only)
 4. Downsampling
 5. Differencing
 6. Detrending
