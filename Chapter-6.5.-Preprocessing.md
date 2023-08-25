@@ -64,9 +64,10 @@ click OK.
 <font color=royalblue> Figure 9 Preprocessing GUI. Accessible through
 pop_pre_prepData().</font>
 
-
+<p><br />
+<br />
 <span id="6.5.1.1. Preprocessing"> <em>6.5.1.2. Preprocessing</em> </span></p>
-
+<p><br />
 
 SIFT currently allows the user access to the following pre-processing options:
 1. Component selection (command line call only)</p>
