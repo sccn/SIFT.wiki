@@ -94,9 +94,7 @@ Furthermore, if we are interested in frequency-domain quantities, we should cons
 ------------------------------
 
 Now that we have chosen our VAR algorithm, window length, and step size,
-we can proceed to model order selection. Click **Start Model Order
-Assistant**. You should see a command window pop up indicating that some
-warnings were generated (Figure 12). The Matlab command-window shows the
+we can proceed to model order analysis. Upon pressing **OK** in the previous GUI. You should see a warning window pop up below. It shows
 results of a sanity check that evaluates the ratio of parameters to
 datapoints, calculates the number of estimable frequencies, checks the
 time-frequency product, and performs other relevant checks. Information
@@ -106,11 +104,10 @@ we are being warned that the ratio of free parameters to datapoints is
 greater than 0.1, which may be a cause for concern. This is because our
 upper model order of 30 is quite large. Let’s go ahead and ignore this
 error (we are likely to use a much lower model order when we fit our
-final model). Click **OK** to continue to the model order selection GUI.
-
-We are greeted with the warning below. Our window size (0.4 seconds) is a little short, but we will run the fitting anyway (we discuss window length below). Simply press **OK**.
+final model). Our window size (0.4 seconds) is a little short, but we will run the fitting anyway (we discuss window length above). Simply press **OK**.
 
 ![Screen Shot 2023-08-24 at 11 01 40 PM](https://github.com/sccn/SIFT/assets/1872705/0970316e-6302-48db-9106-becacdd37d92)
+
 
 
 ![Image:images/SIFTfig12.jpg](images/SIFTfig12.jpg )
