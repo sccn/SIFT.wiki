@@ -8,16 +8,20 @@ Now let’s load our sample datasets in EEGLAB. We will first load the
 
 *Figure caption. Load RespWrong.set then RespCorr.set*
 
+It is now necessary to select which components to process. To do so, use 
+EEGLAB  **Tools > Remove components from data** and enter the following list of components to keep "8 11 13 19 20 23 38 39." These components have been preselected. If you are processing your dataset, you must select components to study. Note that SIFT can usually only analyze up to 9 components. This is a limitation of using Partial coherence and Granger causality measures that factor out the contribution of indirect interactions. If you are not using Partial coherence and Granger causality measures, you can use as many components as you want. Note also that SIFT does allow selecting these components if you are processing the data from the command line -- since we are using a GUI approach, we will be selecting components at this stage.
+
+![Screen Shot 2023-08-24 at 10 15 20 PM](https://github.com/sccn/SIFT/assets/1872705/c42f6049-85b6-4674-b19e-172ea5cc238b)
+
+Once the components have been selected, you may overwrite the parent dataset. You must repeat this procedure for each of the two datasets (the components' indices are the same since the two datasets have the same ICA decomposition).
+
 Now select both datasets from the **Datasets > Select multiple datasets** menu. This will enable SIFT to process these
 datasets in sequence, and visualize differences in connectivity between
 conditions.
 
-
-
 ![Image:images/SIFTfig6.jpg](images/SIFTfig6.jpg )
 
 *Figure caption. Select both datasets in EEGLAB*
-
 
 Note that the “ICA weights” field in the dataset description is set to
 “Yes” indicating we have ICA decompositions for both these datasets.
@@ -27,6 +31,4 @@ pipeline, although it is possible to apply low-level SIFT command-line
 routines to analyze connectivity using channel data. Future releases of
 SIFT will support a wider variety of data formats.
 
-It is now necessary to select which components to process. To do so, use 
-EEGLAB  **Tools > Remove components from data**
 
