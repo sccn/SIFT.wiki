@@ -9,7 +9,7 @@ Now let’s load our sample datasets in EEGLAB. We will first load the
 It is now necessary to select which components to process. To do so, use 
 EEGLAB  **Tools > Remove components from data** and enter the following list of components to keep "8 11 13 19 20 23 38 39." These components have been preselected. If you are processing your dataset, you must select components to study. Note that SIFT can usually only analyze up to 9 components. This is a limitation of using Partial coherence and Granger causality measures that factor out the contribution of indirect interactions. If you are not using Partial coherence and Granger causality measures, you can use as many components as you want. Note also that SIFT does allow selecting these components if you are processing the data from the command line -- since we are using a GUI approach, we will be selecting components at this stage.
 
-![Screen Shot 2023-08-24 at 10 22 40 PM](https://github.com/sccn/SIFT/assets/1872705/108819a8-2e85-44c2-a19c-714ac03c0415)
+![Screen Shot 2023-08-24 at 10 23 24 PM](https://github.com/sccn/SIFT/assets/1872705/5d64bd70-5143-4c00-a686-1d5a5ba7e01a)
 
 *Figure caption. Selecting components of interest*
 
