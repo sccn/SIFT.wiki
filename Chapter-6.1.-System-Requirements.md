@@ -1,7 +1,7 @@
 It is assumed that you have **Matlab® 2008a** or later, the Signal
 Processing Toolbox, Statistics Toolbox,
 [EEGLAB](http://sccn.ucsd.edu/eeglab/) and the
-[SIFT](http://sccn.ucsd.edu/wiki/SIFT#SIFT_Downloads) toolbox.
+[SIFT](http://sccn.ucsd.edu/wiki/SIFT#SIFT_Downloads) toolbox. SIFT should work with all versions of EEGLAB (10 and later). This version of the tutorial was tested with EEGLAB 2023.1.
 
 To **get started**, follow these steps:
 
