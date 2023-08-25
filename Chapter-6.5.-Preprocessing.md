@@ -4,20 +4,7 @@ The first step in our pipeline is to pre-process the data. Select **SIFT > Pre-p
 EEG = pop_pre_prepData(EEG)
 ```
 
-The first thing you will see is the splash screen (Figure 8). This lists
-acknowledgments, disclaimers, and, most importantly, the reference
-(Mullen et al, 2010) to cite in your presentations/publications if you
-use SIFT. This is very important for continuing maintenance/development
-of SIFT so **please don’t forget to cite!**
-
-
-
-![Image:images/SIFTfig8.jpg](images/SIFTfig8.jpg )
-
-<font color=royalblue>Figure 8. SIFT splash screen.</font>
-
-
-Click **Close** to bring up the Preprocessing GUI. Figure 9 shows the
+The figure below shows the
 GUI, set to the options we will be using for this example. For most
 GUIs, help text for each menu item appears in the **Help Pane** at the
 bottom of the GUI when the menu item is selected (for other GUIs help
