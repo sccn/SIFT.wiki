@@ -65,43 +65,25 @@ click OK.
 pop_pre_prepData().</font>
 
 
+<span id="6.5.1.1. Preprocessing"> <em>6.5.1.2. Preprocessing</em> </span></p>
 
 
-<table>
-<thead>
-<tr class="header">
-<th><p><span id="6.5.1. Theory: preprocessing"> 6.5.1. Theory: preprocessing </span></p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p>SIFT currently allows the user access to the following pre-processing options:<br />
-<dd>1. Component selection (command line call only)</p>
-<dl>
-<dt></dt>
-<dd>2. Epoching
-</dd>
-<dd>3. Filtering
-</dd>
-<dd>4. Downsampling
-</dd>
-<dd>5. Differencing
-</dd>
-<dd>6. Detrending
-</dd>
-<dd>7. Normalization
-</dd>
-</dl>
-<p><br />
+SIFT currently allows the user access to the following pre-processing options:
+1. Component selection (command line call only)</p>
+2. Epoching
+3. Filtering
+4. Downsampling
+5. Differencing
+6. Detrending
+7. Normalization
+
 Many of these preprocessing steps can also be performed from EEGLAB prior to starting SIFT (see the EEGLAB Wiki). Pre-processing can be performed from the command-line using SIFT’s <strong><code>pre_prepData()</code></strong> function<br />
-<br />
-<span id="6.5.1.1. Component Selection"> <em>6.5.1.1. Component Selection</em> </span></p>
+
+Ideally, one should fit a multivariate causal model to <em>all</em> available variables. This helps reduce the chances of false positives in connectivity (e.g., spurious causation) due to exogenous causal influences from excluded variables – i.e., “non-brain” components (Schelter et al., 2006; Pearl, 2009). However, increasing the number of variables also increases the number of parameters that we must estimate using a VAR model. For example, if we wish to fit a VAR model of order <em>p</em>, increasing the number of variables from <em>M</em> to <em>M</em>+1 requires us to estimate (2<em>M</em> + 1)<em>p</em> additional parameters. This, in turn, increases the minimal amount of data we need to adequately fit our model (see the discussion on Window Length in section 6.6.1. ). Thus, when limited data is available, it is often necessary to fit our models to a subset of relevant variables.
+
+Variables can be selected using several approaches. One approach is to estimate the partial coherence between all variables using a non-parametric method (e.g., FFTs, or wavelets) and then only keep those variables that show significant partial coherence with at least one other variable. If one is working with ICA components, another (possibly complementary) approach is to select only a subset of ICs that are clearly related to brain activity. This can be performed manually (Onton and Makeig, 2009) or with the assistance of automation tools such as ADJUST (Mognon et al., 2010). The validity of this approach relies on the (rather strong) assumption that ICA has effectively removed all non-brain activity from brain components, such that there is no shared information between variables in the preserved set and those excluded from the set. See (Fitzgibbon et al., 2007; Onton and Makeig, 2009) for discussions on the topic. Both approaches can be performed using standard EEGLAB routines, as documented in the EEGLAB Wiki. In practice, one should apply a combination of these two approaches, selecting the largest subset of partially coherent ICs which will afford an adequate model fit given the amount of data available while giving the highest priority to those ICs that likely arise from brain sources and which demonstrate significant partial coherence with one or more other “brain” ICs.</p>
 <p><br />
-Ideally, one should fit a multivariate causal model to <em>all</em> available variables. This helps reduce the chances of false positives in connectivity (e.g., spurious causation) due to exogenous causal influences from excluded variables – i.e. “non-brain” components (Schelter et al., 2006; Pearl, 2009). However, increasing the number of variables also increases the number of parameters which we must estimate using a VAR model. For example, if we wish to fit a VAR model of order <em>p</em>, increasing the number of variables from <em>M</em> to <em>M</em>+1 requires us to estimate (2<em>M</em> + 1)<em>p</em> additional parameters. This in turn increases the minimal amount of data we need to adequately fit our model (see the discussion on Window Length in section 6.6.1. ). Thus, when limited data is available it is often necessary to fit our models to a subset of relevant variables.</p>
-<p><br />
-Variables can be selected using several approaches. One approach is to estimate the partial coherence between all variables using a non-parametric method (e.g., FFTs, or wavelets) and then only keep those variables that show significant partial coherence with at least one other variable. If one is working with ICA components, another (possibly complementary) approach is to select only a subset of ICs that are clearly related to brain activity. This can be performed manually (Onton and Makeig, 2009) or with the assistance of automation tools such as ADJUST (Mognon et al., 2010). The validity of this approach relies on the (rather strong) assumption that ICA has effectively removed all non-brain activity from brain components, such that there is no shared information between variables in the preserved set and those excluded from the set. See (Fitzgibbon et al., 2007; Onton and Makeig, 2009) for discussions on the topic. Both approaches can be performed using standard EEGLAB routines, as documented in the EEGLAB Wiki. In practice, one should apply a combination of these two approaches, selecting the largest subset of partially-coherent ICs which will afford an adequate model fit given the amount of data available, while giving highest priority to those ICs which likely arise from brain sources and which demonstrate significant partial coherence with one or more other “brain” ICs.</p>
-<p><br />
-Sparse VAR estimation methods generally obviate the need to select variables by imposing additional sparsity constraints on the model coefficients. Although we may have a large number of variables, and therefore a large number of coefficients to estimate, we assume that only a small subset of the coefficients are non-zero at any given time, effectively decreasing the amount of data required to obtain unbiased coefficients estimates (Valdés-Sosa et al., 2005; Schelter et al., 2006). We are currently implementing this approach and sparse VAR modeling will be incorporated into SIFT in an upcoming release.</p>
+Sparse VAR estimation methods generally obviate the need to select variables by imposing additional sparsity constraints on the model coefficients. Although we may have a large number of variables and, therefore, a large number of coefficients to estimate, we assume that only a small subset of the coefficients are non-zero at any given time, effectively decreasing the amount of data required to obtain unbiased coefficients estimates (Valdés-Sosa et al., 2005; Schelter et al., 2006). We are currently implementing this approach, and sparse VAR modeling will be incorporated into SIFT in an upcoming release.</p>
 <p><br />
 <br />
 <span id="6.5.1.2. Epoching"> <em>6.5.1.2. Epoching</em> </span></p>
