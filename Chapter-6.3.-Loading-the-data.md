@@ -6,9 +6,7 @@ Now let’s load our sample datasets in EEGLAB. We will first load the
 
 ![Image:images/SIFTfig5.jpg](images/SIFTfig5.jpg )
 
-<font color=royalblue> Figure caption. Load RespWrong.set then RespCorr.set
-</font>
-
+*Figure caption. Load RespWrong.set then RespCorr.set*
 
 Now select both datasets from the **Datasets <img src="https://latex.codecogs.com/svg.latex?\to "> Select multiple datasets** menu. This will enable SIFT to process these
 datasets in sequence, and visualize differences in connectivity between
@@ -18,7 +16,7 @@ conditions.
 
 ![Image:images/SIFTfig6.jpg](images/SIFTfig6.jpg )
 
-<font color=royalblue> Figure caption. Select both datasets in EEGLAB </font>
+*Figure caption. Select both datasets in EEGLAB*
 
 
 Note that the “ICA weights” field in the dataset description is set to
