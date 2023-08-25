@@ -19,7 +19,7 @@ Now select both datasets from the **Datasets > Select multiple datasets** menu. 
 datasets in sequence, and visualize differences in connectivity between
 conditions.
 
-![Image:images/SIFTfig6.jpg](images/SIFTfig6.jpg )
+![Screen Shot 2023-08-24 at 10 36 47 PM](https://github.com/sccn/SIFT/assets/1872705/4cfc67b6-c94d-4216-abcd-b09829cd4cd4)
 
 *Figure caption. Select both datasets in EEGLAB*
 
