@@ -135,54 +135,43 @@ Command-window shows the results of a sanity check performed on the
 specified model parameters (this is always performed prior to model
 fitting).*
 
-
-
-Click **OK** to continue.
-
-
-
-![400px](images/SIFTfig13.jpg )
-
-<font color=royalblue>Figure 13. The Model Order Selection GUI generated
-by **`pop_est_selModelOrder()`**</font>
-
-
 A progress bar should now popup indicating our progress for each
 condition (*RespCorr*, *RespWrong*). When this is complete, you should
-see the resulting figures shown in Figure 14. On left is the result of
-model order selection for *RespWrong* and on the right is the result for
+see the resulting figures shown in the figure below. On the left is the result of
+the model order selection for *RespWrong*, and on the right is the result for
 *RespCorr*. The top panel shows the information criteria (averaged
-across windows) plotted versus model. The vertical lines indicates the
+across windows) plotted versus the model. The vertical lines indicate the
 average optimal model order (model order that minimizes the information
-criterion) for a each criterion. The lower array of histograms show the
-distribution of optimal model orders for all windows, for each
-criterion. Note that, as mentioned in section 3.5. for many windows the
+criterion) for each criterion. The lower array of histograms shows the
+distribution of optimal model orders for all windows for each
+criterion. Note that, as mentioned in section 3.5., for many windows, the
 AIC and FPE criteria do not appear to exhibit a clear minimum across the
 specified model range. In contrast, SBC shows a clear minimum peaking
 around *p*=5 (which is likely too low given that we will only be able to
-estimate 2.5 spectral peaks for each pair of variables) while HQ shows a
+estimate 2.5 spectral peaks for each pair of variables), while HQ shows a
 clear minimum around *p*=11 and *p*=13 for *RespWrong* and *RespCorr*,
-respectively. Note, however that in both *RespWrong* and *RespCorr*, the
+respectively. Note, however, that in both *RespWrong* and *RespCorr*, the
 upper limit on the model order selection criteria is approximately
 *p*=15. If we click on the top panel of *RespCorr*, we get an expanded
-view of the panel (Figure 15a). Likewise clicking on the histogram for
+view of the panel (Figure 15a). Likewise, clicking on the histogram for
 HQ pops up an expanded view of the histogram (Figure 15b). Note that
-although the minimum for HQ criterion (turquoise) is at *p*=13, the
+although the minimum for the HQ criterion (turquoise) is at *p*=13, the
 upper limit of the “elbow” for the HQ criterion is around *p*=15 or
-*p*=16. It also appear that AIC/FPE begin to “flatten out” after p=15.
-From this we might conclude that a suitable, safe model order for all
-windows and conditions is be *p*=15.
+*p*=16. It also appears that AIC/FPE begins to “flatten out” after p=15.
+From this, we might conclude that a suitable, safe model order for all
+windows and conditions is *p*=15.
 
 
+![Screen Shot 2023-08-24 at 11 05 56 PM](https://github.com/sccn/SIFT/assets/1872705/7b00b075-f2fe-4d4a-b08d-5fb74d284416)
 
 ![Image:images/SIFTfig14.jpg](images/SIFTfig14.jpg )
 
-<font color=royalblue>Figure 14. Results of model order selection for
-*RespWrong* (left) and *RespCorr* (right). The top panel plots the
+*Figure caption. Results of model order selection for
+**RespWrong** (left) and **RespCorr** (right). The top panel plots the
 information criteria versus model order and marks the average optimal
 model order for the selected criteria. If multiple windows of data are
 available, the bottom panels show histograms of optimal model orders
-across the selected data windows.</font>
+across the selected data windows.*
 
 
 
