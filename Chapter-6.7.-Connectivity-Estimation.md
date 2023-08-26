@@ -19,8 +19,6 @@ coherence, and the complex spectral density over the frequency range
 2-50 Hz (with 1 Hz resolution). Your options should be set as in Figure
 19 and the table below:
 
-
-
 <table>
 <tbody>
 <tr class="odd">
@@ -50,14 +48,13 @@ coherence, and the complex spectral density over the frequency range
 </table>
 
 
+![Screen Shot 2023-08-25 at 5 02 27 PM](https://github.com/sccn/SIFT/assets/1872705/06297970-6826-420e-aede-7da9937fe095)
 
-![Image:images/SIFTfig19.jpg](images/SIFTfig19.jpg )
-
-<font color=royalblue>**Figure 19. Connectivity estimation GUI generated
-by `pop_est_mvarConnectivity()`**. Here we have chosen to estimate the
+*Figure caption. Connectivity estimation GUI generated
+by `pop_est_mvarConnectivity()`. Here, we have chosen to estimate the
 Direct DTF (with full causal normalization; dDTF08), the Complex
 Coherence (Coh), the Partial Coherence (pCoh), and the Spectral Density
-(S). </font>
+(S).*
 
 
 While selecting additional measures only marginally increases the
