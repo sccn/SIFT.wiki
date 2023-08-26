@@ -1,5 +1,4 @@
-The table below is a partial reference for SIFT 0.1a functions. Not all
-functions are documented in this list.
+The table below is a partial reference for SIFT functions. Not all functions are documented in this list.
 
 
 
