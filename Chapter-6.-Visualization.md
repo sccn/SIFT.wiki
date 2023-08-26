@@ -171,8 +171,6 @@ threshold) are plotted as green-black lines on the marginals. Values
 between the threshold lines are considered non-significant and masked in
 the time-frequency plot. The purple shaded region on the time-marginal
 indicates our baseline window. Every part of the image is expandable.
-Clicking on the marginals generates images (b) and (c), while clicking
-on the source anatomical images generates images (d) and (e).
 
 ![Screen Shot 2023-08-25 at 11 34 50 PM](https://github.com/sccn/SIFT/assets/1872705/83407bb0-fb51-4056-9074-bf1c7a33528e)
 
