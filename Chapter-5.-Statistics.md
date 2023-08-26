@@ -19,7 +19,7 @@ flow in some baseline period. </font>
 | Test                         | Null Hypothesis                                  | What question are we addressing?                                                               | Applicable Methods                 |
 | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{null} }">** | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{null} }">**                          | Is there significantly non-zero information flow from process *j* <img src="https://latex.codecogs.com/svg.latex?{ {H}_{null} }"> *i* ?         | Phase randomization Analytic tests || **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{base} }">** | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{base} }">**       | Is there a difference in information flow relative to the baseline?                            | Bootstrap resampling               || **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{AB} }">**   | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{AB} }">** | Is there a difference in information flow between experimental conditions/populations A and B? | Bootstrap resampling               |
 
-## 5.1. Asymptotic_analytic_statistics
+## 5.1. Asymptotic analytic statistics
 
 In recent years, asymptotic analytic tests for non-zero information flow
 *(H<sub>null</sub>)* at a given frequency have been derived and
