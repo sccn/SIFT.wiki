@@ -86,7 +86,7 @@ For this example, make sure your options are set as in the figure and table belo
 <td><p>Put the power spectra on the diagonal</p></td>
 </tr>
 <tr class="even">
-<td><p><strong>ColorLimits</strong></p></td>
+<td><p><strong>AllColorLimits</strong></p></td>
 <td><p><strong>99.9</strong></p></td>
 <td><p>Saturation level for colormaps. Providing a single number (as shown here) indicates that we’d like the colormap to saturate at the 99.9th percentile of all measured values</p></td>
 </tr>
