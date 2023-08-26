@@ -32,7 +32,7 @@ suffer from inaccuracies when the number of samples is not very large or
 when assumptions are violated. Nonetheless, these tests can provide a
 useful way to quickly check for statistical significance, possibly
 following up with a more rigorous surrogate statistical test. These
-tests are implemented in SIFT’s **`stat_analyticTests()`** function. To
+tests are implemented in SIFT’s **`stat_analyticStats()`** function. To
 our knowledge, SIFT is the only publically available toolbox that
 implements these analytic tests.
 
@@ -47,7 +47,7 @@ the original data) to empirically estimate the expected probability
 distribution of either the estimator or a *null distribution*
 corresponding to the expected distribution of the estimator when a
 particular null hypothesis has been enforced. Two popular surrogate
-methods, implemented in SIFT, are **bootstrap resampling, and phase
+methods are **bootstrap resampling and phase
 randomization.**
 
 
@@ -69,14 +69,7 @@ as the number of resamples approaches infinity, the bootstrap
 distribution approaches the true distribution of the data. The
 convergence speed depends largely on the nature of the data, but a rule
 of thumb is that 250-1000 resamples is generally sufficient to produce a
-reasonable estimate of the distribution. In SIFT the bootstrap
-distribution of an estimator can be obtained using the
-**`stat_bootstrap()`** function. P-values for H<sub>null</sub> and
-H<sub>base</sub> significance tests, as well as confidence intervals on
-the estimators can be obtained via **`stat_bootSignificanceTests()`**
-
-
-
+reasonable estimate of the distribution. 
 
 ### 5.2.2. Phase Randomization
 
@@ -102,10 +95,7 @@ flow estimators depend critically on the relative phases of the
 multivariate time-series, any observed information flow in the surrogate
 dataset should be due to chance. Therefore, values of the estimator
 greater than, say, 95% of the values in the null distribution should be
-significant at 5% level (p \< 0.05). In SIFT, the phase-randomized null
-distribution can be obtained using the **`stat_phaserand()`** function.
-P-values for significance can be obtained via
-**`stat_bootSignificanceTests()`**.
+significant at 5% level (p \< 0.05). 
 
 
 Importantly, the above tests (both analytic and surrogate) are only
@@ -118,14 +108,35 @@ Rate (FDR) (Benjamini and Hochberg, 1995). SIFT currently affords FDR
 statistical correction using EEGLAB’s **`fdr()`** function with other
 statistical correction methods soon to be made available.
 
-## Practical statistics in SIFT
+## 5.3. Practical statistics in SIFT
 
 Once a model has been fit, and connectivity estimates computed, we often
-wish to compute statistics for the dataset. As discussed in section 5.
-This can be achieved in SIFT using several approaches, including
+wish to compute statistics for the dataset. As discussed above, this can be achieved in SIFT using several approaches, including
 asymptotic analytic tests (for PDC, RPDC, and DTF measures) and
-surrogate statistics (bootstrapping, phase randomization). The
-current method to compute statistics is to export the connectivity matrices stored in the CAT substructure of the EEG dataset.
+surrogate statistics (bootstrapping, phase randomization). 
+
+SIFT statistical functions are only available from the command line in the **SIFT/stat** subfolder. Look at the help of these functions for how to use them. 
+
+Another current method to compute statistics is to export the connectivity matrices stored in the CAT substructure of the EEG dataset. On the MATLAB command line type:
+
+```matlab
+>> EEG(1).CAT.Conn
+
+ans = 
+
+  struct with fields:
+
+      winCenterTimes: [0.1992 0.2070 0.2148 0.2227 0.2305 0.2383 0.2461 0.2539 0.2617 0.2695 0.2773 0.2852 0.2930 0.3008 … ]
+    erWinCenterTimes: [-0.8008 -0.7930 -0.7852 -0.7773 -0.7695 -0.7617 -0.7539 -0.7461 -0.7383 -0.7305 -0.7227 -0.7148 … ]
+               freqs: [2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 … ]
+                dims: {'var_to'  'var_from'  'freq'  'time'}
+              dDTF08: [8×8×49×238 single]
+                 Coh: [8×8×49×238 single]
+                pCoh: [8×8×49×238 single]
+                   S: [8×8×49×238 single]
+```
+
+The connectivity matrix in the **dDTF08** substructure, for example, is of size 8 components x 8 components x 49 frequencies x 238 time windows. Other substructures contain an array of frequencies and window centers.
 
 ## Group analysis in SIFT
 
