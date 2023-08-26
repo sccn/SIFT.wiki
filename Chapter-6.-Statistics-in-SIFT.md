@@ -226,18 +226,18 @@ As mentioned above, users need to export connectivity matrices stored in the **E
 
 This approach adopts a 3-stage process:
 
-**1.** Identify K ROI’s (clusters) by affinity clustering of sources
-across subjects population using EEGLAB’s Measure-Product clustering.
+**1. Identify K ROI’s (clusters).** You may use affinity clustering of sources
+across subject populations using EEGLAB’s Measure-Product clustering.
 
-**2.** Average all incoming and outgoing individually statistically
-significant connections between each pair of ROIs to create a \[ K X K
-\[x freq x time \] \] group connectivity matrix (see previous section). Some pairs of connections might have more subjects than others and that's OK. Ideally, all pairs of connections have the same number of subjects. Note that users may build a large connectivity matrix for all subjects, replacing missing connections in some subjects with NaNs and then using LIMO to compute statistics (as LIMO can handle the NaNs). Alternatively, users can iterate over each pair of clusters.
+**2. Compute all incoming and outgoing individually statistically
+significant connections between each pair of ROIs.** To do so, for each connection between 2 clusters, assess if it is significant across subjects, then create a \[ K X K
+\[x freq x time \] \] group connectivity matrix. Some pairs of connections might have more subjects than others, and that's OK. Note that users may also build a large connectivity matrix for all subjects, replacing missing connections in some subjects with NaNs and then using LIMO to compute statistics (as LIMO can handle the NaNs).
 
 **3.** Visualize the results using any of SIFT's visualization routines.
 This method suffers from low statistical power when subjects do not have
 high agreement in terms of source locations (missing variable problem).
 
-6.4.2. Bayesian Mixture Model
+### 6.4.2. Bayesian Mixture Model
 
 A more robust approach (in development with Wes Thompson) uses smoothing splines and Monte-Carlo methods
 for joint estimation of posterior probability (with confidence
@@ -246,6 +246,6 @@ connectivity. This method takes into account the “missing variable”
 problem inherent to the disjoint clustering approach and provides robust
 group connectivity statistics. A poster was [published](https://sccn.ucsd.edu/~scott/pdf/Thompson_and_Mullen_Poster_ICONXI.pdf) on this topic, but the code is not yet available.
 
-6.4.2. Group SIFT
+### 6.4.3. Group SIFT
 
 [Group SIFT](https://github.com/sccn/groupSIFT) was developed by Makoto Miyakoshi and collaborators. Its validity has not been assessed by SIFT authors, so use it at your own risk.
