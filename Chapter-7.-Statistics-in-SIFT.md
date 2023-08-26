@@ -159,13 +159,12 @@ allCoh = cell(1,100);
 parfor iAccu = 1:100
      EEGTMP = EEG(1);
      EEGTMP.CAT.srcdata = EEG(1).CAT.srcdata(:,:,ceil(rand(1,EEG(1).trials)*EEG(1).trials)); % randomly select data epochs
-     EEGTMP.CAT.MODEL = est_fitMVAR(EEGTMP, 'morder', 15, 'winlen', 0.4, 'winstep', 0.01); % re-fit AR model
-     tmpConn = est_mvarConnectivity('EEG',EEGTMP,'MODEL',EEGTMP.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'freqs', [2:50], 'verb', 1);
-     allCoh{iAccu} = tmpConn.Coh;
+     EEGTMP = pop_est_fitMVAR( EEGTMP, 'nogui', 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01, 'verb', 1); 
+     EEGTMP = pop_est_mvarConnectivity( EEGTMP, 'nogui', 'ConnectivityMeasures', {'Coh' 'S'}, 'freqs', [2:50], 'verb', 1); 
+     allCoh{iAccu} = EEGTMP.CAT.Conn.Coh;
 end
 cohConcat = cat(5, allCoh{:}); % concatenate along 5th dim
-cohConcatMean      = mean(cohConcat,5); % average connectivity
-cohConcatBaselined = bsxfun(@minus, cohConcat, mean(cohConcatMean(:,:,:,1:71),4)); % 1 to 71 correspond to -1 to -0.25 seconds
+cohConcatBaselined = bsxfun(@minus, cohConcat, mean(mean(cohConcatMean(:,:,:,1:71),4),5); % 1 to 71 correspond to -1 to -0.25 seconds
 
 % compute 95% confidence interval
 ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
