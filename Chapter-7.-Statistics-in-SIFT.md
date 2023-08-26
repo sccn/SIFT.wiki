@@ -168,7 +168,7 @@ vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', {'Parti
    'nodelabels', { 'IC8' 'IC11' 'IC13' 'IC19' 'IC20' 'IC23' 'IC38' 'IC39' }, 'stats', stats);
 ```
 
-### 7.3.2. Bootstrapping to compare two conditions
+### 7.3.2. Permutation to compare two conditions
 
 This is to compare connectivity against no effect. However, it is also possible to compare two conditions using a similar method.
 
