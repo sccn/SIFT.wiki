@@ -142,36 +142,23 @@ Bootstraping to compute confidence intervals remains relatively simple. You may 
 
 ```matlab
 % Bootstrap data
-EEGTMP = EEG(1);
-tmpConnOri = est_mvarConnectivity('EEG',EEG(1),'MODEL',EEG(1).CAT.MODEL, 'ConnectivityMeasures', {'Coh'});
-for iAccu = 1:200
+allCoh = cell(1,100);
+parfor iAccu = 1:100
+     EEGTMP = EEG(1);
      EEGTMP.data = EEG(1).data(:,:,ceil(rand(1,EEG(1).trials)*EEG(1).trials)); % randomly select data epochs
-     tmpConn = est_mvarConnectivity('EEG',EEGTMP,'MODEL',EEGTMP.CAT.MODEL, 'ConnectivityMeasures', {'Coh'});
+     tmpConn = est_mvarConnectivity('EEG',EEGTMP,'MODEL',EEGTMP.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
      allCoh{iAccu} = tmpConn.Coh;
 end
 
 % with 200 repetitions, the lowCI and highCI above provide the 95% confidence interval for the measures.
-cohConcat = cat(5, allCoh{:}); # concatenate along 5th dim
-cohConcat = sort(cohConcat, 5);
-lowCI = cohConcat(:,:,:,:,5);
-highCI = cohConcat(:,:,:,:,end-5);
+cohConcat = cat(5, allCoh{:}); % concatenate along 5th dim
 
-% It is also possible to compute the p-value by looking for unusually large connectivity values
-cohConcat(:,:,:,:,end+1) = tmpConnOri.Coh;
-[~,ind] = sort(cohConcat,5);
-pVal = zeros(size(cohConcat, [1:4]));
-[~,ind] = sort(cohConcat,5);
-for iDim1 = 1:size(cohConcat,1)
-    for iDim2 = 1:size(cohConcat,2)
-        for iDim3 = 1:size(cohConcat,3)
-            for iDim4 = 1:size(cohConcat,4)
-                pos201 = find(cohConcat(iDim1,iDim2,iDim3,iDim4,:) == 201);
-                pVal(iDim1,iDim2,iDim3,iDim4) = 1-pos201/200;
-            end
-        end
-    end
-end
-pVal(:) = fdr(pVal); % correct for multiple comparisons
+% compute 95% confidence interval
+ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
+
+% compute p-value (compared to no effect or 0) and correct for multiple comparisons using FDR
+pVals = stat_surrogate_pvals(cohConcat, zeros(size(cohConcat,[1:4])), 'both');
+pValsCorrected = fdr(pVals);
 ```
 
 ## Group analysis in SIFT
