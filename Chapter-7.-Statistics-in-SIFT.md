@@ -146,8 +146,8 @@ parfor iAccu = 1:100
      allCoh{iAccu} = tmpConn.Coh;
 end
 cohConcat = cat(5, allCoh{:}); % concatenate along 5th dim
-cohConcatMean      = mean(cohConcat,5);
-cohConcatBaselined = bsxfun(@minus, cohConcat, mean(cohConcatMean(:,:,:,1:71),4));
+cohConcatMean      = mean(cohConcat,5); % average connectivity
+cohConcatBaselined = bsxfun(@minus, cohConcat, mean(cohConcatMean(:,:,:,1:71),4)); % 1 to 71 correspond to -1 to -0.25 seconds
 
 % compute 95% confidence interval
 ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
