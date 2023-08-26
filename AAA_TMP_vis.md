@@ -269,7 +269,8 @@ We recommend downloading the **Brainmovie** EEGLAB plugin, as the brainmovie fun
 As for other SIFT graphic interfaces, depending on the MATLAB version you are using, changing some options may cause the GUI to crash. In this case, we recommend using the command line. For example, this will generate a movie with automatic rotation and save it in an MP4 file (requires the recently updated **Brainmovie** EEGLAB plugin).
 
 ```matlab
-pop_vis_causalBrainMovie3D(EEG(1), 'nogui', 'BrainMovieOptions', {'outputFormat' {'MovieOutputFilename' 'mymovie.mp4'} ...
+pop_vis_causalBrainMovie3D(EEG(1), 'nogui', 'BrainMovieOptions', ...
+                    {'outputFormat' {'MovieOutputFilename' 'mymovie.mp4'} ...
                     'rotationpath3d' {'AngleFactor' 1 'PhaseFactor' 0.75}});
 ```
 
