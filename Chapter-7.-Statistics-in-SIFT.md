@@ -137,12 +137,13 @@ The connectivity matrix in the **dDTF08** substructure, for example, is of size 
 Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example, assuming you have selected a model for the current dataset and you are processing data epochs.
 
 ```matlab
-% Bootstrap data trials and repeat 100 times, assuming you have already computed connectivity from the GUI
+% Bootstrap data trials and repeat 100 times, assuming you have already preprocessed data from the GUI
 allCoh = cell(1,100);
 parfor iAccu = 1:100
      EEGTMP = EEG(1);
      EEGTMP.CAT.srcdata = EEG(1).CAT.srcdata(:,:,ceil(rand(1,EEG(1).trials)*EEG(1).trials)); % randomly select data epochs
-     tmpConn = est_mvarConnectivity('EEG',EEGTMP,'MODEL',EEGTMP.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'freqs', EEGTMP.CAT.Conn.freqs, 'verb', 1);
+     EEGTMP.CAT.MODEL = est_fitMVAR(EEGTMP, 'morder', 15, 'winlen', 0.4, 'winstep', 0.01); % re-fit AR model
+     tmpConn = est_mvarConnectivity('EEG',EEGTMP,'MODEL',EEGTMP.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'freqs', [2:50], 'verb', 1);
      allCoh{iAccu} = tmpConn.Coh;
 end
 cohConcat = cat(5, allCoh{:}); % concatenate along 5th dim
