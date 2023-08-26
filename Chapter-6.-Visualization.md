@@ -146,9 +146,18 @@ on cell (3,1), which corresponds to IC8 <img src="https://latex.codecogs.com/svg
 
 *Figure Caption. Interactive Time-Frequency Grid.*
 
+Many more options may be used. Unfortunately, the GUI interface has grown unstable over the years as MATLAB have modified the function supporting it. It is, therefore, preferable to use the command line to set different options. Below is the same command used to plot the figure above, but adding a baseline from -1 to -0.25 seconds. This subtracts the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. We will also use simple thresholding and PercentileThreshold of 97.5% on the 3rd dimension. Refer to the GUI for the different parameters and the help message/description associated with them.
+
+
+```matlab
+vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', {'Partial', 'UpperTriangle', 'dDTF08' 'LowerTriangle', 'dDTF08' 'Diagonal' 'S' }, 'baseline', [-1 -0.25], 'Thresholding', {'Simple', 'PercentileThreshold', [97.5 3]});
+```
+![Screen Shot 2023-08-25 at 11 13 00 PM](https://github.com/sccn/SIFT/assets/1872705/f9548775-b682-4a4e-9286-25e9050e9512)
+
+*Figure Caption. Interactive Time-Frequency Grid.*
 
 Clicking on cell (3,1) should generate an image similar to that in
-the figure above. Here we can explore the interaction between these two
+the figure below. Here we can explore the interaction between these two
 processes in greater detail. On the top panel of we have the dDTF flow
 from IC8 to IC13 (the plot mentions IC1 and IC3, but IC1 is 8 which is the first component in our list and IC3 is component 13 which was the 3rd in our list) and on the bottom panel we have thefeedback flow (IC13 to IC8). Note that you can use the property Grid to rename components. On the left marginals we have rendered the column-envelope of the matrix (maximum and minimum dDTF
 across time), while on the bottom marginal we have the row-envelope
@@ -192,7 +201,7 @@ area to which IC8 is localized (Anterior Cingulate Cortex (ACC))
 Roger et al., 2010).
 
 
-Returning to our Time-Frequency Grid in Figure 22, and turning our
+Returning to our Time-Frequency Grid, and turning our
 attention to the first column, we note that IC8 (ACC) appears to be
 exerting a disproportionate amount of theta-band causal influence on the
 rest of the network around the time of the erroneous button press. IC8
@@ -202,36 +211,6 @@ to examine the full network behavior in more detail, let’s generate a 3D
 BrainMovie.
 
 
-<tr class="even">
-<td><p><strong>AllColorLimits</strong></p></td>
-<td><p><strong>99.9</strong></p></td>
-<td><p>Saturation level for colormaps. Providing a single number (as shown here) indicates that we’d like the colormap to saturate at the 99.9th percentile of all measured values</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>FrequenciesToPlot</strong></p></td>
-<td><p><strong>2:50</strong></p></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p><strong>Thresholding</strong></p></td>
-<td><p><strong>Simple</strong></p></td>
-<td><p>If statistics are available, we can use them. Otherwise, we get a rough sense of significance by applying simple percentile thresholding</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Baseline</strong></p></td>
-<td><p><strong>[-1, -0.25]</strong></p></td>
-<td><p>Subtract the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. This produces an event-related measure</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>FrequencyMarkers</strong></p></td>
-<td><p><strong>[3, 7, 10]</strong></p></td>
-<td><p>This will place horizontal markers at these frequencies (Hz).</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>FrequencyMarkerColor</strong></p></td>
-<td><p><strong>[0.7, 0.7, 0.7]</strong></p></td>
-<td><p>Here we can determine the [R G B] color(s) of the frequency markers.</p></td>
-</tr>
 
 
 ## 6.2. Interactive Causal BrainMovie3D
