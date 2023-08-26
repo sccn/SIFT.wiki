@@ -176,7 +176,7 @@ around 14.*
 We are now ready to fit the model. You may press **OK** on the previous query window, call menu item **Tools > SIFT > Model fitting and validation > Fit AMVAR model** or using the command line call below,
 
 ```matlab
-EEG(1) = pop_est_fitMVAR(EEG(1));
+EEG = pop_est_fitMVAR(EEG);
 ```
 
 Then, the following GUI pops up.
@@ -215,7 +215,7 @@ parameters, as shown below.
 The same may be achieved from the command line using the command
 
 ```matlab
-EEG(1) = est_fitMVAR(EEG(1), 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01); % fit AR model
+EEG = est_fitMVAR(EEG, 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01); % fit AR model
 ```
 
 *Figure caption. SIFT sanity check.*
