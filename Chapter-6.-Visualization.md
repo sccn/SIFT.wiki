@@ -146,11 +146,13 @@ on cell (3,1), which corresponds to IC8 <img src="https://latex.codecogs.com/svg
 
 *Figure Caption. Interactive Time-Frequency Grid.*
 
-Many more options may be used. Unfortunately, the GUI interface has grown unstable over the years as MATLAB have modified the function supporting it. It is, therefore, preferable to use the command line to set different options. Below is the same command used to plot the figure above, but adding a baseline from -1 to -0.25 seconds. This subtracts the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. We will also use simple thresholding and PercentileThreshold of 97.5% on the 3rd dimension. Refer to the GUI for the different parameters and the help message/description associated with them.
+Many more options may be used. Unfortunately, **the GUI interface has grown unstable over the years** as the Mathworks (the makers of MATLAB) has modified the function supporting it. Therefore, using the command line to set different options is preferable. Below is the same command used to plot the figure above, but adding a baseline from -1 to -0.25 seconds. This subtracts the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. We will also use simple thresholding and a percentile threshold of 97.5% on the 3rd dimension of the connectivity matrix. Refer to the GUI for the different parameters and the help message/description associated with them.
 
 
 ```matlab
-vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', {'Partial', 'UpperTriangle', 'dDTF08' 'LowerTriangle', 'dDTF08' 'Diagonal' 'S' }, 'baseline', [-1 -0.25], 'Thresholding', {'Simple', 'PercentileThreshold', [97.5 3]});
+vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', ...
+       {'Partial', 'UpperTriangle', 'dDTF08' 'LowerTriangle', 'dDTF08' 'Diagonal' 'S' }, ...
+       'baseline', [-1 -0.25], 'Thresholding', {'Simple', 'PercentileThreshold', [97.5 3]});
 ```
 ![Screen Shot 2023-08-25 at 11 13 00 PM](https://github.com/sccn/SIFT/assets/1872705/f9548775-b682-4a4e-9286-25e9050e9512)
 
