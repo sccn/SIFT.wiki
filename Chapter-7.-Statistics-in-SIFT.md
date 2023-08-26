@@ -208,11 +208,11 @@ parfor iAccu = 1:100
      allDataShuffled = shuffle(allTrials,3);
      EEGTMP1.CAT.srcdata = allDataShuffled(:,:,1:EEGTMP1.trials); % randomly select data epochs
      EEGTMP2.CAT.srcdata = allDataShuffled(:,:,EEGTMP1.trials+1:end); % Second dataset contains all the other epochs
-     EEGTMP1.CAT.MODEL = est_fitMVAR(EEGTMP1, 'morder', 15, 'winlen', 0.4, 'winstep', 0.01); % re-fit AR model
-     EEGTMP2.CAT.MODEL = est_fitMVAR(EEGTMP2, 'morder', 15, 'winlen', 0.4, 'winstep', 0.01); % re-fit AR model
-     tmpConn1 = est_mvarConnectivity('EEG',EEGTMP1,'MODEL',EEGTMP1.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
-     tmpConn2 = est_mvarConnectivity('EEG',EEGTMP2,'MODEL',EEGTMP2.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
-     allCoh{iAccu} = tmpConn1.Coh - tmpConn2.Coh;
+     EEGTMP1 = pop_est_fitMVAR( EEGTMP1, 'nogui', 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01, 'verb', 1); 
+     EEGTMP2 = pop_est_fitMVAR( EEGTMP2, 'nogui', 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01, 'verb', 1); 
+     EEGTMP1 = pop_est_mvarConnectivity( EEGTMP1, 'nogui', 'ConnectivityMeasures', {'Coh' 'S'}, 'freqs', [2:50], 'verb', 1); 
+     EEGTMP2 = pop_est_mvarConnectivity( EEGTMP2, 'nogui', 'ConnectivityMeasures', {'Coh' 'S'}, 'freqs', [2:50], 'verb', 1); 
+     allCoh{iAccu} = EEGTMP1.CAT.Conn.Coh - EEGTMP1.CAT.Conn.Coh;
 end
 cohConcat = cat(5, allCoh{:}); % concatenate along 5th dim
 
