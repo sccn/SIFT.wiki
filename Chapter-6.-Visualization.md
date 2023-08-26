@@ -146,7 +146,7 @@ on cell (3,1), which corresponds to IC8 <img src="https://latex.codecogs.com/svg
 
 *Figure Caption. Interactive Time-Frequency Grid.*
 
-Many more options may be used. Unfortunately, **the GUI interface has grown unstable over the years** as the Mathworks (the makers of MATLAB) has modified the function supporting it. Therefore, using the command line to set different options is preferable. Below is the same command used to plot the figure above, but adding a baseline from -1 to -0.25 seconds. This subtracts the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. We will also use simple thresholding and a percentile threshold of 97.5% on the 3rd dimension of the connectivity matrix. Refer to the GUI for the different parameters and the help message/description associated with them.
+Many more options may be used. Unfortunately, **the GUI interface has grown unstable over the years** as the Mathworks (the makers of MATLAB) has modified the function supporting it (changing some of the parameters, the function may crash or return an error). Therefore, using the command line to set different options is preferable. Below is the same command used to plot the figure above, but adding a baseline from -1 to -0.25 seconds. This subtracts the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. We will also use simple thresholding and a percentile threshold of 97.5% on the 3rd dimension of the connectivity matrix. Refer to the GUI for the different parameters and the help message/description associated with them.
 
 
 ```matlab
