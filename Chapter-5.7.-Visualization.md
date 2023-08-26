@@ -17,8 +17,7 @@ continue. </font>
 
 
 
-6.9.1. Interactive Time-Frequency Grid
---------------------------------------
+## 5.7.1. Interactive Time-Frequency Grid
 
 Bring up the Interactive Time-Frequency Grid Options GUI by selecting
 **SIFT <img src="https://latex.codecogs.com/svg.latex?\to "> Visualization <img src="https://latex.codecogs.com/svg.latex?\to "> Time-FrequencyGrid**. This can also be achieved from the command-line:
@@ -254,8 +253,7 @@ BrainMovie.
 
 
 
-6.9.2. Interactive Causal BrainMovie3D
---------------------------------------
+## 5.7.2. Interactive Causal BrainMovie3D
 
 The Interactive Causal BrainMovie3D (Mullen and Delorme et al, 2010;
 Delorme, 2005) is a way of visualizing brain network activity across
@@ -554,8 +552,7 @@ It is left as an exercise to the reader to do the following:
 
 
 
-6.9.3. Causal Projection
-------------------------
+## 5.7.3. Causal Projection
 
 When we are interested in visualizing the anatomical distribution of
 univariate measures such as ERSP and multiple coherence, as well as
