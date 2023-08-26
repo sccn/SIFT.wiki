@@ -136,7 +136,7 @@ ans =
 
 The connectivity matrix in the **dDTF08** substructure, for example, is of size 8 components x 8 components x 49 frequencies x 238 time windows. Other substructures contain an array of frequencies and window centers.
 
-### 5.3.1. Bootstraping
+### 5.3.1. Bootstrapping
 
 Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example, assuming you have selected a model for the current dataset and you are processing data epochs.
 
@@ -149,8 +149,6 @@ parfor iAccu = 1:100
      tmpConn = est_mvarConnectivity('EEG',EEGTMP,'MODEL',EEGTMP.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
      allCoh{iAccu} = tmpConn.Coh;
 end
-
-% with 200 repetitions, the lowCI and highCI above provide the 95% confidence interval for the measures.
 cohConcat = cat(5, allCoh{:}); % concatenate along 5th dim
 
 % compute 95% confidence interval
@@ -159,6 +157,40 @@ ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
 % compute p-value (compared to no effect or 0) and correct for multiple comparisons using FDR
 pVals = stat_surrogate_pvals(cohConcat, zeros(size(cohConcat,[1:4])), 'both');
 pValsCorrected = fdr(pVals);
+
+% mask connectivity values using p-value
+meanConnectivity = mean(cohConcat,5);
+meanConnectivity( pValsCorrected > 0.05 ) = 0;
+```
+
+This is to compare connectivity against no effect. However, it is also possible to compare two conditions using a similar method.
+
+```matlab
+% Bootstrap data compare EEG(1) and EEG(2)
+allCoh = cell(1,100);
+tmpConn1 = est_mvarConnectivity('EEG',EEG(1),'MODEL',EEG(1).CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
+tmpConn2 = est_mvarConnectivity('EEG',EEG(2),'MODEL',EEG(2).CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
+originalDiff = tmpConn1.Coh - tmpConn2.Coh;
+allTrials = cat(3, EEG(1).data, EEG(2).data); % concatenate all trials
+parfor iAccu = 1:100
+     allDataShuffled = shuffle(allTrials,3);
+     EEGTMP1 = EEG(1); EEGTMP1.data = allDataShuffled(:,:,1:EEGTMP1.trials);
+     EEGTMP2 = EEG(2); EEGTMP2.data = allDataShuffled(:,:,EEGTMP1.trials+1:end);
+     tmpConn1 = est_mvarConnectivity('EEG',EEGTMP1,'MODEL',EEGTMP1.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
+     tmpConn2 = est_mvarConnectivity('EEG',EEGTMP2,'MODEL',EEGTMP2.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
+     allCoh{iAccu} = tmpConn1.Coh - tmpConn2.Coh;
+end
+cohConcat = cat(5, allCoh{:}); % concatenate along 5th dim
+
+% compute 95% confidence interval
+ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
+
+% compute p-value (compared to no effect or 0) and correct for multiple comparisons using FDR
+pVals = stat_surrogate_pvals(cohConcat, originalDiff, 'both');
+pValsCorrected = fdr(pVals);
+
+% mask difference using p-value
+originalDiff( pValsCorrected > 0.05 ) = 0;
 ```
 
 ## Group analysis in SIFT
