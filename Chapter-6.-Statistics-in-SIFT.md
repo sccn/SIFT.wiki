@@ -141,7 +141,7 @@ The connectivity matrix in the **dDTF08** substructure, for example, is of size 
 Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example, assuming you have selected a model for the current dataset and you are processing data epochs.
 
 ```matlab
-% Bootstrap data
+% Bootstrap data trials and repeat 100 times
 allCoh = cell(1,100);
 parfor iAccu = 1:100
      EEGTMP = EEG(1);
@@ -170,12 +170,12 @@ This is to compare connectivity against no effect. However, it is also possible 
 allCoh = cell(1,100);
 tmpConn1 = est_mvarConnectivity('EEG',EEG(1),'MODEL',EEG(1).CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
 tmpConn2 = est_mvarConnectivity('EEG',EEG(2),'MODEL',EEG(2).CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
-originalDiff = tmpConn1.Coh - tmpConn2.Coh;
+originalDiff = tmpConn1.Coh - tmpConn2.Coh; % this is the original difference
 allTrials = cat(3, EEG(1).data, EEG(2).data); % concatenate all trials
 parfor iAccu = 1:100
      allDataShuffled = shuffle(allTrials,3);
-     EEGTMP1 = EEG(1); EEGTMP1.data = allDataShuffled(:,:,1:EEGTMP1.trials);
-     EEGTMP2 = EEG(2); EEGTMP2.data = allDataShuffled(:,:,EEGTMP1.trials+1:end);
+     EEGTMP1 = EEG(1); EEGTMP1.data = allDataShuffled(:,:,1:EEGTMP1.trials); % First dataset assuming no difference between datasets
+     EEGTMP2 = EEG(2); EEGTMP2.data = allDataShuffled(:,:,EEGTMP1.trials+1:end); % Second dataset assuming no difference between datasets
      tmpConn1 = est_mvarConnectivity('EEG',EEGTMP1,'MODEL',EEGTMP1.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
      tmpConn2 = est_mvarConnectivity('EEG',EEGTMP2,'MODEL',EEGTMP2.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
      allCoh{iAccu} = tmpConn1.Coh - tmpConn2.Coh;
