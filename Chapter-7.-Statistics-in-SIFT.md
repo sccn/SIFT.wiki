@@ -157,7 +157,7 @@ ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
 
 % compute p-value (baseline bootstrap compared to 0) and correct for multiple comparisons using FDR
 pVals = stat_surrogate_pvals(cohConcatBaselined, zeros(size(cohConcatBaselined,[1:4])), 'both');
-pValsCorrected = fdr(pVals);
+pValsCorrected = fdr(pVals); % for info only. For FDR correction, we would need at least 1000 repetitions.
 ```
 
 You may then plot the result. This is not very interesting here as most coherence values differ significantly from 0.
@@ -167,7 +167,7 @@ stats = [];
 stats.alpha = 0.05;
 stats.tail  = 'both';
 stats.Coh.ci = ci;
-stats.Coh.pval = pValsCorrected;
+stats.Coh.pval = pVals; % uncorrected
 vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', {'Partial', 'UpperTriangle', 'Coh' 'LowerTriangle', 'Coh' 'Diagonal' 'S', 'AllColorLimits', 99.9  }, ...
    'baseline', [-1 -0.25], 'Thresholding', {'Statistics', 'ThresholdingMethod', 'pval'}, ...
    'nodelabels', { 'IC8' 'IC11' 'IC13' 'IC19' 'IC20' 'IC23' 'IC38' 'IC39' }, 'stats', stats);
