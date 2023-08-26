@@ -8,11 +8,11 @@ non-parametric surrogate statistics, and asymptotic analytic statistics.
 
 
 
-<font color=royalblue>Table caption. Common statistical tests. Here C(i,j) is
+*Table caption. Common statistical tests. Here C(i,j) is
 the measured information flow from process *j* to process *i*.
 C<sub>null</sub> is the expected measured information flow when there is
 no true information flow, C<sub>base</sub> is the expected information
-flow in some baseline period. </font>
+flow in some baseline period.*
 
 |                              |                                                  |                                                                                                |                                    |
 |------------------------------|--------------------------------------------------|------------------------------------------------------------------------------------------------|------------------------------------|
