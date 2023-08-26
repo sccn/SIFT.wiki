@@ -19,7 +19,7 @@ flow in some baseline period.*
 | Test                         | Null Hypothesis                                  | What question are we addressing?                                                               | Applicable Methods                 |
 | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{null} }">** | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{null} }">**                          | Is there significantly non-zero information flow from process *j* <img src="https://latex.codecogs.com/svg.latex?{ {H}_{null} }"> *i* ?         | Phase randomization Analytic tests || **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{base} }">** | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{base} }">**       | Is there a difference in information flow relative to the baseline?                            | Bootstrap resampling               || **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{AB} }">**   | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{AB} }">** | Is there a difference in information flow between experimental conditions/populations A and B? | Bootstrap resampling               |
 
-## 6.1. Asymptotic analytic statistics
+## 7.1. Asymptotic analytic statistics
 
 In recent years, asymptotic analytic tests for non-zero information flow
 *(H<sub>null</sub>)* at a given frequency have been derived and
@@ -36,7 +36,7 @@ tests are implemented in SIFT’s **`stat_analyticStats()`** function. To
 our knowledge, SIFT is the only publically available toolbox that
 implements these analytic tests.
 
-## 6.2. Nonparametric surrogate statistics
+## 7.2. Nonparametric surrogate statistics
 
 Analytic statistics require knowledge of the probability distribution of
 the estimator in question. When the distribution of an estimator is
@@ -50,7 +50,7 @@ particular null hypothesis has been enforced. Two popular surrogate
 methods are **bootstrap resampling and phase
 randomization.**
 
-### 6.2.1. Bootstrap resampling
+### 7.2.1. Bootstrap resampling
 
 Bootstrap resampling (Efron and Tibshirani, 1994) approximates the true
 distribution of an estimator by randomly resampling with replacement
@@ -68,7 +68,7 @@ convergence speed depends largely on the nature of the data, but a rule
 of thumb is that 250-1000 resamples are generally sufficient to produce a
 reasonable estimate of the distribution. 
 
-### 6.2.2. Phase Randomization
+### 7.2.2. Phase Randomization
 
 Phase randomization (Theiler, 1992) is a method for testing for non-zero
 information flow in a dynamical system. The concept is quite simple: we
@@ -102,7 +102,7 @@ values to exceed the significance threshold. As such, it is important to
 correct for multiple comparisons using tests such as False Discovery
 Rate (FDR) (Benjamini and Hochberg, 1995) using EEGLAB’s **`fdr()`** function. Although there was a function in SIFT to compute phase randomization, it was never released publically.
 
-## 6.3. Practical statistics in SIFT
+## 7.3. Practical statistics in SIFT
 
 Once a model has been fit and connectivity estimates computed, we often
 wish to compute statistics for the dataset. As discussed above, this can be achieved in SIFT using several approaches, including
@@ -132,7 +132,7 @@ ans =
 
 The connectivity matrix in the **dDTF08** substructure, for example, is of size 8 components x 8 components x 49 frequencies x 238 time windows. Other substructures contain an array of frequencies and window centers.
 
-### 6.3.1. Bootstrapping to assess if connectivity is significant
+### 7.3.1. Bootstrapping to assess if connectivity is significant
 
 Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example, assuming you have selected a model for the current dataset and you are processing data epochs.
 
@@ -159,7 +159,7 @@ meanConnectivity = mean(cohConcat,5);
 meanConnectivity( pValsCorrected > 0.05 ) = 0;
 ```
 
-### 6.3.2. Bootstrapping to compare two conditions
+### 7.3.2. Bootstrapping to compare two conditions
 
 This is to compare connectivity against no effect. However, it is also possible to compare two conditions using a similar method.
 
@@ -191,7 +191,7 @@ pValsCorrected = fdr(pVals);
 originalDiff( pValsCorrected > 0.05 ) = 0;
 ```
 
-## 6.4. Group analysis in SIFT
+## 7.4. Group analysis in SIFT
 
 Cognitive experiments are typically carried out across a cohort of
 participants, and it is useful to be able to characterize differences in
@@ -220,7 +220,7 @@ across the cohort of datasets in terms of source location and a
 Bayesian mixture model approach, which provides more robust statistics
 across datasets. A brief description of these methods is provided below.
 
-### 6.4.1. Disjoint Clustering
+### 7.4.1. Disjoint Clustering
 
 As mentioned above, users need to export connectivity matrices stored in the **EEG.CAT.Conn** structure and use external software to compute significance. 
 
@@ -237,7 +237,7 @@ significant connections between each pair of ROIs.** To do so, for each connecti
 This method suffers from low statistical power when subjects do not have
 high agreement in terms of source locations (missing variable problem).
 
-### 6.4.2. Bayesian Mixture Model
+### 7.4.2. Bayesian Mixture Model
 
 A more robust approach (in development with Wes Thompson) uses smoothing splines and Monte-Carlo methods
 for joint estimation of posterior probability (with confidence
@@ -246,6 +246,6 @@ connectivity. This method takes into account the “missing variable”
 problem inherent to the disjoint clustering approach and provides robust
 group connectivity statistics. A poster was [published](https://sccn.ucsd.edu/~scott/pdf/Thompson_and_Mullen_Poster_ICONXI.pdf) on this topic, but the code is not yet available.
 
-### 6.4.3. Group SIFT
+### 7.4.3. Group SIFT
 
 [Group SIFT](https://github.com/sccn/groupSIFT) was developed by Makoto Miyakoshi and collaborators. Its validity has not been assessed by SIFT authors, so use it at your own risk.
