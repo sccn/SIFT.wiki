@@ -1,7 +1,6 @@
 ## SIFT Downloads
 
-SIFT releases can be downloaded below (see also Chapter 6.1 of the SIFT
-Manual).
+SIFT releases can be downloaded below
 
 | You can install SIFT using the [EEGLAB Extension Manager](https://eeglab.org/others/EEGLAB_Extensions.html). |                                                                                                                                                                                                                                                                                           
 |------------------------------------------------------------------------------------------------------------------------|
