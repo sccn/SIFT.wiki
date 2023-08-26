@@ -140,7 +140,10 @@ mean it is not critically participating in the network.
 
 
 To explore one of these interactions further, let’s go ahead and click
-on cell (3,1), which corresponds to IC8 <img src="https://latex.codecogs.com/svg.latex?\to "> IC13.
+on cell (3,1), which corresponds to IC8 to IC13. Clicking on cell (3,1) should generate an image similar to that in
+the figure below. Here we can explore the interaction between these two
+processes in greater detail. On the top panel of we have the dDTF flow
+from IC8 to IC13 (the plot mentions IC1 and IC3, but IC1 is 8, which is the first component in our list and IC3 is component 13 which was the 3rd in our list) and on the bottom panel we have thefeedback flow (IC13 to IC8). Note that you can use the parameter to rename components. 
 
 ![Screen Shot 2023-08-25 at 10 47 12 PM](https://github.com/sccn/SIFT/assets/1872705/418f6dbf-cbf1-4e12-b48b-3ff6bb2b2ab4)
 
@@ -158,10 +161,7 @@ vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', ...
 
 *Figure Caption. Interactive Time-Frequency Grid.*
 
-Clicking on cell (3,1) should generate an image similar to that in
-the figure below. Here we can explore the interaction between these two
-processes in greater detail. On the top panel of we have the dDTF flow
-from IC8 to IC13 (the plot mentions IC1 and IC3, but IC1 is 8 which is the first component in our list and IC3 is component 13 which was the 3rd in our list) and on the bottom panel we have thefeedback flow (IC13 to IC8). Note that you can use the property Grid to rename components. On the left marginals we have rendered the column-envelope of the matrix (maximum and minimum dDTF
+On the left marginals we have rendered the column-envelope of the matrix (maximum and minimum dDTF
 across time), while on the bottom marginal we have the row-envelope
 (maximum and minimum of the dDTF across frequency). The envelopes of the
 two-sided thresholds for statistical significance (using the percentile
