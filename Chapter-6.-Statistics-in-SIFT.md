@@ -115,7 +115,7 @@ wish to compute statistics for the dataset. As discussed above, this can be achi
 asymptotic analytic tests (for PDC, RPDC, and DTF measures) and
 surrogate statistics (bootstrapping, phase randomization). 
 
-SIFT statistical functions are only available from the command line in the **SIFT/stat** subfolder. Look at the help of these functions for how to use them. 
+SIFT statistical functions are only available from the command line in the **SIFT/stat** subfolder. Look at the help of these functions for how to use them. Most of these functions are a work in progress and were not finished.
 
 Another current method to compute statistics is to export the connectivity matrices stored in the CAT substructure of the EEG dataset. On the MATLAB command line type:
 
@@ -137,6 +137,18 @@ ans =
 ```
 
 The connectivity matrix in the **dDTF08** substructure, for example, is of size 8 components x 8 components x 49 frequencies x 238 time windows. Other substructures contain an array of frequencies and window centers.
+
+### 5.3.1. Bootstraping
+
+Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example:
+
+```matlab
+for iAccu = 1:100
+              dDTF08: [8×8×49×238 single]
+                 Coh: [8×8×49×238 single]
+                pCoh: [8×8×49×238 single]
+                   S: [8×8×49×238 single]
+```
 
 ## Group analysis in SIFT
 
