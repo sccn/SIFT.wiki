@@ -240,7 +240,7 @@ vis_TimeFreqGrid('EEG', EEGTMP, 'Conn', EEGTMP.CAT.Conn, 'MatrixLayout', {'Parti
 
 The solution above will also generalize to ANOVA and other types of statistical plots. Note that there might be more elegant ways to plot differences between conditions using the **pop_vis_TimeFreqGrid** (the structure EEG.CAT.Stats should store statistics, and there is the parameter "PlotConditionDifference" to plot the difference between datasets). Look in the **SIFT/stats** folder for other functions that may compute statistics. 
 
-The TFCE (threshold-free cluster enhancement method) is less aggressive than FDR (false discovery rate) to correct for multiple comparisons. You may use *limo_tcfe* function to do so.
+The TFCE (threshold-free cluster enhancement method) is less aggressive than FDR (false discovery rate) to correct for multiple comparisons. You may use *limo_tcfe* function to apply TFCE.
 
 ## 7.4. Group analysis in SIFT
 
