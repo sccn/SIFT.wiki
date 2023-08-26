@@ -173,7 +173,7 @@ vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', {'Parti
    'nodelabels', { 'IC8' 'IC11' 'IC13' 'IC19' 'IC20' 'IC23' 'IC38' 'IC39' }, 'stats', stats);
 ```
 
-[](https://github.com/sccn/SIFT/assets/1872705/bb50671d-6e40-4b7a-93aa-89169a37342b)
+<img width="1110" alt="Screen Shot 2023-08-26 at 9 31 05 AM" src="https://github.com/sccn/SIFT/assets/1872705/4b490066-ee57-42d8-b399-82bc86af33e4">
 
 *Figure caption. Connectivity compared to baseline and masked for significance (uncorrected for multiple comparisons).*
 
