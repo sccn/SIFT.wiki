@@ -19,7 +19,7 @@ flow in some baseline period.*
 | Test                         | Null Hypothesis                                  | What question are we addressing?                                                               | Applicable Methods                 |
 | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{null} }">** | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{null} }">**                          | Is there significantly non-zero information flow from process *j* <img src="https://latex.codecogs.com/svg.latex?{ {H}_{null} }"> *i* ?         | Phase randomization Analytic tests || **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{base} }">** | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{base} }">**       | Is there a difference in information flow relative to the baseline?                            | Bootstrap resampling               || **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{AB} }">**   | **<img src="https://latex.codecogs.com/svg.latex?{ {H}_{AB} }">** | Is there a difference in information flow between experimental conditions/populations A and B? | Bootstrap resampling               |
 
-## 5.1. Asymptotic analytic statistics
+## 6.1. Asymptotic analytic statistics
 
 In recent years, asymptotic analytic tests for non-zero information flow
 *(H<sub>null</sub>)* at a given frequency have been derived and
@@ -36,7 +36,7 @@ tests are implemented in SIFT’s **`stat_analyticStats()`** function. To
 our knowledge, SIFT is the only publically available toolbox that
 implements these analytic tests.
 
-## 5.2. Nonparametric surrogate statistics
+## 6.2. Nonparametric surrogate statistics
 
 Analytic statistics require knowledge of the probability distribution of
 the estimator in question. When the distribution of an estimator is
@@ -50,28 +50,25 @@ particular null hypothesis has been enforced. Two popular surrogate
 methods are **bootstrap resampling and phase
 randomization.**
 
-
-
-
-### 5.2.1. Bootstrap resampling
+### 6.2.1. Bootstrap resampling
 
 Bootstrap resampling (Efron and Tibshirani, 1994) approximates the true
 distribution of an estimator by randomly resampling with replacement
 from the original set of data and re-computing the estimator on the
 collection of resampled data. This is repeated many (e.g., 200-2000)
-times and the value of the estimator for each resample is stored. When
-the procedure terminates we have an empirical distribution of the
+times, and the value of the estimator for each resample is stored. When
+the procedure terminates, we have an empirical distribution of the
 estimator from which we can compute the expected value of the estimator,
 obtain confidence intervals around the expected value, and perform
-various statistical tests (t-tests, ANOVAs, etc) to compare different
+various statistical tests (t-tests, ANOVAs, etc.) to compare different
 values of the estimator. It can be shown that, under certain conditions,
 as the number of resamples approaches infinity, the bootstrap
 distribution approaches the true distribution of the data. The
 convergence speed depends largely on the nature of the data, but a rule
-of thumb is that 250-1000 resamples is generally sufficient to produce a
+of thumb is that 250-1000 resamples are generally sufficient to produce a
 reasonable estimate of the distribution. 
 
-### 5.2.2. Phase Randomization
+### 6.2.2. Phase Randomization
 
 Phase randomization (Theiler, 1992) is a method for testing for non-zero
 information flow in a dynamical system. The concept is quite simple: we
@@ -92,11 +89,10 @@ matrix. This procedure ensures that (a) the surrogate spectral matrix is
 hermitian and (b) the real part of the surrogate spectrum is identical
 to that of the original data. Since our frequency-domain information
 flow estimators depend critically on the relative phases of the
-multivariate time-series, any observed information flow in the surrogate
+multivariate time series, any observed information flow in the surrogate
 dataset should be due to chance. Therefore, values of the estimator
 greater than, say, 95% of the values in the null distribution should be
-significant at 5% level (p < 0.05). 
-
+significant at a 5% level (p < 0.05). 
 
 Importantly, the above tests (both analytic and surrogate) are only
 pointwise significance tests, and therefore, when jointly testing a
@@ -104,16 +100,16 @@ collection of values (for example, obtaining p-values for a complete
 time-frequency image), we should expect some number of non-significant
 values to exceed the significance threshold. As such, it is important to
 correct for multiple comparisons using tests such as False Discovery
-Rate (FDR) (Benjamini and Hochberg, 1995) using EEGLAB’s **`fdr()`** function.
+Rate (FDR) (Benjamini and Hochberg, 1995) using EEGLAB’s **`fdr()`** function. Although there was a function in SIFT to compute phase randomization, it was never released publically.
 
-## 5.3. Practical statistics in SIFT
+## 6.3. Practical statistics in SIFT
 
 Once a model has been fit and connectivity estimates computed, we often
 wish to compute statistics for the dataset. As discussed above, this can be achieved in SIFT using several approaches, including
 asymptotic analytic tests (for PDC, RPDC, and DTF measures) and
 surrogate statistics (bootstrapping, phase randomization). 
 
-SIFT statistical functions are only available from the command line in the **SIFT/stat** subfolder. Look at the help of these functions for how to use them. Most of these functions are a work in progress and were never finished. However, the code contained in these function may often be copied and pasted.
+SIFT statistical functions are only available from the command line in the **SIFT/stat** subfolder. Look at the help of these functions for how to use them. Most of these functions are a work in progress and were never finished. However, the code contained in these functions may often be copied and pasted.
 
 Another current method to compute statistics is to export the connectivity matrices stored in the CAT substructure of the EEG dataset. On the MATLAB command line type:
 
@@ -136,7 +132,7 @@ ans =
 
 The connectivity matrix in the **dDTF08** substructure, for example, is of size 8 components x 8 components x 49 frequencies x 238 time windows. Other substructures contain an array of frequencies and window centers.
 
-### 5.3.1. Bootstrapping
+### 6.3.1. Bootstrapping to assess if connectivity is significant
 
 Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example, assuming you have selected a model for the current dataset and you are processing data epochs.
 
@@ -162,6 +158,8 @@ pValsCorrected = fdr(pVals);
 meanConnectivity = mean(cohConcat,5);
 meanConnectivity( pValsCorrected > 0.05 ) = 0;
 ```
+
+### 6.3.2. Bootstrapping to compare two conditions
 
 This is to compare connectivity against no effect. However, it is also possible to compare two conditions using a similar method.
 
@@ -193,10 +191,10 @@ pValsCorrected = fdr(pVals);
 originalDiff( pValsCorrected > 0.05 ) = 0;
 ```
 
-## Group analysis in SIFT
+## 6.4. Group analysis in SIFT
 
 Cognitive experiments are typically carried out across a cohort of
-participants and it is useful to be able to characterize difference in
+participants, and it is useful to be able to characterize differences in
 brain network activity within and between groups of individuals for
 different conditions. 
 
@@ -207,7 +205,7 @@ between dipolar IC processes. This is primarily due to the fact that it
 is often difficult to equate IC sources between participants. While we
 typically utilize clustering techniques to help equate dipolar sources
 across participants, in some cases, a subset of participants will still
-not exhibit one or more sources approximately observed in all other
+not exhibit one or more sources observed in all other
 participants. If one does not take into account these *missing
 variables*, one may risk obtaining biased estimates of the average
 connectivity across the subject population. This missing variable
@@ -222,32 +220,32 @@ across the cohort of datasets in terms of source location and a
 Bayesian mixture model approach, which provides more robust statistics
 across datasets. A brief description of these methods is provided below.
 
+### 6.4.1. Disjoint Clustering
 
-6.10.1. Disjoint Clustering
----------------------------
+As mentioned above, users need to export connectivity matrices stored in the **EEG.CAT.Conn** structure and use external software to compute significance. 
 
 This approach adopts a 3-stage process:
 
 **1.** Identify K ROI’s (clusters) by affinity clustering of sources
-across subject population using EEGLAB’s Measure-Product clustering.
+across subjects population using EEGLAB’s Measure-Product clustering.
 
 **2.** Average all incoming and outgoing individually statistically
 significant connections between each pair of ROIs to create a \[ K X K
-\[x freq x time \] \] group connectivity matrix.
+\[x freq x time \] \] group connectivity matrix (see previous section). Some pairs of connections might have more subjects than others and that's OK. Ideally, all pairs of connections have the same number of subjects. Note that users may build a large connectivity matrix for all subjects, replacing missing connections in some subjects with NaNs and then using LIMO to compute statistics (as LIMO can handle the NaNs). Alternatively, users can iterate over each pair of clusters.
 
-**3.** Visualize the results using any of SIFTs visualization routines.
+**3.** Visualize the results using any of SIFT's visualization routines.
 This method suffers from low statistical power when subjects do not have
 high agreement in terms of source locations (missing variable problem).
 
-As mentioned in Chapter 6.8 about statistics, users need to export connectivity matrices stored in the **EEG.CAT.Conn** structure and use external software to compute significance. See chapter 
+6.4.2. Bayesian Mixture Model
 
-6.10.2. Bayesian Mixture Model
-------------------------------
-
-A more robust approach (in development with Wes Thompson and to be
-released in SIFT 1.0b) uses smoothing splines and Monte-Carlo methods
+A more robust approach (in development with Wes Thompson) uses smoothing splines and Monte-Carlo methods
 for joint estimation of posterior probability (with confidence
 intervals) of cluster centroid location and between-cluster
 connectivity. This method takes into account the “missing variable”
 problem inherent to the disjoint clustering approach and provides robust
-group connectivity statistics.
+group connectivity statistics. A poster was [published](https://sccn.ucsd.edu/~scott/pdf/Thompson_and_Mullen_Poster_ICONXI.pdf) on this topic, but the code is not yet available.
+
+6.4.2. Group SIFT
+
+[Group SIFT](https://github.com/sccn/groupSIFT) was developed by Makoto Miyakoshi and collaborators. Its validity has not been assessed by SIFT authors, so use it at your own risk.
