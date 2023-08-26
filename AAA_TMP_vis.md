@@ -12,10 +12,7 @@ dimensions of source-domain network dynamics and graph structure in an
 intuitive and aesthetically pleasing manner.
 
 
-To begin, let’s bring up the BrainMovie3D GUI by selecting **SIFT
-<img src="https://latex.codecogs.com/svg.latex?\to "> Visualization <img src="https://latex.codecogs.com/svg.latex?\to "> Causal BrainMovie3D**. Thecommand-line analogue is
-
-
+To begin, let’s bring up the BrainMovie3D GUI by selecting **SIFT > Visualization > Causal BrainMovie3D**. The command-line analogue is
 
 ``` matlab
  pop_vis_causalBrainMovie3D(EEG);
@@ -23,7 +20,7 @@ To begin, let’s bring up the BrainMovie3D GUI by selecting **SIFT
 
 
 You should now be presented with a control panel similar to that shown
-in Figure 24. This GUI has the most options of any thus far, and we
+below. This GUI has the most options of any thus far, and we
 will, again, only explore a small subset of the options for this
 example. The Help Pane (and some adventurous exploration) should allow
 the user to deduce the function of many of the remaining options.
@@ -34,10 +31,8 @@ modulate the color and size of nodes based on graph-theoretic measures
 such as inflow/outflow, indegree/outdegree, causal flow, causal density,
 asymmetry ratio, and other such quantities (Seth, 2005; Bullmore and
 Sporns, 2009). This is achieved through the **NodeColorMapping**, and
-**NodeSizeMapping** properties.
-
-
-
+**NodeSizeMapping** properties. Below is a list of option we have used
+to generate the plots on this page.
 
 <table>
 <tbody>
@@ -81,7 +76,7 @@ Sporns, 2009). This is achieved through the **NodeColorMapping**, and
 
 
 Let’s begin by starting with the default options and setting the
-remaining options as shown in Figure 24 and the table below:
+remaining options as shown in the GUI and the table below:
 
 
 
@@ -106,7 +101,7 @@ remaining options as shown in Figure 24 and the table below:
 <tr class="even">
 <td><p><strong>FreqCollapseMethod</strong></p></td>
 <td><p><strong>Integrate</strong></p></td>
-<td><p>Which method to use to collapse frequencies.<br />
+<td><p>Which method to use to collapse frequencies?<br />
 <em>Integrate</em>: integrate over the selected frequencies<br />
 <em>Mean</em>: take the mean over frequencies<br />
 <em>Max</em>: take the maximum<br />
@@ -135,7 +130,7 @@ remaining options as shown in Figure 24 and the table below:
 <tr class="odd">
 <td><p><strong>FooterPanelDisplaySpec</strong></p></td>
 <td><p><strong>ICA_ERPenvelope</strong></p></td>
-<td><p>This configures the footer panel at the bottom of the brainmovie. Here we’ve chosen to display the ERP envelope of some backprojected components</p></td>
+<td><p>This configures the footer panel at the bottom of the brainmovie. Here we have chosen to display the ERP envelope of some back-projected components</p></td>
 </tr>
 <tr class="even">
 <td><blockquote>
@@ -178,7 +173,7 @@ remaining options as shown in Figure 24 and the table below:
 
 A useful feature of the Control Panel is that we can **Preview frames**
 from the brainmovie before committing to render the movie. You can also
-save these preview frames allowing an easy way to create a network image
+save these preview frames, allowing an easy way to create a network image
 for any desired time point. Now that we have configured our options, go
 ahead and click on the scrollbar in the **Preview BrainMovie** panel. It
 may take a second or two for the brainmovie to render, so be patient and
