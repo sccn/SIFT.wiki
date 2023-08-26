@@ -130,14 +130,14 @@ remaining options as shown in the GUI and the table below:
 <tr class="odd">
 <td><p><strong>FooterPanelDisplaySpec</strong></p></td>
 <td><p><strong>ICA_ERPenvelope</strong></p></td>
-<td><p>This configures the footer panel at the bottom of the brainmovie. Here we have chosen to display the ERP envelope of some back-projected components</p></td>
+<td><p>This configures the footer panel at the bottom of the brainmovie. Here, we have chosen to display the ERP envelope of some back-projected components</p></td>
 </tr>
 <tr class="even">
 <td><blockquote>
 <p><strong>icaenvelopevars</strong></p>
 </blockquote></td>
-<td><p><strong>8</strong></p></td>
-<td><p>Backproject the ERP of IC 8 (ACC)</p></td>
+<td><p><strong>1</strong></p></td>
+<td><p>Backproject the ERP of IC8 (ACC), which is the first component on the list</p></td>
 </tr>
 <tr class="odd">
 <td><blockquote>
@@ -259,10 +259,10 @@ partly experimentally verified) role of RCZp/CCZ in error processing.
 
 ![Image:images/SIFTfig26.jpg](images/SIFTfig26.jpg )
 
-**<font color=royalblue> Figure 26. Three frames of a causal
+*Figure caption. Three frames of a causal
 BrainMovie3D showing transient theta information flow during error
 commission. The frames are correspond to -523 ms (left), 40 ms (center),
-and 606 ms (right) relative to the button press (0 ms). </font>**
+and 606 ms (right) relative to the button press (0 ms).*
 
 
 
