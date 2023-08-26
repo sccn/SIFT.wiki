@@ -154,7 +154,7 @@ ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
 pVals = stat_surrogate_pvals(cohConcat, zeros(size(cohConcat,[1:4])), 'both');
 pValsCorrected = fdr(pVals);
 
-% mask connectivity values using p-value
+% mask connectivity values using p-value threshold
 meanConnectivity = mean(cohConcat,5);
 meanConnectivity( pValsCorrected > 0.05 ) = 0;
 ```
@@ -187,7 +187,7 @@ ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
 pVals = stat_surrogate_pvals(cohConcat, originalDiff, 'both');
 pValsCorrected = fdr(pVals);
 
-% mask difference using p-value
+% mask difference using p-value threshold
 originalDiff( pValsCorrected > 0.05 ) = 0;
 ```
 
