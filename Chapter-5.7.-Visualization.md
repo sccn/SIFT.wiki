@@ -516,7 +516,7 @@ has almost returned to its initial decoupled state, and examining the
 last frames of the movie will reveal the complete decoupling of IC8 from
 the rest of the network. This panel seems to implicate RCZp/CCZ as some
 sort of causal hub in a cortical network for error-processing. As noted
-in section 6.9.1. this is entirely consistent with the theoretical (and
+in subsection 1 of this page. this is entirely consistent with the theoretical (and
 partly experimentally verified) role of RCZp/CCZ in error processing.
 
 
