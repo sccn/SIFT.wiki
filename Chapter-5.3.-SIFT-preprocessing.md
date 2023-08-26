@@ -57,6 +57,12 @@ click OK.
 
 *Figure 9 Preprocessing GUI. Accessible through pop_pre_prepData().*
 
+The same may be achieved from the command line using the following command. Look at the function help and the function GUI above for more information on the allowable paramerers.
+
+```matlab
+EEG = pre_prepData('EEG', EEG, 'normalize', {'method' {'time'  'ensemble'} });
+```
+
 SIFT currently allows the user access to the following pre-processing options:
 1. Component selection (command line call only)</p>
 2. Epoching (command line call only)
