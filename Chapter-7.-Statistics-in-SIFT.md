@@ -160,7 +160,7 @@ pVals = stat_surrogate_pvals(cohConcatBaselined, zeros(size(cohConcatBaselined,[
 pValsCorrected = fdr(pVals); % for info only. For FDR correction, we would need at least 1000 repetitions.
 ```
 
-You may then plot the result. This is not very interesting here as most coherence values differ significantly from 0.
+You may then plot the result. This assumes you have computed connectivity using the GUI on the current dataset (if not, you can also modify the script above to do so).
 
 ```matlab
 stats = [];
