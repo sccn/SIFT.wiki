@@ -236,9 +236,9 @@ vis_TimeFreqGrid('EEG', EEGTMP, 'Conn', EEGTMP.CAT.Conn, 'MatrixLayout', {'Parti
 
 ![Screen Shot 2023-08-26 at 3 17 28 PM](https://github.com/sccn/SIFT/assets/1872705/1138b9a5-36d3-4d66-b7c7-3bd4e44c1032)
 
-*Figure caption. Connectivity difference between correct and wrong conditions of the tutorial dataset thresholded for significance (uncorected).*
+*Figure caption. Connectivity difference between correct and wrong conditions of the tutorial dataset thresholded for significance (uncorrected).*
 
-Note that there might be more elegant ways to plot differences between conditions using the **pop_vis_TimeFreqGrid** (the EEG.CAT.Stats structure, and there is the parameter "PlotConditionDifference" to plot the difference between datasets. However, the know-how has been lost. The solution above will also generalize to ANOVA and other types of statistical plots.
+The solution above will also generalize to ANOVA and other types of statistical plots. Note that there might be more elegant ways to plot differences between conditions using the **pop_vis_TimeFreqGrid** (the structure EEG.CAT.Stats should store statistics, and there is the parameter "PlotConditionDifference" to plot the difference between datasets). Look in the **SIFT/stats** folder for other functions that may compute statistics. 
 
 The TFCE (threshold-free cluster enhancement method) is less aggressive than FDR (false discovery rate) to correct for multiple comparisons. You may use *limo_tcfe* function to do so.
 
