@@ -12,17 +12,14 @@ selecting only the *RespWrong* dataset as shown in the figure below.
 
 ## 6.1. Interactive Time-Frequency Grid
 
-Bring up the Interactive Time-Frequency Grid Options GUI by selecting
-**SIFT <img src="https://latex.codecogs.com/svg.latex?\to "> Visualization <img src="https://latex.codecogs.com/svg.latex?\to "> Time-FrequencyGrid**. This can also be achieved from the command-line:
-
-
+Bring up the Interactive Time-Frequency Grid Options GUI by selecting menu item
+**SIFT > Visualization > Time-FrequencyGrid**. This can also be achieved from the command line:
 
 ``` matlab
  pop_vis_TimeFreqGrid(EEG);
 ```
 
-
-This should generate the GUI seen in Figure 21. This GUI has
+This should generate the GUI seen in the figure below. This GUI has
 substantially more options than we’ve previously seen, and we will only
 briefly introduce them here. Help text for each option can be obtained
 by expanding the Help Pane at the bottom of the PropertyGrid. The first
@@ -50,8 +47,7 @@ variety of display options, including placement of event and frequency
 markers, labels and title strings, font colors and sizes, and more.
 
 
-For this example, make sure your options are set as in Figure 21 and the
-table below:
+For this example, make sure your options are set as in the figure and table below:
 
 
 
