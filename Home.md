@@ -1,5 +1,5 @@
 
-![700px\|link=](images/SIFT_splashslide.jpg )
+![700px\|link=](https://github.com/sccn/SIFT/assets/1872705/1abc1d2d-36bb-4cfb-9328-b57a96044f55)
 
 # Welcome to the Source Information Flow Toolbox (SIFT)
 
