@@ -149,19 +149,21 @@ from IC8 to IC13 (the plot mentions IC1 and IC3, but IC1 is 8, which is the firs
 
 *Figure Caption. Interactive Time-Frequency Grid.*
 
-Many more options may be used. Unfortunately, **the GUI interface has grown unstable over the years** as the Mathworks (the makers of MATLAB) has modified the function supporting it (changing some of the parameters, the function may crash or return an error). Therefore, using the command line to set different options is preferable. Below is the same command used to plot the figure above, but adding a baseline from -1 to -0.25 seconds. This subtracts the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. We will also use simple thresholding and a percentile threshold of 97.5% on the 3rd dimension of the connectivity matrix. Refer to the GUI for the different parameters and the help message/description associated with them.
+Many more options may be used. Unfortunately, **the GUI interface has grown unstable over the years** as the Mathworks (the makers of MATLAB) has modified the function supporting it (changing some of the parameters, the function may crash or return an error). Therefore, using the command line to set different options is preferable. Below is the same command used to plot the figure above, but adding a baseline from -1 to -0.25 seconds. This subtracts the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. We will also use simple thresholding and a percentile threshold of 97.5% on the 3rd dimension of the connectivity matrix. We will also associate the proper labels to each of the 8 components. Refer to the GUI for the different parameters and the help message/description associated with them. 
 
 
 ```matlab
 vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', ...
        {'Partial', 'UpperTriangle', 'dDTF08' 'LowerTriangle', 'dDTF08' 'Diagonal' 'S' }, ...
-       'baseline', [-1 -0.25], 'Thresholding', {'Simple', 'PercentileThreshold', [97.5 3]});
+       'baseline', [-1 -0.25], 'Thresholding', {'Simple', 'PercentileThreshold', [97.5 3]}, ...
+       'nodelabels', { 'IC8' 'IC11' 'IC13' 'IC19' 'IC20' 'IC23' 'IC38' 'IC39' });
 ```
-![Screen Shot 2023-08-25 at 11 13 00 PM](https://github.com/sccn/SIFT/assets/1872705/f9548775-b682-4a4e-9286-25e9050e9512)
+
+![Screen Shot 2023-08-25 at 11 25 34 PM](https://github.com/sccn/SIFT/assets/1872705/e7adbdc4-3dc6-4bad-bd1d-d45a8f3f33ed)
 
 *Figure Caption. Interactive Time-Frequency Grid.*
 
-On the left marginals we have rendered the column-envelope of the matrix (maximum and minimum dDTF
+Again, let's select cell (3,1). On the left marginals we have rendered the column-envelope of the matrix (maximum and minimum dDTF
 across time), while on the bottom marginal we have the row-envelope
 (maximum and minimum of the dDTF across frequency). The envelopes of the
 two-sided thresholds for statistical significance (using the percentile
@@ -173,35 +175,32 @@ Clicking on the marginals generates images (b) and (c), while clicking
 on the source anatomical images generates images (d) and (e).
 
 
+![Screen Shot 2023-08-25 at 11 27 37 PM](https://github.com/sccn/SIFT/assets/1872705/13bcb835-78e0-4a4c-b127-61593d7f44b3)
 
-![Image:images/SIFTfig23.jpg](images/SIFTfig23.jpg )
+*Figure caption. Expansion of the Time-Frequency Grid
+cell (3,1) corresponding to IC8 to IC13.*
 
-<font color=royalblue> **Figure 23. Expansion of the Time-Frequency Grid
-cell (3,1) corresponding to IC8 <img src="https://latex.codecogs.com/svg.latex?\to "> IC13**. As with theTime-Frequency Grid, each element of the Time-Frequency Cell (a, center)
-is also interactively expandable. On the top panel of (a) we have the
-dDTF flow from IC8 <img src="https://latex.codecogs.com/svg.latex?\to "> IC13 and on the bottom panel we havethe feedback flow (IC13 <img src="https://latex.codecogs.com/svg.latex?\to "> IC8). The envelopes of thetime-frequency matrix are plotted on the marginal (b, c). Here,
-two-sided thresholds for statistical significance are plotted as
-green-black lines on the marginal. The purple shaded region denotes the
-baseline interval \[-1 -0.25\] sec. Clicking on the source anatomical
-images will generate interactive dipole plots of the sources (d,
-e).</font>
+As with the Time-Frequency Grid, each element of the Time-Frequency Cell
+is also interactively expandable. On the top panel, we have the
+dDTF flow from IC8 to IC13 and on the bottom panel we havethe feedback flow (IC13 to IC8). The envelopes of the time-frequency matrix are plotted on the marginal. Here, two-sided thresholds for statistical significance are plotted as
+green-black lines on the marginal. The purple-shaded region denotes the
+baseline interval [-1 -0.25] sec. Clicking on the source anatomical
+images will generate interactive dipole plots of the sources.
 
-
-By examining this time-frequency image we can see that there is a
+By examining this time-frequency image, we can see that there is a
 significant flow of information from IC8 to IC13 in the theta-band
-around the time of the erroneous button-press. There is also slightly
-delayed, and damped feedback from IC13 <img src="https://latex.codecogs.com/svg.latex?\to "> IC8. Thisemphasizes the points made in section 4.5. regarding the importance of
+around the time of the erroneous button press. There is also slightly
+delayed, and damped feedback from IC13 to IC8. This emphasizes the points made in section 4.5. regarding the importance of
 using an asymmetric measure that can separate feedforward and feedback
 influences in closed-loop systems. Note that the early information flow
 is highly peaked around 5 Hz theta-band, while we see later information
-flow around 250-600 ms shifting to the delta-band (2-3 Hz). This is
+flow around 250-600 ms, shifting to the delta-band (2-3 Hz). This is
 precisely in line with several observations regarding the functional
 role in error processing (the so-called Error-Related Negativity (ERN)
 seen reported in ERP literature) and electrophysiology of the cortical
 area to which IC8 is localized (Anterior Cingulate Cortex (ACC))
 (Holroyd and Coles, 2002; Yordanova et al., 2004; Luu et al., 2004;
 Roger et al., 2010).
-
 
 Returning to our Time-Frequency Grid, and turning our
 attention to the first column, we note that IC8 (ACC) appears to be
