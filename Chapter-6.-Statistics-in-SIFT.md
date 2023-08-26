@@ -233,7 +233,7 @@ across subject populations using EEGLAB’s Measure-Product clustering.
 significant connections between each pair of ROIs.** To do so, for each connection between 2 clusters, assess if it is significant across subjects, then create a \[ K X K
 \[x freq x time \] \] group connectivity matrix. Some pairs of connections might have more subjects than others, and that's OK. Note that users may also build a large connectivity matrix for all subjects, replacing missing connections in some subjects with NaNs and then using LIMO to compute statistics (as LIMO can handle the NaNs).
 
-**3.** Visualize the results using any of SIFT's visualization routines.
+**3. Visualize the results using any of SIFT's visualization routines.**
 This method suffers from low statistical power when subjects do not have
 high agreement in terms of source locations (missing variable problem).
 
