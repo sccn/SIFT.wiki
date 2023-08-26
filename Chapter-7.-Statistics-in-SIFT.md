@@ -141,12 +141,9 @@ Bootstraping to compute confidence intervals remains relatively simple. You may 
 If you have followed the tutorial, you need not prepare the data, but if you have not, the following script will apply the analyses performed in the previous sections of the tutorial.
 
 ```matlab
-EEG(1).CAT = pre_prepData('EEG', EEG(1), 'NormalizeData', {'Method' {'time'  'ensemble'} });
-EEG(2).CAT = pre_prepData('EEG', EEG(2), 'NormalizeData', {'Method' {'time'  'ensemble'} });
-EEG(1).CAT.MODEL = est_fitMVAR(EEG(1).CAT, 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01); % fit AR model
-EEG(2).CAT.MODEL = est_fitMVAR(EEG(2).CAT, 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01); % fit AR model
-EEG(1).CAT.Conn = est_mvarConnectivity('EEG',EEG(1),'MODEL',EEG(1).CAT.MODEL, 'ConnectivityMeasures', {'Coh' 'S'}, 'freqs', [2:50], 'verb', 1);
-EEG(2).CAT.Conn = est_mvarConnectivity('EEG',EEG(2),'MODEL',EEG.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'freqs', [2:50], 'verb', 1);
+EEG = pop_pre_prepData(EEG, 'nogui', 'SignalType',{'Components'}, 'NormalizeData', {'Method' {'time'  'ensemble'} }, 'verb', 1);
+EEG = pop_est_fitMVAR( EEG, 'nogui', 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01, 'verb', 1); % fit AR model
+EEG = pop_est_mvarConnectivity( EEG, 'nogui', 'ConnectivityMeasures', {'Coh' 'S'}, 'freqs', [2:50], 'verb', 1); % Compute connectivity
 ```
 
 Then, we can compute bootstrap connectivity, repetitively selecting data trials in a random fashion and recomputing connectivity.
