@@ -149,17 +149,17 @@ from IC8 to IC13 (the plot mentions IC1 and IC3, but IC1 is 8, which is the firs
 
 *Figure Caption. Interactive Time-Frequency Grid.*
 
-Many more options may be used. Unfortunately, **the GUI interface has grown unstable over the years** as the Mathworks (the makers of MATLAB) has modified the function supporting it (changing some of the parameters, the function may crash or return an error). Therefore, using the command line to set different options is preferable. Below is the same command used to plot the figure above, but adding a baseline from -1 to -0.25 seconds. This subtracts the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. We will also use simple thresholding and a percentile threshold of 97.5% on the 3rd dimension of the connectivity matrix. We will also associate the proper labels to each of the 8 components. Refer to the GUI for the different parameters and the help message/description associated with them. 
+Many more options may be used. Unfortunately, **the GUI interface has grown unstable over the years** as the Mathworks (the makers of MATLAB) has modified the function supporting it (changing some of the parameters, the function may crash or return an error). Therefore, using the command line to set different options is preferable. Below is the same command used to plot the figure above, but changing the color limit. We are also adding a baseline from -1 to -0.25 seconds. This subtracts the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. We will also use simple thresholding and a percentile threshold of 97.5% on the 3rd dimension of the connectivity matrix. This is not like computing statistics but allows us to get an idea of what might be significant. We will also associate the proper labels to each of the 8 components. Refer to the GUI for the different parameters and associated help message/description. 
 
 
 ```matlab
 vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', ...
-       {'Partial', 'UpperTriangle', 'dDTF08' 'LowerTriangle', 'dDTF08' 'Diagonal' 'S' }, ...
+       {'Partial', 'UpperTriangle', 'dDTF08' 'LowerTriangle', 'dDTF08' 'Diagonal' 'S' 'AllColorLimits' 99.9  }, ...
        'baseline', [-1 -0.25], 'Thresholding', {'Simple', 'PercentileThreshold', [97.5 3]}, ...
        'nodelabels', { 'IC8' 'IC11' 'IC13' 'IC19' 'IC20' 'IC23' 'IC38' 'IC39' });
 ```
 
-![Screen Shot 2023-08-25 at 11 25 34 PM](https://github.com/sccn/SIFT/assets/1872705/e7adbdc4-3dc6-4bad-bd1d-d45a8f3f33ed)
+![Screen Shot 2023-08-25 at 11 35 07 PM](https://github.com/sccn/SIFT/assets/1872705/0fdb639d-3620-4921-8484-a484219ef5b6)
 
 *Figure Caption. Interactive Time-Frequency Grid.*
 
@@ -174,8 +174,7 @@ indicates our baseline window. Every part of the image is expandable.
 Clicking on the marginals generates images (b) and (c), while clicking
 on the source anatomical images generates images (d) and (e).
 
-
-![Screen Shot 2023-08-25 at 11 27 37 PM](https://github.com/sccn/SIFT/assets/1872705/13bcb835-78e0-4a4c-b127-61593d7f44b3)
+![Screen Shot 2023-08-25 at 11 34 50 PM](https://github.com/sccn/SIFT/assets/1872705/83407bb0-fb51-4056-9074-bf1c7a33528e)
 
 *Figure caption. Expansion of the Time-Frequency Grid
 cell (3,1) corresponding to IC8 to IC13.*
