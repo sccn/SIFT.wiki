@@ -173,7 +173,13 @@ around 14.*
 
 ## 5.4.3. Fitting the final model
 
-The following GUI then pops up.
+We are now ready to fit the model. You may press **OK** on the previous query window, call menu item **Tools > SIFT > Model fitting and validation > Fit AMVAR model** or using the command line call below,
+
+```matlab
+EEG(1) = pop_est_fitMVAR(EEG(1));
+```
+
+Then, the following GUI pops up.
 
 ![Screen Shot 2023-08-24 at 11 06 07 PM](https://github.com/sccn/SIFT/assets/1872705/7709ec02-78fd-4b66-bae0-e251ac394f05)
 
@@ -205,6 +211,12 @@ no warnings or errors indicating we chose a valid set of model
 parameters, as shown below.
 
 ![Screen Shot 2023-08-25 at 1 20 24 PM](https://github.com/sccn/SIFT/assets/1872705/0b89221c-1b2a-4e0c-9246-0a9721a01da4)
+
+The same may be achieved from the command line using the command
+
+```matlab
+EEG(1) = est_fitMVAR(EEG(1), 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01); % fit AR model
+```
 
 *Figure caption. SIFT sanity check.*
 
