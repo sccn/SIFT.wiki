@@ -44,3 +44,12 @@ Makeig, 2007).*
 In this exercise we will be analyzing information flow between several
 of these anatomically-localized sources of brain activity during correct
 responses and error commission.
+
+The SIFT
+sub-menu options correspond to SIFT’s five main modules: Pre-Processing,
+Model Fitting and Validation, Connectivity Analysis, Statistics, and
+Visualization.
+
+![Image:images/SIFTfig7.jpg](images/SIFTfig7.jpg )
+
+<font color=royalblue> Figure caption. SIFT Data processing pipeline </font>
