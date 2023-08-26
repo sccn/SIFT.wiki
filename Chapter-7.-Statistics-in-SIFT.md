@@ -164,7 +164,7 @@ parfor iAccu = 1:100
      allCoh{iAccu} = EEGTMP.CAT.Conn.Coh;
 end
 cohConcat = cat(5, allCoh{:}); % concatenate along 5th dim
-cohConcatBaselined = bsxfun(@minus, cohConcat, mean(mean(cohConcatMean(:,:,:,1:71),4),5); % 1 to 71 correspond to -1 to -0.25 seconds
+cohConcatBaselined = bsxfun(@minus, cohConcat, mean(mean(cohConcat(:,:,:,1:71,:),4),5); % 1 to 71 correspond to -1 to -0.25 seconds
 
 % compute 95% confidence interval
 ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
