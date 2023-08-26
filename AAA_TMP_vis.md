@@ -12,9 +12,9 @@ dimensions of source-domain network dynamics and graph structure in an
 intuitive and aesthetically pleasing manner.
 
 
-To begin, let’s bring up the BrainMovie3D GUI by selecting **SIFT > Visualization > Causal BrainMovie3D**. The command-line analogue is
+To begin, let’s bring up the BrainMovie3D GUI by selecting **SIFT > Visualization > Causal BrainMovie3D** (if you experience problems with the GUI, use the command line calls at the end of this section). The command-line analogue is
 
-``` matlab
+```matlab
  pop_vis_causalBrainMovie3D(EEG);
 ```
 
@@ -264,9 +264,9 @@ BrainMovie3D showing transient theta information flow during error
 commission. The frames are correspond to -523 ms (left), 40 ms (center),
 and 606 ms (right) relative to the button press (0 ms).*
 
-We recommend downloading the **Brainmovie** EEGLAB plugin, as the brainmovie function of SIFT is outdated to save movie. The upgraded brainmovie3d_causal function of the brainmovie plugin will shadow the same function in SIFT, so if you encounter any problem plotting brain movies in SIFT, remove the brainmovie plugin.
+We recommend downloading the **Brainmovie** EEGLAB plugin, as the brainmovie function of SIFT is outdated to save movies. The upgraded *brainmovie3d_causal* function of the brainmovie plugin will shadow the same function in SIFT, so if you encounter any problem plotting brain movies in SIFT, remove the Brainmovie plugin.
 
-As for other SIFT graphic interfaces, depending on the MATLAB version you are using, changing some options may cause the interface to crash. In this case, we recommend using the command line. For example, this will generate a movie with automatic rotation and save it in an MP4 file (requires the **Brainmovie** EEGLAB plugin).
+As for other SIFT graphic interfaces, depending on the MATLAB version you are using, changing some options may cause the GUI to crash. In this case, we recommend using the command line. For example, this will generate a movie with automatic rotation and save it in an MP4 file (requires the recently updated **Brainmovie** EEGLAB plugin).
 
 ```matlab
 pop_vis_causalBrainMovie3D(EEG(1), 'nogui', 'BrainMovieOptions', {'outputFormat' {'MovieOutputFilename' 'mymovie.mp4'} ...
@@ -275,8 +275,6 @@ pop_vis_causalBrainMovie3D(EEG(1), 'nogui', 'BrainMovieOptions', {'outputFormat'
 
 It is left as an exercise to the reader to do the following:
 
-
-
 1.  Try creating brainmovies for other frequency bands (e.g., delta).
     What is different between the evolution of the delta-band cortical
     network and the theta-band network? You can even have brainmovie
@@ -284,6 +282,7 @@ It is left as an exercise to the reader to do the following:
     peak frequency onto edge color to color-code different
     frequency-specific sub-networks (Hint: examine the
     FreqCollapseMethod and EdgeColorMapping properties).
+
 2.  Select both *RespWrong* and *RespCorr* datasets and create
     TimeFrequencyGrid images and BrainMovies for the between-condition
     differences (if more than one datasets is selected TimeFrequencyGrid
