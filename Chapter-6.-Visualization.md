@@ -49,9 +49,6 @@ markers, labels and title strings, font colors and sizes, and more.
 
 For this example, make sure your options are set as in the figure and table below:
 
-
-
-
 <table>
 <tbody>
 <tr class="odd">
@@ -97,7 +94,13 @@ options are represented in the GUI.*
 
 
 Click **OK** to continue and generate the Time-Frequency Grid. After a
-few seconds, you should see a figure similar to Figure 22. Here we have
+few seconds, you should see a figure similar to the figure below. 
+
+![Screen Shot 2023-08-25 at 10 43 36 PM](https://github.com/sccn/SIFT/assets/1872705/cf355414-a033-41e3-93b8-0e37820995e3)
+
+*Figure caption. Time-Frequency Grid.*
+
+Here we have
 plotted an array of time-frequency images, where frequency is on the
 y-axis and time on the x-axis. On the upper and lower triangle of the
 grid (above and below the red-bordered diagonal) we have the dDTF
@@ -107,7 +110,7 @@ shows information flow at different times and frequencies from the
 source above column 1 (IC8) to the source on the left of row 3 (IC13).
 Note that we have vertical red lines indicating events of interest (here
 the time of the button-press event) and horizontal gray lines denoting
-our frequencies of interest **(FrequencyMarkers)**. On the diagonal we
+our frequencies of interest **(FrequencyMarkers)**. On the diagonal, we
 have plotted the event-related spectral perturbation (ERSP). Because we
 provided a baseline, each pixel shows the information flow or spectrum
 relative to the baseline window. Red denotes more information flow than
@@ -126,30 +129,28 @@ in error. As a side note, observe that, although spectral power often
 increases with information flow/granger-causality, it does not
 *necessarily* do so. Consider IC 38 (7th row and column). It shows very
 little change in ERSP (cell (7,7)) around the button press, but appears
-to exhibit large changes in information flow with ICs 11 and 8. As a
+to exhibit changes in information flow with ICs 8 (row 1) and 13 (row 3). As a
 rule, spectral power modulation and phase synchronization/information
 flow can occur independently of each other – one does not imply the
 other. Merely observing two regions concomitantly increase their
 spectral amplitude does not necessarily suggest that they are
 communicating. Conversely, observing a lack of event-related spectral
-power modulation in some putative component of a brain network does not
+power modulation in some putative components of a brain network does not
 mean it is not critically participating in the network.
 
 
 To explore one of these interactions further, let’s go ahead and click
 on cell (3,1), which corresponds to IC8 <img src="https://latex.codecogs.com/svg.latex?\to "> IC13.
 
+![Screen Shot 2023-08-25 at 10 47 12 PM](https://github.com/sccn/SIFT/assets/1872705/418f6dbf-cbf1-4e12-b48b-3ff6bb2b2ab4)
 
-![Image:images/SIFTfig22.jpg](images/SIFTfig22.jpg )
-
-**<font color=royalblue> Figure 22. Interactive Time-Frequency Grid.
-</font>**
+*Figure Caption. Interactive Time-Frequency Grid.*
 
 
 Clicking on cell (3,1) should generate an image similar to that in
-Figure 23a. Here we can explore the interaction between these two
+the figure above. Here we can explore the interaction between these two
 processes in greater detail. On the top panel of we have the dDTF flow
-from IC8 <img src="https://latex.codecogs.com/svg.latex?\to "> IC13 and on the bottom panel we have thefeedback flow (IC13 <img src="https://latex.codecogs.com/svg.latex?\to "> IC8). On the left marginals we haverendered the column-envelope of the matrix (maximum and minimum dDTF
+from IC8 to IC13 (the plot mentions IC1 and IC3, but IC1 is 8 which is the first component in our list and IC3 is component 13 which was the 3rd in our list) and on the bottom panel we have thefeedback flow (IC13 to IC8). Note that you can use the property Grid to rename components. On the left marginals we have rendered the column-envelope of the matrix (maximum and minimum dDTF
 across time), while on the bottom marginal we have the row-envelope
 (maximum and minimum of the dDTF across frequency). The envelopes of the
 two-sided thresholds for statistical significance (using the percentile
