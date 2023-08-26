@@ -30,11 +30,11 @@ Manual).
 
 ## Additional ressources
 
-* SIFT has an entire module to simulate data. This [page](https://sccn.ucsd.edu/wiki/How_to_run_SIFT_simulation) describes it (backup PDF available [here](https://github.com/sccn/SIFT/files/12446930/SIFT_simulation.pdf). The simulator allows you to simulate point-like sources, sources on the cortical surface, or sources in fuzzy regions of the brain.
+* SIFT has an entire module to simulate data that is not described in this tutorial. This [page](https://sccn.ucsd.edu/wiki/How_to_run_SIFT_simulation) describes it (backup PDF available [here](https://github.com/sccn/SIFT/files/12446930/SIFT_simulation.pdf). The SIFT simulator allows you to simulate point-like sources, sources on the cortical surface, or sources in fuzzy regions of the brain.
 
-* SIFT has a folder with scripts ([**SIFT/scripts**](https://github.com/sccn/SIFT/tree/master/scripts) folder) which contain example with detailed comments on how to process datasets. It is worth checking out.
+* SIFT has a folder with scripts ([**SIFT/scripts**](https://github.com/sccn/SIFT/tree/master/scripts) folder), which contains examples with detailed comments on how to process datasets. It is worth checking out.
 
-* [Group SIFT](https://github.com/sccn/groupSIFT) is a plugin for generating group-level analysis with SIFT. The plugin has useful recommendation for using SIFT.
+* [Group SIFT](https://github.com/sccn/groupSIFT) is a plugin for generating group-level analysis with SIFT. The plugin has useful recommendations for using SIFT.
 
 ## Citing SIFT
 
