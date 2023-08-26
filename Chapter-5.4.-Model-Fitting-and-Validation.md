@@ -302,7 +302,7 @@ estimation and visualization.
 ![Screen Shot 2023-08-25 at 1 46 27 PM](https://github.com/sccn/SIFT/assets/1872705/738fb14a-c872-489a-a9b0-6e62ef3ebdb1)
 
 *Figure caption. Results of model validation for
-RespWrong (top) and RespCorr (bottom) conditions**. For each condition, a
+RespWrong (top) and RespCorr (bottom) conditions. For each condition, a
 validation statistic is plotted versus the window index (sorted in order of
 temporal precedence). If only one window is available, bar plots are
 generated instead. The top panel shows the significance level for
