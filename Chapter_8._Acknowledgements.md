@@ -1,4 +1,4 @@
-I would like to first express my deep appreciation to Arnaud Delorme and
+I (Tim Mullen) would like to first express my deep appreciation to Arnaud Delorme and
 Christian Kothe who have helped in the development of this toolbox. Dr.
 Delorme is the principal developer of EEGLAB and has helped
 substantially with integrating the toolbox into the EEGLAB environment
