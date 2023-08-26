@@ -137,25 +137,27 @@ The connectivity matrix in the **dDTF08** substructure, for example, is of size 
 Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example, assuming you have selected a model for the current dataset and you are processing data epochs.
 
 ```matlab
-% Bootstrap data trials and repeat 100 times, assumes you have already computed connectivity from the GUI
+% Bootstrap data trials and repeat 100 times, assuming you have already computed connectivity from the GUI
 allCoh = cell(1,100);
 parfor iAccu = 1:100
      EEGTMP = EEG(1);
-     EEGTMP.data = EEG(1).data(:,:,ceil(rand(1,EEG(1).trials)*EEG(1).trials)); % randomly select data epochs
+     EEGTMP.CAT.srcdata = EEG(1).CAT.srcdata(:,:,ceil(rand(1,EEG(1).trials)*EEG(1).trials)); % randomly select data epochs
      tmpConn = est_mvarConnectivity('EEG',EEGTMP,'MODEL',EEGTMP.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'freqs', EEGTMP.CAT.Conn.freqs, 'verb', 1);
      allCoh{iAccu} = tmpConn.Coh;
 end
 cohConcat = cat(5, allCoh{:}); % concatenate along 5th dim
+cohConcatMean      = mean(cohConcat,5);
+cohConcatBaselined = bsxfun(@minus, cohConcat, mean(cohConcatMean(:,:,:,1:71),4));
 
 % compute 95% confidence interval
 ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
 
-% compute p-value (compared to no effect or 0) and correct for multiple comparisons using FDR
-pVals = stat_surrogate_pvals(cohConcat, zeros(size(cohConcat,[1:4])), 'both');
+% compute p-value (baseline bootstrap compared to 0) and correct for multiple comparisons using FDR
+pVals = stat_surrogate_pvals(cohConcatBaselined, zeros(size(cohConcatBaselined,[1:4])), 'both');
 pValsCorrected = fdr(pVals);
 ```
 
-You may then plot the result
+You may then plot the result. This is not very interesting here as most coherence values differ significantly from 0.
 
 ```matlab
 stats = [];
@@ -164,7 +166,7 @@ stats.tail  = 'both';
 stats.Coh.ci = ci;
 stats.Coh.pval = pValsCorrected;
 vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', {'Partial', 'UpperTriangle', 'Coh' 'LowerTriangle', 'Coh' 'Diagonal' 'S', 'AllColorLimits', 99.9  }, ...
-   'baseline', [-1 -0.25], 'Thresholding', {'Statistics', 'plotci', true}, ...
+   'baseline', [-1 -0.25], 'Thresholding', {'Statistics', 'ThresholdingMethod', 'pval'}, ...
    'nodelabels', { 'IC8' 'IC11' 'IC13' 'IC19' 'IC20' 'IC23' 'IC38' 'IC39' }, 'stats', stats);
 ```
 
