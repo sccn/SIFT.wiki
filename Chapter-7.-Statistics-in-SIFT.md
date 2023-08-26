@@ -132,7 +132,7 @@ ans =
 
 The connectivity matrix in the **dDTF08** substructure, for example, is of size 8 components x 8 components x 49 frequencies x 238 time windows. Other substructures contain an array of frequencies and window centers.
 
-### 7.3.1. Bootstrapping for univariate test
+### 7.3.1. Compare connectivity to baseline
 
 Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example, assuming you have selected a model for the current dataset and you are processing data epochs.
 
@@ -170,7 +170,7 @@ vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', {'Parti
    'nodelabels', { 'IC8' 'IC11' 'IC13' 'IC19' 'IC20' 'IC23' 'IC38' 'IC39' }, 'stats', stats);
 ```
 
-### 7.3.2. Permutation to compare two conditions
+### 7.3.2. Compare two conditions
 
 This is to compare connectivity against no effect. However, it is also possible to compare two conditions using a similar method.
 
