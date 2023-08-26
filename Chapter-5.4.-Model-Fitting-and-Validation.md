@@ -28,7 +28,7 @@ We will also use a **window length** of 0.4 sec (400 ms) with a **step
 size** of 0.1 sec (10 ms). This is approximately 1 cycle of a 2.5 Hz
 oscillation and should allow us to adequately model information flow
 from the lowest frequency band of interest (delta) up to our Nyquist
-frequency of 128 Hz. Consult the theory section (6.6.1. ) below for more
+frequency of 128 Hz. Consult the theory section below for more
 details on selecting an appropriate window length. 
 
 Here we can choose
@@ -68,8 +68,7 @@ Your GUI should appear as shown in the figure below with options set as in the t
 
 Before we move forward, let's see how to select the optional window length.
 
-6.6.1. Theory: selecting a window length
-------------------------------
+## 5.4.1. Theory: selecting a window length
 
 There are several important considerations that can aid us in choosing an appropriate window length. An appropriate window length often requires a compromise between one or more of the following considerations:
 1. Local Stationarity
@@ -77,26 +76,21 @@ There are several important considerations that can aid us in choosing an approp
 3. Sufficient amount of data
 4. Process Dynamics and Neurophysiology
 
-<p><br />
-<span id="6.6.1.1. Local Stationarity"> <em>6.6.1.1. Local Stationarity</em> </span></p>
-<p><br />
-In section 3.4., we discussed issues surrounding non-stationary EEG data and introduced the concept of using a sliding window to fit VAR models to <em>locally stationary</em> data. It is thus important that our window be small enough to ensure local stationarity. As we shall see in section 6.6.4., validating our model and plotting the stability index for a chosen window size can give us a sense as to whether our window is sufficiently small to ensure local stationarity.</p>
-<p><br />
-<br />
-<span id="6.6.1.2. Temporal Smoothing"> <em>6.6.1.2. Temporal Smoothing</em> </span></p>
-<p><br />
+### 5.4.1.1. Local Stationarity
+
+In section 3.4., we discussed issues surrounding non-stationary EEG data and introduced the concept of using a sliding window to fit VAR models to <em>locally stationary</em> data. It is thus important that our window be small enough to ensure local stationarity. As we shall see in subsection 4 of this page, validating our model and plotting the stability index for a chosen window size can give us a sense as to whether our window is sufficiently small to ensure local stationarity.</p>
+
+### 5.4.1.2. Temporal Smoothing
+
 A sliding-window analysis is inherently a temporal smoothing operation. Larger windows result in model coefficients being aggregated over increasingly longer segments of data and, therefore, result in increased temporal smoothing. If there are rapid transient changes in process dynamics, choosing a too-large window may obscure the fine temporal structure of information flow. When multiple trials are available, a useful heuristic proposed by (Ding et al., 2000b) for obtaining a rough upper limit on the window length is to plot the bivariate correlation for a few pairs of variables across all trials, beginning with a 1-point window and successively averaging correlation within trials and across the window for increasingly larger windows. An illustration from (Ding et al., 2000b) is reproduced in <strong>Figure 11</strong>. Note that with the 1-point window, there are large fluctuations in correlation structure (covariance non-stationarity). As we increase the window length, we get increased temporal smoothing. In this case, a reasonable window length might be 10 points, since it reduces local covariance non-stationarity (local fluctuations in cross-correlation) while still preserving some of the temporal dynamics of interest (namely the changes in correlation structure). Of course, this suggested window length is completely application-specific; one should select a window tailored to their specific data.</p>
 <p><br />
-<br />
 
 ![Screen Shot 2023-08-24 at 11 12 34 PM](https://github.com/sccn/SIFT/assets/1872705/6eb22833-3329-472a-8066-654a206ee285)
 
 *Figure caption. Cross-correlation between two intracranial EEG time series, averaged over increasing window lengths (1 point, 10 points, 20 points), and plotted as a function of time. Figure reproduced from (Ding et al., 2000b).*
 
-<p><br />
-<br />
-<span id="6.6.1.3. Sufficient amount of data"> <em>6.6.1.3. Sufficient amount of data</em> </span></p>
-<p><br />
+### 5.4.1.3. Sufficient amount of data
+
 In section 3.4.1. we noted that a minimum of <em>M<sup>2</sup>p</em> data points are required to fit an <em>M</em>-dimensional VAR[p] model. We also stated that, in practice, we would like to have ten times that many data points to ensure an unbiased fit. This leads us to the rule-of-thumb equation</p>
 <p><br />
 <img src="https://latex.codecogs.com/svg.latex?{ {M}^{2} }p\le \left( \frac{1}{10} \right)NW"></p><p><br />
@@ -104,16 +98,14 @@ or, equivalently,</p>
 <p><br />
 <img src="https://latex.codecogs.com/svg.latex?W\ge 10\left( \frac{ {{M}^{2} }p}{N} \right)"></p><p><br />
 where <em>W</em> is the window length in points and <em>N</em> is the total number of trials available. SIFT performs checks on parameters (<strong><code>est_checkMVARParams()</code></strong>) and will let you know if the selected window length is sub-optimal (as well as recommend a better window length).</p>
-<p><br />
-<br />
-<span id="6.6.1.4. Process dynamics and neurophysiology"> <em>6.6.1.4. Process dynamics and neurophysiology</em> </span></p>
-<p><br />
+
+### 5.4.1.4. Process dynamics and neurophysiology
+
 In section 3.5., we discussed how, when selecting an appropriate model order, one should take into account the temporal dynamics and neurophysiology of the data. The same principles hold for window length selection. Although, with a large number of trials, we could theoretically fit our model using a window length as short at <em>p+1</em> sample points long, we must consider that all interactions being modeled must occur within the selected window. In general, if we expect a maximum interaction lag of <img src="https://latex.codecogs.com/svg.latex?\tau "> seconds between any two brain processes, we should make sure to select a window length of <em>W</em> <img src="https://latex.codecogs.com/svg.latex?\tau ">.</p><p><br />
 Furthermore, if we are interested in frequency-domain quantities, we should consider the time-frequency uncertainty principle, which states that every increase in temporal resolution leads to a concomitant decrease in frequency resolution. In general, a useful rule-of-thumb is to ensure that the window is long enough to span approximately one cycle of the lowest frequency of interest.</p></td>
 
 
-6.6.2. Selecting the model order
-------------------------------
+## 5.4.2. Selecting the model order
 
 Now that we have chosen our VAR algorithm, window length, and step size,
 we can proceed to model order analysis. Upon pressing **OK** in the previous GUI. You should see a warning window pop up below. It shows
@@ -179,8 +171,7 @@ information criterion. Vertical markers denote the distribution mean. Note
 the distribution is somewhat bimodal, with one peak around nine and another
 around 14.*
 
-6.6.3. Fitting the final model
-------------------------------
+## 5.4.3. Fitting the final model
 
 The following GUI then pops up.
 
@@ -225,8 +216,7 @@ processor speed issues, you can *increase the step size to 0.03 sec*.
 This will reduce the computation time demands while still producing
 similar results as in the remainder of this tutorial.
 
-6.6.4. Validating the fitted model
-----------------------------------
+## 5.4.4. Validating the fitted model
 
 After you are refreshed from that Yoga session and the model has been
 fit for each condition, we will need to validate our fitted model.
