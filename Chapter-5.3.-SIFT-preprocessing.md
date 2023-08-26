@@ -60,7 +60,7 @@ click OK.
 The same may be achieved from the command line using the following command. Look at the function help and the function GUI above for more information on the allowable paramerers.
 
 ```matlab
-EEG = pre_prepData('EEG', EEG, 'normalize', {'method' {'time'  'ensemble'} });
+EEG = pre_prepData('EEG', EEG, 'NormalizeData', {'Method' {'time'  'ensemble'} });
 ```
 
 SIFT currently allows the user access to the following pre-processing options:
