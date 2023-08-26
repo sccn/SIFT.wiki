@@ -264,7 +264,14 @@ BrainMovie3D showing transient theta information flow during error
 commission. The frames are correspond to -523 ms (left), 40 ms (center),
 and 606 ms (right) relative to the button press (0 ms).*
 
+We recommend downloading the **Brainmovie** EEGLAB plugin, as the brainmovie function of SIFT is outdated to save movie. The upgraded brainmovie3d_causal function of the brainmovie plugin will shadow the same function in SIFT, so if you encounter any problem plotting brain movies in SIFT, remove the brainmovie plugin.
 
+As for other SIFT graphic interfaces, depending on the MATLAB version you are using, changing some options may cause the interface to crash. In this case, we recommend using the command line. For example, this will generate a movie with automatic rotation and save it in an MP4 file (requires the **Brainmovie** EEGLAB plugin).
+
+```matlab
+pop_vis_causalBrainMovie3D(EEG(1), 'nogui', 'BrainMovieOptions', {'outputFormat' {'MovieOutputFilename' 'mymovie.mp4'} ...
+                    'rotationpath3d' {'AngleFactor' 1 'PhaseFactor' 0.75}});
+```
 
 It is left as an exercise to the reader to do the following:
 
