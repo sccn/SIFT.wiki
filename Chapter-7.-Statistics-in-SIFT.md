@@ -217,7 +217,7 @@ ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
 
 % compute p-value (compared to no effect or 0) and correct for multiple comparisons using FDR
 pVals = stat_surrogate_pvals(cohConcat, originalDiff, 'both');
-pValsCorrected = fdr(pVals);
+pValsCorrected = fdr(pVals); % For illustration only, increase repetition to 1000 or more to use FDR in practice
 ```
 
 We are plotting the difference below.
