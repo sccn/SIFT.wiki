@@ -215,7 +215,7 @@ parameters, as shown below.
 The same may be achieved from the command line using the command
 
 ```matlab
-EEG = est_fitMVAR(EEG, 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01); % fit AR model
+EEG = pop_est_fitMVAR( EEG, 'nogui', 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01, 'verb', 1); 
 ```
 
 *Figure caption. SIFT sanity check.*
