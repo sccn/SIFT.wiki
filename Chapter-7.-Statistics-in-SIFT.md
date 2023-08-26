@@ -197,22 +197,18 @@ The data is prepared in the same way as above. This is to compare connectivity a
 
 ```matlab
 % Bootstrap data compare EEG(1) and EEG(2)
-tmpConn1 = est_mvarConnectivity('EEG',EEG(1),'MODEL',EEG(1).CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
-tmpConn2 = est_mvarConnectivity('EEG',EEG(2),'MODEL',EEG(2).CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
-originalDiff = tmpConn1.Coh - tmpConn2.Coh; % this is the original difference
-allTrials = cat(3, EEG(1).CAT.srcdata, EEG(2).CAT.srcdata); % concatenate all (noramilized) trials
+originalDiff = EEG(1).CAT.Conn.Coh - EEG(2).CAT.Conn.Coh; % this is the original difference
+allTrials = cat(3, EEG(1).CAT.srcdata, EEG(2).CAT.srcdata); % concatenate all normalized trials
 allCoh = cell(1,100);
 parfor iAccu = 1:100
-     EEGTMP1 = EEG(1); 
-     EEGTMP2 = EEG(2); 
      allDataShuffled = shuffle(allTrials,3);
-     EEGTMP1.CAT.srcdata = allDataShuffled(:,:,1:EEGTMP1.trials); % randomly select data epochs
-     EEGTMP2.CAT.srcdata = allDataShuffled(:,:,EEGTMP1.trials+1:end); % Second dataset contains all the other epochs
+     EEGTMP1 = EEG(1); EEGTMP1.CAT.srcdata = allDataShuffled(:,:,1:EEGTMP1.trials); % randomly select data epochs
+     EEGTMP2 = EEG(2); EEGTMP2.CAT.srcdata = allDataShuffled(:,:,EEGTMP1.trials+1:end); % Second dataset contains all the other epochs
      EEGTMP1 = pop_est_fitMVAR( EEGTMP1, 'nogui', 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01, 'verb', 1); 
      EEGTMP2 = pop_est_fitMVAR( EEGTMP2, 'nogui', 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01, 'verb', 1); 
      EEGTMP1 = pop_est_mvarConnectivity( EEGTMP1, 'nogui', 'ConnectivityMeasures', {'Coh' 'S'}, 'freqs', [2:50], 'verb', 1); 
      EEGTMP2 = pop_est_mvarConnectivity( EEGTMP2, 'nogui', 'ConnectivityMeasures', {'Coh' 'S'}, 'freqs', [2:50], 'verb', 1); 
-     allCoh{iAccu} = EEGTMP1.CAT.Conn.Coh - EEGTMP1.CAT.Conn.Coh;
+     allCoh{iAccu} = EEGTMP1.CAT.Conn.Coh - EEGTMP2.CAT.Conn.Coh;
 end
 cohConcat = cat(5, allCoh{:}); % concatenate along 5th dim
 
