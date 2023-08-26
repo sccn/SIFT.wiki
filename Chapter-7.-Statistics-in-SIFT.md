@@ -141,9 +141,12 @@ Bootstraping to compute confidence intervals remains relatively simple. You may 
 If you have followed the tutorial, you need not prepare the data, but if you have not, the following script will apply the analyses performed in the previous sections of the tutorial.
 
 ```matlab
-EEG = pre_prepData('EEG', EEG, 'NormalizeData', {'Method' {'time'  'ensemble'} });
-EEG = est_fitMVAR(EEG, 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01); % fit AR model
-EEG.CAT.Conn = est_mvarConnectivity('EEG',EEG,'MODEL',EEG.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'freqs', [2:50], 'verb', 1);
+EEG(1).CAT = pre_prepData('EEG', EEG(1), 'NormalizeData', {'Method' {'time'  'ensemble'} });
+EEG(2).CAT = pre_prepData('EEG', EEG(2), 'NormalizeData', {'Method' {'time'  'ensemble'} });
+EEG(1).CAT.MODEL = est_fitMVAR(EEG(1).CAT, 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01); % fit AR model
+EEG(2).CAT.MODEL = est_fitMVAR(EEG(2).CAT, 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01); % fit AR model
+EEG(1).CAT.Conn = est_mvarConnectivity('EEG',EEG(1),'MODEL',EEG(1).CAT.MODEL, 'ConnectivityMeasures', {'Coh' 'S'}, 'freqs', [2:50], 'verb', 1);
+EEG(2).CAT.Conn = est_mvarConnectivity('EEG',EEG(2),'MODEL',EEG.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'freqs', [2:50], 'verb', 1);
 ```
 
 Then, we can compute bootstrap connectivity, repetitively selecting data trials in a random fashion and recomputing connectivity.
@@ -189,19 +192,23 @@ vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', {'Parti
 
 ### 7.3.2. Compare two conditions
 
-This is to compare connectivity against no effect. However, it is also possible to compare two conditions using a similar method.
+The data is prepared in the same way as above. This is to compare connectivity against the null hypothesis where the distribution of connectivity values comes from the same distribution (we thus fuse the data for both datasets and rebuild them by randomly pulling trials from the fused data).
 
 ```matlab
 % Bootstrap data compare EEG(1) and EEG(2)
-allCoh = cell(1,100);
 tmpConn1 = est_mvarConnectivity('EEG',EEG(1),'MODEL',EEG(1).CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
 tmpConn2 = est_mvarConnectivity('EEG',EEG(2),'MODEL',EEG(2).CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
 originalDiff = tmpConn1.Coh - tmpConn2.Coh; % this is the original difference
-allTrials = cat(3, EEG(1).data, EEG(2).data); % concatenate all trials
+allTrials = cat(3, EEG(1).CAT.srcdata, EEG(2).CAT.srcdata); % concatenate all (noramilized) trials
+allCoh = cell(1,100);
 parfor iAccu = 1:100
+     EEGTMP1 = EEG(1); 
+     EEGTMP2 = EEG(2); 
      allDataShuffled = shuffle(allTrials,3);
-     EEGTMP1 = EEG(1); EEGTMP1.data = allDataShuffled(:,:,1:EEGTMP1.trials); % First dataset assuming no difference between datasets
-     EEGTMP2 = EEG(2); EEGTMP2.data = allDataShuffled(:,:,EEGTMP1.trials+1:end); % Second dataset assuming no difference between datasets
+     EEGTMP1.CAT.srcdata = allDataShuffled(:,:,1:EEGTMP1.trials); % randomly select data epochs
+     EEGTMP2.CAT.srcdata = allDataShuffled(:,:,EEGTMP1.trials+1:end); % Second dataset contains all the other epochs
+     EEGTMP1.CAT.MODEL = est_fitMVAR(EEGTMP1, 'morder', 15, 'winlen', 0.4, 'winstep', 0.01); % re-fit AR model
+     EEGTMP2.CAT.MODEL = est_fitMVAR(EEGTMP2, 'morder', 15, 'winlen', 0.4, 'winstep', 0.01); % re-fit AR model
      tmpConn1 = est_mvarConnectivity('EEG',EEGTMP1,'MODEL',EEGTMP1.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
      tmpConn2 = est_mvarConnectivity('EEG',EEGTMP2,'MODEL',EEGTMP2.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'verb', 1);
      allCoh{iAccu} = tmpConn1.Coh - tmpConn2.Coh;
