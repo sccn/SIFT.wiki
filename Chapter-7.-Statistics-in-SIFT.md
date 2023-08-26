@@ -218,10 +218,29 @@ ci = stat_surrogate_ci(cohConcat, 0.05, 'both');
 % compute p-value (compared to no effect or 0) and correct for multiple comparisons using FDR
 pVals = stat_surrogate_pvals(cohConcat, originalDiff, 'both');
 pValsCorrected = fdr(pVals);
-
-% mask difference using p-value threshold
-originalDiff( pValsCorrected > 0.05 ) = 0;
 ```
+
+We are plotting the difference below.
+
+```matlab
+stats = [];
+stats.alpha = 0.05;
+stats.tail  = 'both';
+stats.Coh.ci = ci;
+stats.Coh.pval = pVals; % uncorrected
+EEGTMP = EEG(1); EEGTMP.CAT.Conn.Coh = originalDiff;
+vis_TimeFreqGrid('EEG', EEGTMP, 'Conn', EEGTMP.CAT.Conn, 'MatrixLayout', {'Partial', 'UpperTriangle', 'Coh' 'LowerTriangle', 'Coh' 'Diagonal' 'S', 'AllColorLimits', 99.9  }, ...
+   'baseline', [-1 -0.25], 'Thresholding', {'Statistics', 'ThresholdingMethod', 'pval'}, ...
+   'nodelabels', { 'IC8' 'IC11' 'IC13' 'IC19' 'IC20' 'IC23' 'IC38' 'IC39' }, 'stats', stats);
+```
+
+![Screen Shot 2023-08-26 at 3 17 28 PM](https://github.com/sccn/SIFT/assets/1872705/1138b9a5-36d3-4d66-b7c7-3bd4e44c1032)
+
+*Figure caption. Connectivity difference between correct and wrong conditions of the tutorial dataset thresholded for significance (uncorected).*
+
+Note that there might be more elegant ways to plot differences between conditions using the **pop_vis_TimeFreqGrid** (the EEG.CAT.Stats structure, and there is the parameter "PlotConditionDifference" to plot the difference between datasets. However, the know-how has been lost. The solution above will also generalize to ANOVA and other types of statistical plots.
+
+The TFCE (threshold-free cluster enhancement method) is less aggressive than FDR (false discovery rate) to correct for multiple comparisons. You may use *limo_tcfe* function to do so.
 
 ## 7.4. Group analysis in SIFT
 
