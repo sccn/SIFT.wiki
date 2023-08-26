@@ -138,6 +138,16 @@ Bootstraping to compute confidence intervals remains relatively simple. You may 
 
 **Important note:** You can look for effect using the simple thresholding method presented in the visualization section. However, computing significance of connectivity measures can take hours. This is also why it is only presented as a script. Be patient.
 
+If you have followed the tutorial, you need not prepare the data, but if you have not, the following script will apply the analyses performed in the previous sections of the tutorial.
+
+```matlab
+EEG = pre_prepData('EEG', EEG, 'NormalizeData', {'Method' {'time'  'ensemble'} });
+EEG = est_fitMVAR(EEG, 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01); % fit AR model
+EEG.CAT.Conn = est_mvarConnectivity('EEG',EEG,'MODEL',EEG.CAT.MODEL, 'ConnectivityMeasures', {'Coh'}, 'freqs', [2:50], 'verb', 1);
+```
+
+Then, we can compute bootstrap connectivity, repetitively selecting data trials in a random fashion and recomputing connectivity.
+
 ```matlab
 % Bootstrap data trials and repeat 100 times, assuming you have already preprocessed data from the GUI
 allCoh = cell(1,100);
