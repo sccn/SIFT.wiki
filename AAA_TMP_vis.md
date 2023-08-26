@@ -159,7 +159,7 @@ remaining options as shown in the GUI and the table below:
 <tr class="even">
 <td><p><strong>Thresholding</strong></p></td>
 <td></td>
-<td><p>If statistics are available, we can use them, otherwise we get a rough sense of significance by applying simple percentile thresholding</p></td>
+<td><p>If statistics are available, we can use them, otherwise, we get a rough sense of significance by applying simple percentile thresholding</p></td>
 </tr>
 <tr class="odd">
 <td><p><strong>PercentileThreshold</strong></p></td>
@@ -180,7 +180,7 @@ may take a second or two for the brainmovie to render, so be patient and
 don’t click multiple times in rapid succession. If you have graphics
 problems, try setting the **UseOpenGL** option to **''off**''. If you
 move the slider to approximately -0.2 seconds (200 ms before the button
-press) you should see a figure similar to Figure 25. We are looking at a
+press) you should see a figure similar to the figure below. We are looking at a
 3D rendering of the brain of this subject derived from MRI images. To be
 precise, here we have coregistered (warped) this subject’s electrode
 montage to the 4-shell spherical head model corresponding to the
@@ -209,29 +209,25 @@ and size.
 
 ![700px](images/SIFTfig24.jpg )
 
-**<font color=royalblue> Figure 24. The Interactive BrainMovie3D Control
-Panel. </font>**
-
-
+*Figure caption. The Interactive BrainMovie3D Control Panel.*
 
 ![Image:images/SIFTfig25.jpg](images/SIFTfig25.jpg )
 
-**<font color=royalblue> Figure 25. A frame of the interactive
-BrainMovie3D at -0.2 seconds (-200 ms) relative to the event. </font>**
+*Figure caption. A frame of the interactive BrainMovie3D at -0.2 seconds (-200 ms) relative to the event.*
 
 
 
 When you are ready, specify an output folder and format under
-**OutputFormat <img src="https://latex.codecogs.com/svg.latex?\to "> ImageOutputDirectory** and click **MakeMovie!** All frames of the movie will now be rendered and saved to disk.
+**OutputFormat > ImageOutputDirectory** and click **MakeMovie!** All frames of the movie will now be rendered and saved to disk.
 This may take a while so you might want to pull out that Yoga mat again
 (you can also choose a narrower **MovieTimeRange** if you don’t want to
-wait around). If you selected **BrainMovieOption <img src="https://latex.codecogs.com/svg.latex?\to ">Visibility = *On*** then you should see each frame rendered on your
+wait around). If you selected **BrainMovieOption > Visibility = *On*** then you should see each frame rendered on your
 display. Setting visibility to off will replace the on-screen rendering
 with a progress bar, which should speed up the movie-making process.
 
 
 Now that we’ve made our movie, let’s take a look at some of our frames.
-Figure 26 shows three of these frames, corresponding to the start (-523
+The figure below shows three of these frames, corresponding to the start (-523
 ms), middle (40 ms), and end (606 ms) of our button-press task. Note
 that at the start of the epoch, the network is initially quiescent, with
 some weak communication between sources in or near anterior rostral ACC
