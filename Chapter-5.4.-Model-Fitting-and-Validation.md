@@ -307,5 +307,4 @@ validation statistic is plotted versus the window index (sorted in order of
 temporal precedence). If only one window is available, bar plots are
 generated instead. The top panel shows the significance level for
 rejecting the hypothesis of correlated residuals. For Portmanteau
-tests (LMP, Box-Pierce, Ljung-Box), a value greater than 0.05 (dashed line), a value greater than 0.95 indicates white residuals at the p
-> 0.05 level. The middle panel shows the percent consistency. The bottom panel shows the stability index.*
+tests (LMP, Box-Pierce, Ljung-Box), a value greater than 0.05 (dashed line), and a value greater than 0.95 indicate white residuals at the p > 0.05 level. The middle panel shows the percent consistency. The bottom panel shows the stability index.*
