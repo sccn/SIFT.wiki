@@ -173,6 +173,10 @@ vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', {'Parti
    'nodelabels', { 'IC8' 'IC11' 'IC13' 'IC19' 'IC20' 'IC23' 'IC38' 'IC39' }, 'stats', stats);
 ```
 
+[](https://github.com/sccn/SIFT/assets/1872705/bb50671d-6e40-4b7a-93aa-89169a37342b)
+
+*Figure caption. Connectivity compared to baseline and masked for significance (uncorrected for multiple comparisons).*
+
 ### 7.3.2. Compare two conditions
 
 This is to compare connectivity against no effect. However, it is also possible to compare two conditions using a similar method.
