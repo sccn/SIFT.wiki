@@ -132,7 +132,7 @@ ans =
 
 The connectivity matrix in the **dDTF08** substructure, for example, is of size 8 components x 8 components x 49 frequencies x 238 time windows. Other substructures contain an array of frequencies and window centers.
 
-### 7.3.1. Bootstrapping to assess if connectivity is significant
+### 7.3.1. Bootstrapping for univariate test
 
 Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example, assuming you have selected a model for the current dataset and you are processing data epochs.
 
