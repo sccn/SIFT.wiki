@@ -57,8 +57,6 @@ click OK.
 
 *Figure 9 Preprocessing GUI. Accessible through pop_pre_prepData().*
 
-### 5.3.1. Preprocessing
-
 SIFT currently allows the user access to the following pre-processing options:
 1. Component selection (command line call only)</p>
 2. Epoching (command line call only)
@@ -69,6 +67,8 @@ SIFT currently allows the user access to the following pre-processing options:
 7. Normalization
 
 Many of these preprocessing steps can also be performed from EEGLAB prior to starting SIFT (see the EEGLAB Wiki), except for steps 5, 6, and 7. Pre-processing can be performed from the command-line using SIFT’s <strong><code>pre_prepData()</code></strong> function<br />
+
+### 5.3.1. Component selection
 
 Ideally, one should fit a multivariate causal model to <em>all</em> available variables. This helps reduce the chances of false positives in connectivity (e.g., spurious causation) due to exogenous causal influences from excluded variables – i.e., “non-brain” components (Schelter et al., 2006; Pearl, 2009). However, increasing the number of variables also increases the number of parameters that we must estimate using a VAR model. For example, if we wish to fit a VAR model of order <em>p</em>, increasing the number of variables from <em>M</em> to <em>M</em>+1 requires us to estimate (2<em>M</em> + 1)<em>p</em> additional parameters. This, in turn, increases the minimal amount of data we need to adequately fit our model (see the discussion on Window Length in section 6.6.1. ). Thus, when limited data is available, it is often necessary to fit our models to a subset of relevant variables.
 
