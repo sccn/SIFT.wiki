@@ -1,3 +1,6 @@
+5.2. Nonparametric surrogate statistics
+-----------------
+
 Analytic statistics require knowledge of the probability distribution of
 the estimator in question. When the distribution of an estimator is
 unknown, nonparametric surrogate statistical methods may be used to test
