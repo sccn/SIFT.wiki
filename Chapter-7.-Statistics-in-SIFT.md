@@ -132,7 +132,7 @@ ans =
 
 The connectivity matrix in the **dDTF08** substructure, for example, is of size 8 components x 8 components x 49 frequencies x 238 time windows. Other substructures contain an array of frequencies and window centers.
 
-### 7.3.1. Compare connectivity to baseline
+### 7.3.1. Comparing post-stimulus connectivity to baseline
 
 Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example, assuming you have selected a model for the current dataset and you are processing data epochs.
 
@@ -191,7 +191,7 @@ vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', {'Parti
 
 *Figure caption. Connectivity compared to baseline and masked for significance (uncorrected for multiple comparisons).*
 
-### 7.3.2. Compare two conditions
+### 7.3.2. Comparing two conditions
 
 The data is prepared in the same way as above. This is to compare connectivity against the null hypothesis where the distribution of connectivity values comes from the same distribution (we thus fuse the data for both datasets and rebuild them by randomly pulling trials from the fused data).
 
