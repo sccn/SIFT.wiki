@@ -14,7 +14,7 @@ options set. From the EEGLAB menu select **File > Memory and other options**. Ma
 
 ![Image:images/SIFTfig4.png](images/SIFTfig4.png )
 
-<font color=royalblue> Figure caption. Memory options for EEGLAB. </font>
+*Figure caption. Memory options for EEGLAB.*
 
 Now let’s load our sample datasets in EEGLAB. We will first load the
 *RespWrong.set* file and then *RespCorr.set* located in the
