@@ -26,5 +26,5 @@ the SIFT root directory.
 find SIFT under the EEGLAB menu: **Tools-\>SIFT**. SIFT will
 automatically be made accessible whenever you start EEGLAB.
 
-<font color=red>Important note:</font> Unfortunately, SIFT GUIs have grown unstable over the years as the Mathworks (the makers of MATLAB) has modified the function supporting it (changing some of the parameters, the function may crash or return an error). For example, on MATLAB 2023a on MAC, it is not possible to use the GUI edit boxes. Therefore, using the command line to set different options is preferable in some cases. We have included command line calls equivalent to the GUI in this tutorial.
+**Important note about SIFT GUIs:** Unfortunately, SIFT GUIs have grown unstable over the years as the Mathworks (the makers of MATLAB) has modified the function supporting it (changing some of the parameters, the function may crash or return an error). For example, on MATLAB 2023a on MAC, it is not possible to use the GUI edit boxes. Therefore, using the command line to set different options is preferable in some cases. We have included command line calls equivalent to the GUI in this tutorial.
 
