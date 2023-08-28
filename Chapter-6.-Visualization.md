@@ -2,7 +2,7 @@ Once we’ve computed our connectivity estimates, and potentially computed
 some statistics, we will want to visualize the results. SIFT currently
 provides two visualization programs for exploring results for a
 single dataset or a cohort of datasets: an Interactive Time-Frequency
-Grid, an Interactive BrainMovie3D, and Causal Projection. For the next several sections, let’s start by
+Grid, and an Interactive BrainMovie3D. For the next several sections, let’s start by
 visualizing the results for each condition separately. Let’s begin by
 selecting only the *RespWrong* dataset as shown in the figure below.
 
