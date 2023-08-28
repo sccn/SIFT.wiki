@@ -102,35 +102,35 @@ where <em>W</em> is the window length in points and <em>N</em> is the total numb
 
 ### 5.4.1.4. Process dynamics and neurophysiology
 
-In section 3.5., we discussed how, when selecting an appropriate model order, one should take into account the temporal dynamics and neurophysiology of the data. The same principles hold for window length selection. Although, with a large number of trials, we could theoretically fit our model using a window length as short at <em>p+1</em> sample points long, we must consider that all interactions being modeled must occur within the selected window. In general, if we expect a maximum interaction lag of <img src="https://latex.codecogs.com/svg.latex?\tau "> seconds between any two brain processes, we should make sure to select a window length of <em>W</em> <img src="https://latex.codecogs.com/svg.latex?\tau ">.</p><p><br />
-Furthermore, if we are interested in frequency-domain quantities, we should consider the time-frequency uncertainty principle, which states that every increase in temporal resolution leads to a concomitant decrease in frequency resolution. In general, a useful rule-of-thumb is to ensure that the window is long enough to span approximately one cycle of the lowest frequency of interest.</p></td>
+In section 3.5., we discussed how, when selecting an appropriate model order, one should take into account the temporal dynamics and neurophysiology of the data. The same principles hold for window length selection. Although, with a large number of trials, we could theoretically fit our model using a window length as short at <em>p+1</em> sample points long, we must consider that all interactions being modeled must occur within the selected window. In general, if we expect a maximum interaction lag of <img src="https://latex.codecogs.com/svg.latex?\tau "> seconds between any two brain processes, we should make sure to select a window length of <em>W</em> <img src="https://latex.codecogs.com/svg.latex?\tau ">.
+
+Furthermore, if we are interested in frequency-domain quantities, we should consider the time-frequency uncertainty principle, which states that every increase in temporal resolution leads to a concomitant decrease in frequency resolution. In general, a useful rule-of-thumb is to ensure that the window is long enough to span approximately one cycle of the lowest frequency of interest.
 
 
 ## 5.4.2. Selecting the model order
 
 Now that we have chosen our VAR algorithm, window length, and step size,
 we can proceed to model order analysis. Upon pressing **OK** in the previous GUI. You should see a warning window pop up below. It shows
-results of a sanity check that evaluates the ratio of parameters to
-datapoints, calculates the number of estimable frequencies, checks the
+the results of a sanity check that evaluates the ratio of parameters to
+data points, calculates the number of estimable frequencies, checks the
 time-frequency product, and performs other relevant checks. Information
 is displayed for each condition, along with suggestions on optimal
-parameters to use, if your parameter selections are sub-optimal. Here,
-we are being warned that the ratio of free parameters to datapoints is
-greater than 0.1, which may be a cause for concern. This is because our
+parameters to use if your parameter selections are sub-optimal. Here,
+we are being warned that the ratio of free parameters to data points is
+greater than 0.1, which may cause concern. This is because our
 upper model order of 30 is quite large. Let’s go ahead and ignore this
 error (we are likely to use a much lower model order when we fit our
-final model). Our window size (0.4 seconds) is a little short, but we will run the fitting anyway (we discuss window length above). Simply press **OK**.
+final model). The same reasoning goes for the warning about a short window size (0.4 seconds). Simply press **OK**.
 
 ![Screen Shot 2023-08-24 at 11 01 40 PM](https://github.com/sccn/SIFT/assets/1872705/0970316e-6302-48db-9106-becacdd37d92)
 
-*Figure caption. Sanity check on the model parameters.
-Command-window shows the results of a sanity check performed on the
-specified model parameters (this is always performed prior to model
+*Figure caption. This GUI shows the results of a sanity check performed on the
+specified model parameters (this is always performed before model
 fitting).*
 
 A progress bar should now indicate our progress for each
 condition (*RespCorr*, *RespWrong*). When this is complete, you should
-see the resulting figures shown in the figure below. On the left is the result of
+see the resulting figures shown below. On the left is the result of
 the model order selection for *RespWrong*, and on the right is the result for
 *RespCorr*. The top panel shows the information criteria (averaged
 across windows) plotted versus the model. The vertical lines indicate each criterion's
@@ -146,11 +146,11 @@ clear minimum around *p*=10 for *RespWrong* and *RespCorr*. Note, however, that 
 upper limit on the model order selection criteria is approximately
 *p*=15. If we click on the top panel of *RespCorr*, we get an expanded
 view of the panel. Likewise, clicking on the histogram for
-HQ pops up an expanded view of the histogram. The shaded region indicates the range where 90% of the optional model order lies and text such as "20+-6" indicates the mean and standard deviation for each model order selection criteria. Note that
+HQ pops up an expanded view of the histogram. The shaded region indicates the range where 90% of the optional model order lies, and the text  "20+-6" indicates the mean and standard deviation for each model order selection criteria. Note that
 although the minimum for the HQ criterion (purple) is at *p*=13, the
 upper limit of the “elbow” for the HQ criterion is around *p*=15 or
 *p*=16. It also appears that AIC/FPE indicates larger values of about 20 compared to SBC and HQ.
-From this, we might conclude that a suitable, safe model order for all
+From this, we might conclude that a suitable and safe model order for all
 windows and conditions is *p*=15.
 
 ![Screen Shot 2023-08-24 at 11 38 39 PM](https://github.com/sccn/SIFT/assets/1872705/a5f08d2a-8366-4cc2-b9af-1af5078415af)
@@ -158,9 +158,7 @@ windows and conditions is *p*=15.
 *Figure caption. Results of model order selection for
 **RespWrong** (left) and **RespCorr** (right). The top panel plots the
 information criteria versus model order and marks the average optimal
-model order for the selected criteria. If multiple windows of data are
-available, the bottom panels show histograms of optimal model orders
-across the selected data windows.*
+model order for the selected criteria.*
 
 ![Screen Shot 2023-08-24 at 11 48 05 PM](https://github.com/sccn/SIFT/assets/1872705/d5abe97f-b9d5-4723-b189-b025ad6892e5)
 
@@ -169,7 +167,7 @@ across the selected data windows.*
 model order. Note that FPE and AIC plots are almost identical. Right:
 Distribution over all windows of optimal model order using HQ
 information criterion. Vertical markers denote the distribution mean. Note
-the distribution is somewhat bimodal, with one peak around nine and another
+the distribution is somewhat bimodal, with one peak around 9 and another
 around 14.*
 
 ## 5.4.3. Fitting the final model
