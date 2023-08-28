@@ -1,4 +1,4 @@
-The first step in our pipeline is to pre-process the data. Select **SIFT > Pre-processing** to bring up the Preprocessing GUI. This can also be opened from the command-line using
+The first step in our pipeline is to pre-process the data. Select **SIFT > Pre-processing** to bring up the Preprocessing GUI. This can also be opened from the command-line using:
 
 ``` matlab
 EEG = pop_pre_prepData(EEG)
