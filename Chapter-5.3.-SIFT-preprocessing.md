@@ -7,9 +7,7 @@ EEG = pop_pre_prepData(EEG)
 The figure below shows the
 GUI, set to the options we will be using for this example. For most
 GUIs, help text for each menu item appears in the **Help Pane** at the
-bottom of the GUI when the menu item is selected (for other GUIs help
-text appears in the tooltip text when the mouse is hovered over a menu
-item). The **VerbosityLevel** determines how much information SIFT will
+bottom of the GUI when the menu item is selected. The **VerbosityLevel** determines how much information SIFT will
 communicate to the user, via command-window or graphical output,
 throughout the remaining pipeline (0=no (or minimal) command-window
 output, 1=full command-window output, 2=command-window and graphical
