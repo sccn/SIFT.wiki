@@ -39,7 +39,7 @@ SIFT releases can be downloaded below
 
 If you use SIFT for a paper or talk PLEASE don't forget to mention you used SIFT (provide the URL to this wiki) and include the following citation(s):
 
-- Mullen, T. R. The dynamic brain: Modeling neural dynamics and interactions from human electrophysiological recordings (Order No. 3639187). 2014. Available from Dissertations &amp; Theses @ University of California; ProQuest Dissertations &amp; Theses A&amp;I. (1619637939)
+- Mullen, T. R. The dynamic brain: Modeling neural dynamics and interactions from human electrophysiological recordings (Order No. 3639187). 2014. Available from [Dissertations &amp; Theses @ University of California](https://escholarship.org/uc/item/7kk2c4nd); ProQuest Dissertations &amp; Theses A&amp;I. (1619637939)
 - Delorme, A., Mullen, T., Kothe, C., et al. "EEGLAB, SIFT, NFT, BCILAB, and ERICA: New Tools for Advanced EEG Processing", <em>Computational Intelligence and Neuroscience</em>, vol. 2011, Article ID 130714, 12 pages, 2011, <a href="http://www.hindawi.com/journals/cin/2011/130714/">PDF</a>.
 
 We are very happy to hear of any papers you have published using this toolbox, especially the ones that make the data and script available to researchers.
