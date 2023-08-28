@@ -15,12 +15,12 @@ Folder**)
 4\) Use EEGLAB menu item "Manage extension," select SIFT, and install it
 
 5\) Optional: if you want to use the ARfit
-model-fitting algorithm. \[NOTE: You must manually install
+model-fitting algorithm.  You must manually install
 as follows: Download the free ARfit package from
 <https://climate-dynamics.org/software/#arfit>. After downloading and
 unzipping the ARfit package, place the **`/arfit/`** folder in
 **<SIFT-path>`/external/`** where **<SIFT-path>** is the full path to
-the SIFT root directory\].
+the SIFT root directory.
 
 6\) Once the EEGLAB main GUI is visible, you are good to go! You will
 find SIFT under the EEGLAB menu: **Tools-\>SIFT**. SIFT will
