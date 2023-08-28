@@ -7,14 +7,14 @@ To **get started**, follow these steps:
 
 1\) Start MATLAB
 
-2\) Add EEGLAB root folder to the path (**File -\> Set Path; Add
+2\) [Download EEGLAB](https://sccn.ucsd.edu/eeglab/download.php). Add EEGLAB root folder to the path (**File -\> Set Path; Add
 Folder**)
 
-3\) Type `eeglab` at command prompt
+3\) Type `eeglab` at the command prompt
 
-4\) Use EEGLAB menu item "Manage extension," select SIFT and install it
+4\) Use EEGLAB menu item "Manage extension," select SIFT, and install it
 
-5\) Optional, if you want to use the ARfit
+5\) Optional: if you want to use the ARfit
 model-fitting algorithm. \[NOTE: You must manually install
 as follows: Download the free ARfit package from
 <https://climate-dynamics.org/software/#arfit>. After downloading and
