@@ -112,7 +112,24 @@ wish to compute statistics for the dataset. As discussed above, this can be achi
 asymptotic analytic tests (for PDC, RPDC, and DTF measures) and
 surrogate statistics (bootstrapping, phase randomization). 
 
-SIFT statistical functions are only available from the command line in the **SIFT/stat** subfolder. Look at the help of these functions for how to use them. Most of these functions are a work in progress and were never finished. However, the code contained in these functions may often be copied and pasted.
+### 7.3.1. SIFT native functions
+
+SIFT statistical functions are only available from the command line. Look at the help of these functions for how to use them. 
+
+```matlab
+% Analytic stats
+EEG = pop_stat_analyticStats(EEG);
+
+% Generate surrogate distribution 
+EEG = pop_stat_surrogateGen(EEG);
+
+% Compute stats on the surrogate distribution 
+EEG = pop_stat_surrogateStats(EEG);
+```
+
+The structure EEG.CAT.Stats should store statistics. This parameter can be used by the **TimeFreqGrid**  and **Brainmovie** functions. Look in the **SIFT/stats** folder for other functions that may compute statistics. Most of these functions are a work in progress and were never finished, which is why they were not included in the menu. 
+
+### 7.3.2. Working with SIFT connectivity structure
 
 Another current method to compute statistics is to export the connectivity matrices stored in the CAT substructure of the EEG dataset. On the MATLAB command line type:
 
@@ -135,7 +152,7 @@ ans =
 
 The connectivity matrix in the **dDTF08** substructure, for example, is of size 8 components x 8 components x 49 frequencies x 238 time windows. Other substructures contain an array of frequencies and window centers.
 
-### 7.3.1. Comparing post-stimulus connectivity to baseline
+### 7.3.2.1. Comparing post-stimulus connectivity to baseline
 
 Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example, assuming you have selected a model for the current dataset and you are processing data epochs.
 
@@ -194,7 +211,7 @@ vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', {'Parti
 
 *Figure caption. Connectivity compared to baseline and masked for significance (uncorrected for multiple comparisons).*
 
-### 7.3.2. Comparing two conditions
+### 7.3.2.2. Comparing two conditions
 
 The data is prepared in the same way as above. This is to compare connectivity against the null hypothesis where the distribution of connectivity values comes from the same distribution (we thus fuse the data for both datasets and rebuild them by randomly pulling trials from the fused data).
 
@@ -241,9 +258,7 @@ vis_TimeFreqGrid('EEG', EEGTMP, 'Conn', EEGTMP.CAT.Conn, 'MatrixLayout', {'Parti
 
 *Figure caption. Connectivity difference between correct and wrong conditions of the tutorial dataset thresholded for significance (uncorrected).*
 
-The solution above will also generalize to ANOVA and other types of statistical plots. Note that there might be more elegant ways to plot differences between conditions using the **pop_vis_TimeFreqGrid** (the structure EEG.CAT.Stats should store statistics, and there is the parameter "PlotConditionDifference" to plot the difference between datasets). Look in the **SIFT/stats** folder for other functions that may compute statistics. 
-
-The TFCE (threshold-free cluster enhancement method) is less aggressive than FDR (false discovery rate) to correct for multiple comparisons. You may use *limo_tcfe* function to apply TFCE.
+The solution above will also generalize to ANOVA and other types of statistical plots. The TFCE (threshold-free cluster enhancement method) is less aggressive than FDR (false discovery rate) to correct for multiple comparisons. You may use *limo_tcfe* function to apply TFCE.
 
 ## 7.4. Group analysis in SIFT
 
