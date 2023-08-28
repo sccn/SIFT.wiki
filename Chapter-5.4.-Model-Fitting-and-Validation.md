@@ -171,6 +171,11 @@ the distribution is somewhat bimodal, with one peak around 9 and another
 around 14.*
 
 ## 5.4.3. Fitting the final model
+Then, the following GUI pops up.
+
+![Screen Shot 2023-08-24 at 11 06 07 PM](https://github.com/sccn/SIFT/assets/1872705/7709ec02-78fd-4b66-bae0-e251ac394f05)
+
+*Figure caption. GUI that pops up at the end of model order estimation.*
 
 We are now ready to fit the model. You may press **OK** on the previous query window, call menu item **Tools > SIFT > Model fitting and validation > Fit AMVAR model** or use the command line call below:
 
@@ -178,14 +183,8 @@ We are now ready to fit the model. You may press **OK** on the previous query wi
 EEG = pop_est_fitMVAR(EEG);
 ```
 
-Then, the following GUI pops up.
-
-![Screen Shot 2023-08-24 at 11 06 07 PM](https://github.com/sccn/SIFT/assets/1872705/7709ec02-78fd-4b66-bae0-e251ac394f05)
-
-*Figure caption. GUI that pops up at the end of model order estimation.*
-
 We now set the model order option to **15** as per the previous discussion. The final set of
-parameters is shown in the table below:
+parameters are shown in the table below:
 
 |                           |                  |
 |---------------------------|------------------|
