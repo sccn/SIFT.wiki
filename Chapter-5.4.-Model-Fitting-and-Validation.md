@@ -78,7 +78,7 @@ There are several important considerations that can aid us in choosing an approp
 
 ### 5.4.1.1. Local Stationarity
 
-In section 3.4., we discussed issues surrounding non-stationary EEG data and introduced the concept of using a sliding window to fit VAR models to <em>locally stationary</em> data. It is thus important that our window be small enough to ensure local stationarity. As we shall see in subsection 4 of this page, validating our model and plotting the stability index for a chosen window size can give us a sense as to whether our window is sufficiently small to ensure local stationarity.</p>
+In section 3.4., we discussed issues surrounding non-stationary EEG data and introduced the concept of using a sliding window to fit VAR models to <em>locally stationary</em> data. It is thus important that our window be small enough to ensure local stationarity. As we shall see in later in this page, validating our model and plotting the stability index for a chosen window size can give us a sense as to whether our window is sufficiently small to ensure local stationarity.</p>
 
 ### 5.4.1.2. Temporal Smoothing
 
