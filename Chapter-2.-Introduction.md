@@ -150,28 +150,25 @@ graphical user interface (GUI) interaction and is integrated into the
 widely used open-source EEGLAB software environment for
 electrophysiological data analysis (sccn.ucsd.edu/eeglab). There are
 currently four modules: data preprocessing, model fitting and
-connectivity estimation, statistical analysis, and visualization. A
-fifth group analysis module, affording connectivity analysis and
-statistics over a cohort of datasets, will be included in the upcoming
-beta release. First methods implemented include a large number of
+connectivity estimation, statistical analysis, and visualization. First methods implemented include a large number of
 popular frequency-domain granger-causal and coherence measures, obtained
 from adaptive multivariate autoregressive models, surrogate and analytic
 statistics, and a suite of tools for interactive visualization of
 information flow dynamics across time, frequency, and (standard or
 personal MRI co-registered) anatomical source locations.
 
-In this tutorial, I will outline the theory underlying multivariate
+In this tutorial, we will outline the theory underlying multivariate
 autoregressive modeling and granger-causal analysis. Practical
 considerations, such as data length, parameter selection, and
-non-stationarities are addressed throughout the text, and useful tests
+non-stationarities are addressed throughout the text and useful tests
 for estimating statistical significance are outlined. This theory
 section is followed by a hands-on walkthrough of the use of the SIFT
 toolbox for analyzing source information flow dynamics in an EEG
-dataset. Here we will walk through a typical data processing pipeline
+dataset. Here, we will walk through a typical data-processing pipeline
 culminating with the demonstration of some of SIFT’s powerful tools for
 interactive visualization of time- and frequency-dependent directed
 information flow between localized EEG sources in an
-anatomically-coregistered 3D space. Theory boxes through the chapter
-will provide additional insight on various aspects of model fitting and
+anatomically-coregistered 3D space. Theory boxes throughout the chapter
+will provide additional insight into various aspects of model fitting and
 parameter selection.
 
