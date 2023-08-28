@@ -23,7 +23,7 @@ Vieira-Morf assumes a zero-mean process. The current implementation of
 ARFIT is faster than that of the Vieira-Morf algorithm, although
 Vieira-Morf returns slightly better coefficient estimates. For a
 detailed performance comparison between these and other estimators, see
-(Schlögl, 2006). In this example, we will use the Vieira-Morf algorithm.
+Schlögl (2006). In this example, we will use the Vieira-Morf algorithm.
 We will also use a **window length** of 0.4 sec (400 ms) with a **step
 size** of 0.1 sec (10 ms). This is approximately 1 cycle of a 2.5 Hz
 oscillation and should allow us to adequately model information flow
