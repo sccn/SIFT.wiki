@@ -61,5 +61,13 @@ computational time, doubling the number of measures will generally
 double the memory demands. Click **OK** to continue. You should now get
 a prompt notifying you of how much memory will be required (for each
 condition). If you have enough memory to continue, click **OK**. A
-progress bar will appear showing the status of the connectivity
+progress bar will appear, showing the status of the connectivity
 estimation for each condition.
+
+If you do not wish to use the GUI, the same may be achieved from the command line using:
+
+```matlab
+EEG = pop_est_mvarConnectivity( EEG, 'nogui', 'ConnectivityMeasures', ...
+             {'dDTF08' 'Coh' 'pCoh' 'S'}, 'freqs', [2:50], 'verb', 1); 
+```
+
