@@ -17,8 +17,8 @@ group contains options for downsampling the data, filtering,
 differencing and linear detrending. **Normalization** (removal of mean
 and division by standard deviation) can be performed across the
 ensemble (i.e., trials), across time, or both (first temporal then ensemble
-normalization). For our example, we will use the options shown in Figure
-9 and in the table below:
+normalization). For our example, we will use the options shown in the figure
+and table below:
 
 
 
