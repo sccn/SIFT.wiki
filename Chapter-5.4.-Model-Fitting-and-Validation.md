@@ -25,7 +25,7 @@ Vieira-Morf returns slightly better coefficient estimates. For a
 detailed performance comparison between these and other estimators, see
 Schlögl (2006). In this example, we will use the Vieira-Morf algorithm.
 We will also use a **window length** of 0.4 sec (400 ms) with a **step
-size** of 0.1 sec (10 ms). This is approximately 1 cycle of a 2.5 Hz
+size** of 0.01 sec (10 ms). This is approximately 1 cycle of a 2.5 Hz
 oscillation and should allow us to adequately model information flow
 from the lowest frequency band of interest (delta) up to our Nyquist
 frequency of 128 Hz. Consult the theory section below for more
