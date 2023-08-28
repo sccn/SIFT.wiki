@@ -4,7 +4,7 @@ granger-causality. Bring up the Connectivity Estimation GUI by selecting the men
 **Tools > SIFT > Connectivity**. You can start this from the command line for a single dataset EEG using:
 
 ``` matlab
- EEG.CAT.Conn = pop_est_mvarConnectivity(EEG);
+ EEG = pop_est_mvarConnectivity(EEG);
 ```
 
 You should now see the GUI shown in the figure below. Here, we can
