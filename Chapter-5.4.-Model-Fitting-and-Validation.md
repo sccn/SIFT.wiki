@@ -172,7 +172,7 @@ around 14.*
 
 ## 5.4.3. Fitting the final model
 
-We are now ready to fit the model. You may press **OK** on the previous query window, call menu item **Tools > SIFT > Model fitting and validation > Fit AMVAR model** or using the command line call below,
+We are now ready to fit the model. You may press **OK** on the previous query window, call menu item **Tools > SIFT > Model fitting and validation > Fit AMVAR model** or use the command line call below:
 
 ```matlab
 EEG = pop_est_fitMVAR(EEG);
@@ -184,10 +184,8 @@ Then, the following GUI pops up.
 
 *Figure caption. GUI that pops up at the end of model order estimation.*
 
-You may press OK. You can also call this menu direction using **Tools > SIFT > Model Fitting and Validation > Fit AMVAR Model**. 
-The model-fitting GUI will then pop up. Returning to our model order selection GUI, we now set the model order
-option to **15** as per the previous discussion. The final set of
-parameters the table below:
+We now set the model order option to **15** as per the previous discussion. The final set of
+parameters is shown in the table below:
 
 |                           |                  |
 |---------------------------|------------------|
