@@ -52,7 +52,6 @@ Note that the “ICA weights” field in the dataset description is set to
 Source separation (and localization for advanced visualization) is
 currently a prerequisite for the GUI-based SIFT data-processing
 pipeline, although it is possible to apply low-level SIFT command-line
-routines to analyze connectivity using channel data. Future releases of
-SIFT will support a wider variety of data formats.
+routines to analyze the connectivity of channel data.
 
 
