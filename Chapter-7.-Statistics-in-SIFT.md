@@ -103,7 +103,7 @@ collection of values (for example, obtaining p-values for a complete
 time-frequency image), we should expect some number of non-significant
 values to exceed the significance threshold. As such, it is important to
 correct for multiple comparisons using tests such as False Discovery
-Rate (FDR) (Benjamini and Hochberg, 1995) using EEGLAB’s **`fdr()`** function. Although there was a function in SIFT to compute phase randomization, it was never released publically.
+Rate (FDR) (Benjamini and Hochberg, 1995) using EEGLAB’s **`fdr()`** function. 
 
 ## 7.3. Practical statistics in SIFT
 
