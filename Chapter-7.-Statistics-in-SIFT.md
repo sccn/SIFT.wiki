@@ -2,7 +2,7 @@ When making inferences about information flow or causation in the neural
 systems, it is highly important to also produce confidence intervals and
 statistical significance thresholds for the estimator. The most common
 statistical tests used in neural system identification are listed in
-Table 5. Statistical routines in SIFT are designed to address one or
+the table below. Statistical routines in SIFT are designed to address one or
 more of these three tests and currently fall under two main categories:
 non-parametric surrogate statistics, and asymptotic analytic statistics.
 
