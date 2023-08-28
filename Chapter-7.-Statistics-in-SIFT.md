@@ -50,7 +50,8 @@ distribution of either the estimator or a *null distribution*
 corresponding to the expected distribution of the estimator when a
 particular null hypothesis has been enforced. Two popular surrogate
 methods are **bootstrap resampling and phase
-randomization.**
+randomization.** These
+tests are implemented in SIFT’s **`stat_surrogateStats()`** function.
 
 ### 7.2.1. Bootstrap resampling
 
