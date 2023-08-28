@@ -1,6 +1,6 @@
 Once we’ve computed our connectivity estimates, and potentially computed
 some statistics, we will want to visualize the results. SIFT currently
-provides three main visualization programs for exploring results for a
+provides two visualization programs for exploring results for a
 single dataset or a cohort of datasets: an Interactive Time-Frequency
 Grid, an Interactive BrainMovie3D, and Causal Projection. For the next several sections, let’s start by
 visualizing the results for each condition separately. Let’s begin by
