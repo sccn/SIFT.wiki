@@ -20,14 +20,9 @@ as follows: Download the free ARfit package from
 <https://climate-dynamics.org/software/#arfit>. After downloading and
 unzipping the ARfit package, place the **`/arfit/`** folder in
 **<SIFT-path>`/external/`** where **<SIFT-path>** is the full path to
-the SIFT root directory\]
+the SIFT root directory\].
 
 6\) Once the EEGLAB main GUI is visible, you are good to go! You will
 find SIFT under the EEGLAB menu: **Tools-\>SIFT**. SIFT will
 automatically be made accessible whenever you start EEGLAB.
 
-If you wish to use SIFT from the command-line (no EEGLAB GUI submenu)
-make sure that EEGLAB is added to your path (with subfolders), and
-execute the StartSIFT.m script located in the SIFT root directory. Note
-that, in this case, SIFT need not be located in the /plugins
-subdirectory of EEGLAB.
