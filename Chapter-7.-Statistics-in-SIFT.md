@@ -127,7 +127,7 @@ EEG = pop_stat_surrogateGen(EEG);
 EEG = pop_stat_surrogateStats(EEG);
 ```
 
-The structure EEG.CAT.Stats should store statistics. This parameter can be used by the **TimeFreqGrid**  and **Brainmovie** functions. Look in the **SIFT/stats** folder for other functions that may compute statistics. Most of these functions are a work in progress and were never finished, which is why they were not included in the menu. 
+The **EEG.CAT.Stats** structure should store statistics. This parameter can be used by the **TimeFreqGrid**  and **Brainmovie** functions. Look in the **SIFT/stats** folder for other functions that may compute statistics. Most of these functions are a work in progress and were never finished, which is why they were not included in the menu. 
 
 ### 7.3.2. Working with SIFT connectivity structure
 
