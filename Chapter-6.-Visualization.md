@@ -149,7 +149,7 @@ from IC8 to IC13 (the plot mentions IC1 and IC3, but IC1 is 8, which is the firs
 
 *Figure Caption. Interactive Time-Frequency Grid.*
 
-Many more options may be used. Unfortunately, **the GUI interface has grown unstable over the years** as the Mathworks (the makers of MATLAB) has modified the function supporting it (changing some of the parameters, the function may crash or return an error). Therefore, using the command line to set different options is preferable. Below is the same command used to plot the figure above, but changing the color limit. We are also adding a baseline from -1 to -0.25 seconds. This subtracts the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. We will also use simple thresholding and a percentile threshold of 97.5% on the 3rd dimension of the connectivity matrix. This is not like computing statistics but allows us to get an idea of what might be significant. We will also associate the proper labels to each of the 8 components. Refer to the GUI for the different parameters and associated help message/description. 
+Many more options may be used. Unfortunately, in recent versions of MATLAB, the GUI may crash or return an error after pressing OK. Therefore, using the command line to set different options is preferable. Below is the same command used to plot the figure above, but changing the color limit. We are also adding a baseline from -1 to -0.25 seconds. This subtracts the average connectivity in the pre-event baseline window (1 sec to ¼ sec before the button-press event) from each measured value. We will also use simple thresholding and a percentile threshold of 97.5% on the 3rd dimension of the connectivity matrix. This is not as rigorous as computing statistics, but it allows us to get an idea of what might be significant. We will also associate the proper labels to each of the 8 components. Refer to the GUI for the different parameters and associated help messages/descriptions. 
 
 
 ```matlab
@@ -163,10 +163,10 @@ vis_TimeFreqGrid('EEG', EEG(1), 'Conn', EEG(1).CAT.Conn, 'MatrixLayout', ...
 
 *Figure Caption. Interactive Time-Frequency Grid.*
 
-Again, let's select cell (3,1). On the left marginals we have rendered the column-envelope of the matrix (maximum and minimum dDTF
-across time), while on the bottom marginal we have the row-envelope
+Again, let's select the cell (3,1). On the left marginals, the column-envelope of the matrix is visible (maximum and minimum dDTF
+across time), while on the bottom marginal, we have the row-envelope
 (maximum and minimum of the dDTF across frequency). The envelopes of the
-two-sided thresholds for statistical significance (using the percentile
+two-sided thresholds (using the percentile
 threshold) are plotted as green-black lines on the marginals. Values
 between the threshold lines are considered non-significant and masked in
 the time-frequency plot. The purple shaded region on the time-marginal
@@ -185,9 +185,9 @@ baseline interval [-1 -0.25] sec. Clicking on the source anatomical
 images will generate interactive dipole plots of the sources.
 
 By examining this time-frequency image, we can see that there is a
-significant flow of information from IC8 to IC13 in the theta-band
-around the time of the erroneous button press. There is also slightly
-delayed, and damped feedback from IC13 to IC8. This emphasizes the points made in section 4.5. regarding the importance of
+significant flow of information from IC8 to IC13 in the theta band
+around the time of the erroneous button press. There is also a slightly
+delayed and damped feedback from IC13 to IC8. This emphasizes the points made in section 4.5. regarding the importance of
 using an asymmetric measure that can separate feedforward and feedback
 influences in closed-loop systems. Note that the early information flow
 is highly peaked around 5 Hz theta-band, while we see later information
