@@ -158,7 +158,7 @@ Bootstraping to compute confidence intervals remains relatively simple. You may 
 
 **Important note:** You can look for effect using the simple thresholding method presented in the visualization section. However, computing significance of connectivity measures can take hours. This is also why it is only presented as a script. Be patient.
 
-If you have followed the tutorial, you need not prepare the data, but if you have not, the following script will apply the analyses performed in the previous sections of the tutorial.
+If you have followed the tutorial, you need not prepare the data, but if you have not, the following script will apply the analyses performed in the previous sections of the tutorial (you still need to import the data with EEGLAB and perform EEGLAB-based preprocessing presented in section 5.2).
 
 ```matlab
 % prepare data
@@ -194,7 +194,7 @@ pVals = stat_surrogate_pvals(cohConcatBaselined, zeros(size(cohConcatBaselined,[
 pValsCorrected = fdr(pVals); % for info only. For FDR correction, we would need at least 1000 repetitions.
 ```
 
-You may then plot the result. This assumes you have computed connectivity using the GUI on the current dataset (if not, you can also modify the script above to do so).
+You may then plot the result using the following script. Below we are using the low-level function **vis_TimeFreqGrid** to plot the result, but if we place the statistics in the **EEG.CAT.Stats** sub-structure, we may also use the higher-level **pop_vis_TimeFreqGrid** function to do so.
 
 ```matlab
 stats = [];
