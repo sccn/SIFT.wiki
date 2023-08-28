@@ -93,10 +93,8 @@ A sliding-window analysis is inherently a temporal smoothing operation. Larger w
 In section 3.4.1. we noted that a minimum of <em>M<sup>2</sup>p</em> data points are required to fit an <em>M</em>-dimensional VAR[p] model. We also stated that, in practice, we would like to have **ten times that many data points** to ensure an unbiased fit (if the model order is 15, we want at least 150 data points to fit the model). This leads us to the rule-of-thumb equation</p>
 <p><br />
 <img src="https://latex.codecogs.com/svg.latex?{ {M}^{2} }p\le \left( \frac{1}{10} \right)NW"></p><p><br />
-or, equivalently,</p>
-<p><br />
-<img src="https://latex.codecogs.com/svg.latex?W\ge 10\left( \frac{ {{M}^{2} }p}{N} \right)"></p><p><br />
-where <em>W</em> is the window length in points and <em>N</em> is the total number of trials available. SIFT performs checks on parameters (<strong><code>est_checkMVARParams()</code></strong>) and will let you know if the selected window length is sub-optimal (as well as recommend a better window length).</p>
+or, equivalently, <img src="https://latex.codecogs.com/svg.latex?W\ge 10\left( \frac{ {{M}^{2} }p}{N} \right)"></p><p><br />
+where <em>W</em> is the window length in points and <em>N</em> is the total number of trials available. SIFT performs checks on parameters (<strong><code>est_checkMVARParams()</code></strong>) and will let you know if the selected window length is sub-optimal (as well as recommend a better window length).
 
 ### 5.4.1.4. Process dynamics and neurophysiology
 
