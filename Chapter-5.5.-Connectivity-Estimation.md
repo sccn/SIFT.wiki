@@ -68,6 +68,6 @@ If you do not wish to use the GUI, the same may be achieved from the command lin
 
 ```matlab
 EEG = pop_est_mvarConnectivity( EEG, 'nogui', 'ConnectivityMeasures', ...
-             {'dDTF08' 'Coh' 'pCoh' 'S'}, 'freqs', [2:50], 'verb', 1); 
+             {'dDTF08' 'Coh' 'pCoh' 'S'}, 'Frequencies', [2:50], 'VerbosityLevel', 1); 
 ```
 
