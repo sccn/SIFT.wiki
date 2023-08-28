@@ -208,13 +208,13 @@ parameters, as shown below.
 
 ![Screen Shot 2023-08-25 at 1 20 24 PM](https://github.com/sccn/SIFT/assets/1872705/0b89221c-1b2a-4e0c-9246-0a9721a01da4)
 
-The same may be achieved from the command line using the command
+*Figure caption. SIFT sanity check.*
+
+If you do not wish to use the GUI, the same may be achieved from the command line using:
 
 ```matlab
 EEG = pop_est_fitMVAR( EEG, 'nogui', 'Algorithm', 'Vieira-Morf', 'ModelOrder', 15, 'WindowLength', 0.4, 'WindowStepSize', 0.01, 'verb', 1); 
 ```
-
-*Figure caption. SIFT sanity check.*
 
 For each condition, the VAR\[15\] model will now be fit for
 each of the 238 windows. We should now see a progress bar indicating the
@@ -228,19 +228,16 @@ similar results as in the remainder of this tutorial.
 
 After you are refreshed from that Yoga session and the model has been
 fit for each condition, we will need to validate our fitted model.
-Select menu item **Tools > SIFT > Model Fitting and Validation > Validate Model**. This can also be achieved from
-the command line using:
+Select menu item **Tools > SIFT > Model Fitting and Validation > Validate Model** or type on the command line:
 
 ```matlab
  pop_est_validateMVAR(EEG);
 ```
 
-
-You should now be presented with the GUI shown in Figure 17 (left). Here
-we have the option to check the whiteness of the residuals, percent
+You should now be presented with the GUI shown in the figure below. Here, we have the option to check the whiteness of the residuals, percent
 consistency, and model stability for each (or a random subset) of our
 windows. As we discussed in section 3.6., residual whiteness tests
-include Portmanteau and autocorrelation tests for correlation in the
+include portmanteau and autocorrelation tests for correlation in the
 residuals of the model (which could indicate a poor model fit). Here, we
 have the option to choose from the Ljung-Box, Box-Pierce, and Li-McLeod
 multivariate portmanteau tests and a simple autocorrelation function
@@ -275,7 +272,7 @@ Once the model validation routines have been completed, you should see
 the results shown for each of the two conditions, as in the figure below. The top panel of
 each figure shows the results of the whiteness tests as a function of
 the window index (sorted in order of temporal precedence). For the
-Portmanteau tests, we have plotted the p-value for acceptance of the
+portmanteau tests, we have plotted the p-value for acceptance of the
 null hypothesis of correlated residuals (namely 1-*p* where *p* is the
 p-value for rejection of the null hypothesis). Values greater than 0.05
 (blue dashed line) indicates the residuals are white at the p\<0.05
@@ -284,8 +281,8 @@ observed ACF coefficient to be within the expected interval for white
 residuals. Values greater than 0.95 indicate the residuals are white at
 the p\<0.05 level. The fraction of windows that pass the whiteness test
 is noted in the legend. Note that the ACF tests classify all windows
-as having white residuals, while the Portmanteau tests (which are much
-more conservative) indicate that the majority of windows are white. The
+as having white residuals, while the portmanteau tests (which are much
+more conservative) indicate that most windows are white. The
 fact that a range of windows near the end of the epoch marginally fail
 the portmanteau tests may indicate that we may want to use a slightly
 larger model order (e.g., *p*=16) or perhaps a smaller window size (to
@@ -296,7 +293,7 @@ window index. Note that the PC is reliably high (µ≈87%), suggesting a
 reasonable model fit.
 
 The lower panel shows the stability index for each window. Values above
-or near 0 indicate an unstable (and possibly nonstationary) model. In
+or near 0 indicate an unstable (and possibly non-stationary) model. In
 this case, we might try some additional preprocessing or shorten the
 window length to improve the local stationarity of the data. In our example,
 the stability index is reliably low, indicating a stable/stationary
@@ -314,5 +311,5 @@ RespWrong (top) and RespCorr (bottom) conditions. For each condition, a
 validation statistic is plotted versus the window index (sorted in order of
 temporal precedence). If only one window is available, bar plots are
 generated instead. The top panel shows the significance level for
-rejecting the hypothesis of correlated residuals. For Portmanteau
-tests (LMP, Box-Pierce, Ljung-Box), a value greater than 0.05 (dashed line), and a value greater than 0.95 indicate white residuals at the p > 0.05 level. The middle panel shows the percent consistency. The bottom panel shows the stability index.*
+rejecting the hypothesis of correlated residuals. For portmanteau
+tests (LMP, Box-Pierce, Ljung-Box), a value greater than 0.05 (dashed line) and a value greater than 0.95 indicate white residuals at the p > 0.05 level. The middle panel shows the percent consistency. The bottom panel shows the stability index.*
