@@ -45,17 +45,16 @@ and table below:
 
 
 
+![Screen Shot 2023-08-24 at 10 38 56 PM](https://github.com/sccn/SIFT/assets/1872705/b9cdc357-b413-419c-982c-f1b8b81a0765)
+
+*Figure 9 Preprocessing GUI. Accessible through pop_pre_prepData().*
+
 Once these options have been input, click **OK**. Both datasets will be
 pre-processed using these settings, and you will be prompted to create a
 new dataset(s) or overwrite the current datasets. Check “Overwrite” and
 click OK.
 
-
-![Screen Shot 2023-08-24 at 10 38 56 PM](https://github.com/sccn/SIFT/assets/1872705/b9cdc357-b413-419c-982c-f1b8b81a0765)
-
-*Figure 9 Preprocessing GUI. Accessible through pop_pre_prepData().*
-
-The same may be achieved from the command line using the following command. Look at the function help and the function GUI above for more information on the allowable paramerers.
+The same may be achieved from the command line using the following command. Look at the function help and the function GUI above for more information on the allowable parameters.
 
 ```matlab
 EEG = pop_pre_prepData(EEG, 'nogui', 'SignalType',{'Components'}, 'NormalizeData', {'Method' {'time'  'ensemble'} }, 'verb', 1);
