@@ -126,7 +126,7 @@ combined with the EEGLAB software suite, hopes to address.
 
 
 
-Table 1. A list of free Matlab-based toolboxes for granger-causal
+Table caption. A list of free Matlab-based toolboxes for granger-causal
 connectivity analysis in neural data.
 
 
