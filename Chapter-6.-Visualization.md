@@ -241,8 +241,7 @@ modulate the color and size of nodes based on graph-theoretic measures
 such as inflow/outflow, indegree/outdegree, causal flow, causal density,
 asymmetry ratio, and other such quantities (Seth, 2005; Bullmore and
 Sporns, 2009). This is achieved through the **NodeColorMapping**, and
-**NodeSizeMapping** properties. Below is a list of option we have used
-to generate the plots on this page.
+**NodeSizeMapping** properties. Below is a list of definition that will be useful when we look at Brainmovies.
 
 <table>
 <tbody>
@@ -284,11 +283,9 @@ to generate the plots on this page.
 </table>
 
 
-
-Let’s begin by starting with the default options and setting the
+Below is a list of options we have used
+to generate the plots on this page. Let’s begin by starting with the default options and setting the
 remaining options as shown in the GUI and the table below:
-
-
 
 
 <table>
