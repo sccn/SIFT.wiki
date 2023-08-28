@@ -16,7 +16,7 @@ options for selecting ICs and re-epoching the data. The **Filtering**
 group contains options for downsampling the data, filtering,
 differencing and linear detrending. **Normalization** (removal of mean
 and division by standard deviation) can be performed across the
-ensemble, across time, or both (first temporal then ensemble
+ensemble (i.e., trials), across time, or both (first temporal then ensemble
 normalization). For our example, we will use the options shown in Figure
 9 and in the table below:
 
