@@ -24,7 +24,7 @@ Now let’s load our sample datasets in EEGLAB. We will first load the
 
 *Figure caption. Load RespWrong.set then RespCorr.set*
 
-We must now select the length of data epoch to process. The original data epochs are from -2 to 2 seconds, but we will only process the data from -1 to 1.25 seconds (mostly to speed up computation). To do so, use EEGLAB menu item **Edit > Select data** and enter "-1 1.25" in the time range edit box. Press OK and overwrite the current dataset. You must repeat this procedure for both datasets individually.
+We must now select the length of data epoch to process. The original data epochs are from -2 to 2 seconds, but we will only process the data from -1 to 1.25 seconds (mostly to speed up computation). To do so, use EEGLAB menu item **Edit > Select data** and enter "-1 1.25" in the time range edit box. Press OK and overwrite the current dataset. You must repeat this procedure for each dataset individually.
  
 ![Screen Shot 2023-08-24 at 10 48 04 PM](https://github.com/sccn/SIFT/assets/1872705/b6c48212-3c6a-4838-be6e-eb47bfff871d)
 
