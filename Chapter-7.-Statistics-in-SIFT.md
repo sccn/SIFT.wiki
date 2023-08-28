@@ -154,7 +154,7 @@ The connectivity matrix in the **dDTF08** substructure, for example, is of size 
 
 ### 7.3.2.1. Comparing post-stimulus connectivity to baseline
 
-Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times. For example, assuming you have selected a model for the current dataset and you are processing data epochs.
+Bootstraping to compute confidence intervals remains relatively simple. You may randomly select data epochs and rerun the connectivity analysis multiple times.
 
 **Important note:** You can look for effect using the simple thresholding method presented in the visualization section. However, computing significance of connectivity measures can take hours. This is also why it is only presented as a script. Be patient.
 
