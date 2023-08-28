@@ -16,8 +16,7 @@ densities.
 For our example, let’s compute the direct DTF (with full causal
 normalization, denoted dDTF08), the complex coherence, the partial
 coherence, and the complex spectral density over the frequency range
-2-50 Hz (with 1 Hz resolution). Your options should be set as in Figure
-19 and the table below:
+2-50 Hz (with 1 Hz resolution). Your options should be set as the figure and table below:
 
 <table>
 <tbody>
