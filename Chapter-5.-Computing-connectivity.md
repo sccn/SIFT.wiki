@@ -52,4 +52,4 @@ Visualization.
 
 ![Image:images/SIFTfig7.jpg](images/SIFTfig7.jpg )
 
-<font color=royalblue> Figure caption. SIFT Data processing pipeline </font>
+*Figure caption. SIFT Data processing pipeline*
