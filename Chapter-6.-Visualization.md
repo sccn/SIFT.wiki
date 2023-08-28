@@ -385,7 +385,13 @@ for any desired time point. Now that we have configured our options, go
 ahead and click on the scrollbar in the **Preview BrainMovie** panel. It
 may take a second or two for the brainmovie to render, so be patient and
 don’t click multiple times in rapid succession. If you have graphics
-problems, try setting the **UseOpenGL** option to **''off**''. If you
+problems, try setting the **UseOpenGL** option to **off**. 
+
+![700px](images/SIFTfig24.jpg )
+
+*Figure caption. The Interactive BrainMovie3D Control Panel.*
+
+If you
 move the slider to approximately -0.2 seconds (200 ms before the button
 press) you should see a figure similar to the figure below. We are looking at a
 3D rendering of the brain of this subject derived from MRI images. To be
@@ -399,8 +405,8 @@ cerebral spinal fluid (CSF) is rendered translucently
 (**RenderCorticalSurface** option) to show us the outline of the
 cortical surface. As described in the section above, node and edge color
 and size are modulated by one or more network or graph-theoretic
-measures. Since we have mapped outflow to NodeColor and AsymmetryRatio
-to NodeSize we can immediately see that IC8 (big red ball in center) is
+measures. Since we have mapped outflow to **NodeColor** and **AsymmetryRatio**
+to **NodeSize** we can immediately see that IC8 (big red ball in center) is
 a causal source hub here, driving many other brain areas in the theta
 frequency band. Note the backprojected ERP from IC8 at the bottom of the
 screen shows a sharp negativity around 40 ms followed by a late positive
@@ -412,28 +418,19 @@ examine it from different angles. Try scrolling through various stages
 of the epoch and exploring different mappings for node and edge color
 and size.
 
-
-
-![700px](images/SIFTfig24.jpg )
-
-*Figure caption. The Interactive BrainMovie3D Control Panel.*
-
 ![Image:images/SIFTfig25.jpg](images/SIFTfig25.jpg )
 
 *Figure caption. A frame of the interactive BrainMovie3D at -0.2 seconds (-200 ms) relative to the event.*
 
-
-
-When you are ready, specify an output folder and format under
-**OutputFormat > ImageOutputDirectory** and click **MakeMovie!** All frames of the movie will now be rendered and saved to disk.
-This may take a while so you might want to pull out that Yoga mat again
+When you are ready, specify an output folder and format using **OutputFormat > ImageOutputDirectory** and click **MakeMovie!** All frames of the movie will now be rendered and saved to disk.
+This may take a while, so you might want to pull out that Yoga mat again
 (you can also choose a narrower **MovieTimeRange** if you don’t want to
 wait around). If you selected **BrainMovieOption > Visibility = *On*** then you should see each frame rendered on your
-display. Setting visibility to off will replace the on-screen rendering
-with a progress bar, which should speed up the movie-making process.
+display. Setting visibility to **off** will replace the on-screen rendering
+with a progress bar, speeding up the movie-making process.
 
 
-Now that we’ve made our movie, let’s take a look at some of our frames.
+Now that we’ve made our movie let’s take a look at some of our frames.
 The figure below shows three of these frames, corresponding to the start (-523
 ms), middle (40 ms), and end (606 ms) of our button-press task. Note
 that at the start of the epoch, the network is initially quiescent, with
@@ -441,12 +438,11 @@ some weak communication between sources in or near anterior rostral ACC
 (RCZa; IC 11) and supplementary motor area (SMA/preSMA; IC 38).
 
 
-Moving to the time just following the button-press event (center frame)
-we see that now IC8, located in posterior ACC (RCZp/CCZ), has become a
+Moving to the time just following the button-press event (center frame), we see that now IC8, located in posterior ACC (RCZp/CCZ), has become a
 central causal hub, exerting significant influence on several areas of
-the network, but particularly posterior parietal cortex (IC13) and RCZa.
+the network, but particularly the posterior parietal cortex (IC13) and RCZa.
 There is some bidirectional flow, but the flux is largely outward from
-IC8, as indicated by the red hue of the node (indicating large positive
+IC8, as indicated by the red hue of the node (indicating a large positive
 asymmetry ratio). Note that this corresponds precisely to the negative
 peak of the ERN. However, we *are not* modeling dependencies in the
 event-locked ERN itself (which is an ERP and subtracted during ensemble
@@ -456,24 +452,22 @@ ERN complex.
 
 Moving to the end of the epoch, around 606 ms, we see that the network
 has almost returned to its initial decoupled state, and examining the
-last frames of the movie will reveal the complete decoupling of IC8 from
+last frames of the movie will reveal the complete decoupling of IC 8 from
 the rest of the network. This panel seems to implicate RCZp/CCZ as some
-sort of causal hub in a cortical network for error-processing. As noted
-in subsection 1 of this page. this is entirely consistent with the theoretical (and
+sort of causal hub in a cortical network for error processing. As noted
+in earlier in this page, this is entirely consistent with the theoretical (and
 partly experimentally verified) role of RCZp/CCZ in error processing.
-
-
 
 ![Image:images/SIFTfig26.jpg](images/SIFTfig26.jpg )
 
 *Figure caption. Three frames of a causal
-BrainMovie3D showing transient theta information flow during error
-commission. The frames are correspond to -523 ms (left), 40 ms (center),
+BrainMovie3D shows transient theta information flow during error
+commission. The frames correspond to -523 ms (left), 40 ms (center),
 and 606 ms (right) relative to the button press (0 ms).*
 
-We recommend downloading the **Brainmovie** EEGLAB plugin, as the brainmovie function of SIFT is outdated to save movies. The upgraded *brainmovie3d_causal* function of the brainmovie plugin will shadow the same function in SIFT, so if you encounter any problem plotting brain movies in SIFT, remove the Brainmovie plugin.
+To save movies, we recommend downloading the **Brainmovie** EEGLAB plugin, as the Brainmovie function of SIFT only supports outdated movie formats. The upgraded *brainmovie3d_causal* function of the brainmovie plugin will shadow the same function in SIFT (which is OK) and a warning message will appear on the command line.
 
-As for other SIFT graphic interfaces, depending on the MATLAB version you are using, changing some options may cause the GUI to crash. In this case, we recommend using the command line. For example, this will generate a movie with automatic rotation and save it in an MP4 file (requires the recently updated **Brainmovie** EEGLAB plugin).
+As for other SIFT graphic interfaces, depending on the MATLAB version you are using, changing some options may cause the GUI to crash. In this case, we recommend using the command line. For example, this will generate a movie with automatic rotation and save it in an MP4 file (requires the recently updated **Brainmovie** EEGLAB plugin mentioned above).
 
 ```matlab
 pop_vis_causalBrainMovie3D(EEG(1), 'nogui', 'BrainMovieOptions', ...
@@ -485,17 +479,16 @@ It is left as an exercise to the reader to do the following:
 
 1.  Try creating brainmovies for other frequency bands (e.g., delta).
     What is different between the evolution of the delta-band cortical
-    network and the theta-band network? You can even have brainmovie
-    find the peaks over some frequency range (e.g., 2-9 Hz) and map the
+    network and the theta-band network? You can even have Brainmovie find the peaks over some frequency range (e.g., 2-9 Hz) and map the
     peak frequency onto edge color to color-code different
     frequency-specific sub-networks (Hint: examine the
-    FreqCollapseMethod and EdgeColorMapping properties).
+    **FreqCollapseMethod** and **EdgeColorMapping** properties).
 
 2.  Select both *RespWrong* and *RespCorr* datasets and create
     TimeFrequencyGrid images and BrainMovies for the between-condition
-    differences (if more than one datasets is selected TimeFrequencyGrid
+    differences (if more than one dataset is selected TimeFrequencyGrid
     and BrainMovie3D automatically assume you want to examine the
-    between-condition difference. Is there more theta-band information
+    between-condition difference). Is there more theta-band information
     flow from RCZp during error commission than during correct button
     presses? What about the delta band?
 
