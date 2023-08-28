@@ -90,7 +90,7 @@ A sliding-window analysis is inherently a temporal smoothing operation. Larger w
 
 ### 5.4.1.3. Sufficient amount of data
 
-In section 3.4.1. we noted that a minimum of <em>M<sup>2</sup>p</em> data points are required to fit an <em>M</em>-dimensional VAR[p] model. We also stated that, in practice, we would like to have ten times that many data points to ensure an unbiased fit. This leads us to the rule-of-thumb equation</p>
+In section 3.4.1. we noted that a minimum of <em>M<sup>2</sup>p</em> data points are required to fit an <em>M</em>-dimensional VAR[p] model. We also stated that, in practice, we would like to have **ten times that many data points** to ensure an unbiased fit (if the model order is 15, we want at least 150 data points to fit the model). This leads us to the rule-of-thumb equation</p>
 <p><br />
 <img src="https://latex.codecogs.com/svg.latex?{ {M}^{2} }p\le \left( \frac{1}{10} \right)NW"></p><p><br />
 or, equivalently,</p>
