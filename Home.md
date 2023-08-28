@@ -30,9 +30,8 @@ Methods currently implemented include:
     -   event-related spectral perturbation (ERSP)
     -   and many other measures...
 -   Bootstrap/resampling and analytical statistics
-    -   single-condition (test for absence of information flow)
-    -   between-condition (test for condition A = condition B)
     -   event-related (difference from baseline))
+    -   between-condition (test for condition A = condition B)
 -   A suite of programs for interactive visualization of information
     flow dynamics across time and frequency (with optional 3D
     visualization in MRI-coregistered source-space).
