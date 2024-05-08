@@ -25,7 +25,7 @@ not a match. Correct and erroneous responses are followed by an auditory
 system with a sampling rate of 256 Hz. The data is common-average
 re-referenced and zero-phase high-pass filtered at 0.1 Hz. The datasets
 we are analyzing are segregated into correct (RespCorr) and incorrect
-(RespWrong) responses, time-locked to the button press, and separated
+(RespWrong) responses, time-locked to the button press and separated
 into maximally independent components using Infomax ICA (Bell and
 Sejnowski, 1995). These sources are localized using a single or
 dual-symmetric equivalent-current dipole model using a four-shell
@@ -41,8 +41,8 @@ Makeig, 2007).*
 
 
 
-In this exercise we will be analyzing information flow between several
-of these anatomically-localized sources of brain activity during correct
+In this exercise, we will be analyzing the information flow between several
+of these anatomically localized sources of brain activity during correct
 responses and error commission.
 
 The SIFT
