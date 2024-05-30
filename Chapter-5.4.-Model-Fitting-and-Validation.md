@@ -96,7 +96,7 @@ In section 3.4.1. we noted that a minimum of <em>M<sup>2</sup>p</em> data points
 
 or, equivalently, 
 
-<img src="https://latex.codecogs.com/svg.latex?W\ge 10\left( \frac{ {{M}^{2} }p}{N} \right)">
+<img src="https://latex.codecogs.com/svg.latex?W\ge 10\left( \frac{ { {M}^{2} }p}{N} \right)">
 
 where <em>W</em> is the window length in points and <em>N</em> is the total number of trials available. SIFT performs checks on parameters (<strong><code>est_checkMVARParams()</code></strong>) and will let you know if the selected window length is sub-optimal (as well as recommend a better window length).
 
