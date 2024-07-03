@@ -3,13 +3,7 @@
 
 # The Source Information Flow Toolbox tutorial (SIFT)
 
-<table>
-<tbody>
-<tr class="odd">
-<td><p>Developed and Maintained by: Tim Mullen and Arnaud Delorme (SCCN, INC, UCSD) 2009-
-</tr>
-</tbody>
-</table>
+Developed and Maintained by: Tim Mullen and Arnaud Delorme (SCCN, INC, UCSD) 2009
 
 SIFT is an EEGLAB-compatible toolbox for the analysis and visualization of
 multivariate causality and information flow between sources of
